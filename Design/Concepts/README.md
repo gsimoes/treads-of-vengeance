@@ -14,3 +14,5 @@ in `../Decisions/` and are folded into `../GDD.md`.
 | [area-courage-m1.md](area-courage-m1.md) | area | Accepted | Milestone 1 vertical slice: Village prologue → Abandoned Sector (Tokage's test) → Neon City → Rui's tower → Large Rift Gate. |
 | [enemy-courage-enforcers.md](enemy-courage-enforcers.md) | enemy | Accepted | M1 Courage enemy pack: Street Enforcers, Heavy Riot Troopers, and Elevated Marksmen/Drones (no passive touch damage). |
 | [boss-rui.md](boss-rui.md) | boss | Accepted | M1 boss fight: Cold, mocking Rui holding back with Harm Escalation leaks, ~45% HP Thread Connection Strike awakening, staged death. |
+| [story-m1-dialogue.md](story-m1-dialogue.md) | story | Draft | Milestone 1 dialogue script & 2D portrait cues across all 6 scenes (Daichi prologue → Tokage test → Rui showdown → Gate outro). |
+| [art-sprite-pipeline.md](art-sprite-pipeline.md) | art | Accepted | Blender 3D-to-2D sprite sheet spec (`128×128` @ `64 PPU`, `12 fps`), M1 Ren animation list, rig template, and CLI export workflow. |
