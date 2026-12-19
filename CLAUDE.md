@@ -32,8 +32,8 @@ _Project/
 
 ## Unity conventions
 
-- Unity 6 LTS, 2D URP, new Input System. Don't add packages without saying why.
-- One `MonoBehaviour` per file; file name = class name. Namespace `TreadsOfVengeance.<Folder>`.
+- Unity 6 (`6000.6.0f1`), 2D URP, new Input System. Don't add packages without saying why.
+- One `MonoBehaviour` per file; file name = class name. Namespace `ThreadsOfVengeance.<Folder>`.
 - Put tunable numbers (speeds, jump heights, timings) in `ScriptableObject` configs or
   `[SerializeField]` fields, never hard-coded constants.
 - Prefer composition: small components (`PlayerMovement`, `PlayerJump`, `PlayerDash`)

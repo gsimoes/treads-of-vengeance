@@ -12,15 +12,13 @@ A metroidvania made with Unity.
 ├── Design/            # GDD, concepts, decisions, references
 ├── ArtSource/         # .blend / .psd / .aseprite / raw audio sources
 ├── Tools/             # helper scripts, not shipped
-└── Game/              # Unity project (created in Unity Hub, see below)
+└── Game/              # Unity project (open in Unity Hub)
 ```
 
 ## First-time setup
 
 1. **Git LFS:** install it, then run `git lfs install` once.
-2. **Unity:** install Unity 6 LTS via Unity Hub. Create a new project with the
-   **Universal 2D** template, location = this repo folder, project name = `Game`.
-   (Unity Hub creates `Game/`; it must not exist beforehand.)
+2. **Unity:** install Unity **`6000.6.0f1`** via Unity Hub and open `Game/` (already initialized with Universal 2D / URP 2D).
 3. **Smart merge for scenes/prefabs** (optional but recommended), in `.git/config`:
    ```
    [merge "unityyamlmerge"]
@@ -39,8 +37,7 @@ Both MCP servers need **Python 3.10+** and **[uv](https://docs.astral.sh/uv/)** 
 
 ### Unity MCP — [MCP for Unity](https://github.com/CoplayDev/unity-mcp) (MIT)
 
-1. Unity → **Window → Package Manager → + → Add package from git URL**:
-   `https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main`
+1. The package (`com.coplaydev.unity-mcp`) is already installed in `Game/Packages/manifest.json`.
 2. Open its window (**Window → MCP for Unity**) and start the server. It listens on
    `http://localhost:8080/mcp`, which is what `.mcp.json` points to.
 3. In Claude Code, `/mcp` should show `unity` as connected while Unity is open.
@@ -66,5 +63,6 @@ localhost.
 
 - `design-concept`: drafts a new concept doc in `Design/Concepts/` from a rough idea.
   Try: *"make a design concept for a grappling hook ability"*.
+- `visual-concept`: manages versioned visual concepts (`v01`, `v02`, `LOG.md`, `approved/`) under `Design/References/`.
 
 Other helpful built-ins: `/init` (refresh CLAUDE.md later), `/code-review`, `/security-review`.
