@@ -23,7 +23,7 @@ The Milestone 1 slice plays as **Ren-only** (Tokage joins the playable crew imme
    - **Sector Climax (Tokage's Test):** Commanding Rui's lower enforcers as Rui's ward, **Tokage** secretly dispatches waves of **Street Enforcers** and **Heavy Riot Troopers** to test Ren's strength.
    - **Meeting Tokage:** Only after completing the Abandoned Sector does Tokage step out from the shadows. Impressed by Ren's strength, he moves in the shadows as **Ren's guide** into the City of Courage (hiding that he knows Rui is a good person and intends to let Ren pass).
 3. **Zone 2 — Neon City of Courage / Security District (~4–5 min):**
-   - Contrast shift into towering Japanese-cyberpunk neon streets (2.5D multi-layer parallax) with Tokage guiding from cover/rooftops via short active dialogue exchanges.
+   - Contrast shift into towering Japanese-cyberpunk neon streets (traditional hand-painted multi-layer parallax + heavy directional rain-streaked neon lighting) with Tokage guiding from cover/rooftops via short active dialogue exchanges.
    - Introduces **Elevated Marksmen / Drones** across gaps (rewarding mouse-aim Thread Teleport + aerial/fast follow-up combos).
    - **Rift #2 (`Brief Time Freeze`):** Security corridor with high-speed laser pulses / crushing machinery and Heavy Riot Troopers. Ren merges with a second Rift to unlock **Brief Time Freeze**, freezes a rapid barrier/crusher gate, and reaches the elevator/ascent to Rui's tower. *(Second Stabilized Rift checkpoint right before Rui.)*
 4. **Climax — Rui's Rooftop Arena (~3–4 min):**
@@ -39,7 +39,7 @@ The Milestone 1 slice plays as **Ren-only** (Tokage joins the playable crew imme
 - **Effect on backtracking:** Visible inert high-tier threads, locked alleys, and the sealed path back toward **Aethel's original mountain village & giant cave** tease later returns—setting up both discovering Rui's true final stand against Ryu and unlocking Aethel after Chapter 5's blackened world shift.
 
 ## Art & audio notes
-- **Visual pipeline (URP 2D):** 2.5D multi-layer parallax (Blender-rendered/layered depth planes + URP 2D neon bloom) behind Blender 3D-to-2D rendered sprites; 2D illustrated character portraits for dialogue with Tokage and Rui.
+- **Visual pipeline (URP 2D):** Lush hand-painted 2D living-illustration aesthetic—traditional multi-layer painted parallax backgrounds with painterly textures and heavy directional URP 2D lighting/bloom behind `512×512` painterly NPR Blender 3D-to-2D character sprites (with `_n.png` normal maps for dynamic directional lighting); hand-painted 2D illustrated character portraits for dialogue with Tokage and Rui. See [0005](../Decisions/0005-painterly-living-illustration-art-direction.md).
 - **Palette progression:** Fiery amber/ash (burning village) → muted wet slate, rusted steel, and flickering dead neon (Abandoned Sector) → vibrant cyan/magenta Japanese cyberpunk rain & signage (City of Courage) → dramatic storm-lit neon dojo skyline (Rui's tower).
 - **Audio:** Crackling embers & sudden silence at the first Rift; sparse ambient rain & distant city hum in the Abandoned Sector (*Hollow Knight* mood); driving cyberpunk synth/percussion escalating in combat (*Ultrakill* energy).
 

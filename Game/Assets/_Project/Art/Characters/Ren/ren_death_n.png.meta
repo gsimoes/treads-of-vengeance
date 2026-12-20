@@ -1,0 +1,4045 @@
+fileFormatVersion: 2
+guid: 230285c9b77b5a748bee6e28383a7c0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4013007392238921309
+    second: ren_death_n_0
+  - first:
+      213: -6693161038417933471
+    second: ren_death_n_1
+  - first:
+      213: -1945621887161447466
+    second: ren_death_n_2
+  - first:
+      213: -4120687894175752993
+    second: ren_death_n_3
+  - first:
+      213: 7878979854274104352
+    second: ren_death_n_4
+  - first:
+      213: -4246195226177560954
+    second: ren_death_n_5
+  - first:
+      213: 165594470553263741
+    second: ren_death_n_6
+  - first:
+      213: -6426731012743351471
+    second: ren_death_n_7
+  - first:
+      213: -7367716664945072937
+    second: ren_death_n_8
+  - first:
+      213: 2207519913228451840
+    second: ren_death_n_9
+  - first:
+      213: -5549921167950788479
+    second: ren_death_n_10
+  - first:
+      213: -6141494582639855066
+    second: ren_death_n_11
+  - first:
+      213: 2027554891584117190
+    second: ren_death_n_12
+  - first:
+      213: -2586351202310863507
+    second: ren_death_n_13
+  - first:
+      213: -1782774438979048575
+    second: ren_death_n_14
+  - first:
+      213: 4972608455991682238
+    second: ren_death_n_15
+  - first:
+      213: 4439775345560003655
+    second: ren_death_n_16
+  - first:
+      213: 1228271831428585219
+    second: ren_death_n_17
+  - first:
+      213: -2298118732633289355
+    second: ren_death_n_18
+  - first:
+      213: -7797677530791639507
+    second: ren_death_n_19
+  - first:
+      213: 2527330362078997488
+    second: ren_death_n_20
+  - first:
+      213: 1021571578482738304
+    second: ren_death_n_21
+  - first:
+      213: -5216358737731090654
+    second: ren_death_n_22
+  - first:
+      213: -1319216903167910774
+    second: ren_death_n_23
+  - first:
+      213: 7763324347374582501
+    second: ren_death_n_24
+  - first:
+      213: 1503338882916465146
+    second: ren_death_n_25
+  - first:
+      213: 4646227835437657159
+    second: ren_death_n_26
+  - first:
+      213: 1766103269949050556
+    second: ren_death_n_27
+  - first:
+      213: 8320183000345978633
+    second: ren_death_n_28
+  - first:
+      213: -2852031319789295376
+    second: ren_death_n_29
+  - first:
+      213: -4506490019707414384
+    second: ren_death_n_30
+  - first:
+      213: -494720455115194688
+    second: ren_death_n_31
+  - first:
+      213: 2845442122954610237
+    second: ren_death_n_32
+  - first:
+      213: 4858391864010347058
+    second: ren_death_n_33
+  - first:
+      213: -7651378623652175004
+    second: ren_death_n_34
+  - first:
+      213: -8474885352248149170
+    second: ren_death_n_35
+  - first:
+      213: -7649414521282416969
+    second: ren_death_n_36
+  - first:
+      213: -3049092222918578373
+    second: ren_death_n_37
+  - first:
+      213: -2300287145913970164
+    second: ren_death_n_38
+  - first:
+      213: 1995182641429565258
+    second: ren_death_n_39
+  - first:
+      213: 8574485627201285285
+    second: ren_death_n_40
+  - first:
+      213: 2734755821981504291
+    second: ren_death_n_41
+  - first:
+      213: 5054497515998629939
+    second: ren_death_n_42
+  - first:
+      213: 5827989550169900178
+    second: ren_death_n_43
+  - first:
+      213: -8982859838090383391
+    second: ren_death_n_44
+  - first:
+      213: 8464655179637731006
+    second: ren_death_n_45
+  - first:
+      213: -5614065667836582431
+    second: ren_death_n_46
+  - first:
+      213: 6464833784447922458
+    second: ren_death_n_47
+  - first:
+      213: -3678692236814411039
+    second: ren_death_n_48
+  - first:
+      213: -7720865639892845120
+    second: ren_death_n_49
+  - first:
+      213: -6322740700460175756
+    second: ren_death_n_50
+  - first:
+      213: -4948477714684682824
+    second: ren_death_n_51
+  - first:
+      213: -7570338244306580737
+    second: ren_death_n_52
+  - first:
+      213: 2948341948183697158
+    second: ren_death_n_53
+  - first:
+      213: -4179927232228771657
+    second: ren_death_n_54
+  - first:
+      213: 3183421930235834358
+    second: ren_death_n_55
+  - first:
+      213: -3642013723900973541
+    second: ren_death_n_56
+  - first:
+      213: -4659808816406221001
+    second: ren_death_n_57
+  - first:
+      213: -7927811482129260525
+    second: ren_death_n_58
+  - first:
+      213: 6682043296471129023
+    second: ren_death_n_59
+  - first:
+      213: 4315603801737959120
+    second: ren_death_n_60
+  - first:
+      213: 8713581700449593526
+    second: ren_death_n_61
+  - first:
+      213: 6372498506674820135
+    second: ren_death_n_62
+  - first:
+      213: -7120883263367251412
+    second: ren_death_n_63
+  - first:
+      213: 724208845270344222
+    second: ren_death_n_64
+  - first:
+      213: -1821517102663434048
+    second: ren_death_n_65
+  - first:
+      213: 5755599847132716823
+    second: ren_death_n_66
+  - first:
+      213: -1872901419130402406
+    second: ren_death_n_67
+  - first:
+      213: 1950911286478777091
+    second: ren_death_n_68
+  - first:
+      213: 8971391423058281043
+    second: ren_death_n_69
+  - first:
+      213: -2416217381881804728
+    second: ren_death_n_70
+  - first:
+      213: -1672096198988435327
+    second: ren_death_n_71
+  - first:
+      213: 7684161965829421785
+    second: ren_death_n_72
+  - first:
+      213: 2380369198966873468
+    second: ren_death_n_73
+  - first:
+      213: 7474490432576913496
+    second: ren_death_n_74
+  - first:
+      213: 7010525495531547785
+    second: ren_death_n_75
+  - first:
+      213: 5337317030296570203
+    second: ren_death_n_76
+  - first:
+      213: -4265013585895577687
+    second: ren_death_n_77
+  - first:
+      213: 2443606549563943197
+    second: ren_death_n_78
+  - first:
+      213: -3288186616068531551
+    second: ren_death_n_79
+  - first:
+      213: -7969178812129450617
+    second: ren_death_n_80
+  - first:
+      213: -3307663070034521566
+    second: ren_death_n_81
+  - first:
+      213: 2399424857611103587
+    second: ren_death_n_82
+  - first:
+      213: 2546737338086026302
+    second: ren_death_n_83
+  - first:
+      213: 3496792845626881335
+    second: ren_death_n_84
+  - first:
+      213: 7768487592293408312
+    second: ren_death_n_85
+  - first:
+      213: -3106738017640137214
+    second: ren_death_n_86
+  - first:
+      213: -6824653006465433160
+    second: ren_death_n_87
+  - first:
+      213: 6114033231916160166
+    second: ren_death_n_88
+  - first:
+      213: -6078077323869804653
+    second: ren_death_n_89
+  - first:
+      213: 3787512512943974957
+    second: ren_death_n_90
+  - first:
+      213: -719722693061003536
+    second: ren_death_n_91
+  - first:
+      213: 2884072668159539951
+    second: ren_death_n_92
+  - first:
+      213: -108885019510383836
+    second: ren_death_n_93
+  - first:
+      213: -5790358089357942138
+    second: ren_death_n_94
+  - first:
+      213: 6667067287537211424
+    second: ren_death_n_95
+  - first:
+      213: -543109013801237108
+    second: ren_death_n_96
+  - first:
+      213: 553082789738531645
+    second: ren_death_n_97
+  - first:
+      213: 1107024678345855568
+    second: ren_death_n_98
+  - first:
+      213: -8750010717091326271
+    second: ren_death_n_99
+  - first:
+      213: 645284763871229248
+    second: ren_death_n_100
+  - first:
+      213: -1576276251965553844
+    second: ren_death_n_101
+  - first:
+      213: 6208709787626023308
+    second: ren_death_n_102
+  - first:
+      213: -2247435672836273069
+    second: ren_death_n_103
+  - first:
+      213: -3752611540572601343
+    second: ren_death_n_104
+  - first:
+      213: -6094610221884447374
+    second: ren_death_n_105
+  - first:
+      213: 6305966560350287174
+    second: ren_death_n_106
+  - first:
+      213: 6884385033041674688
+    second: ren_death_n_107
+  - first:
+      213: -5212281661288810348
+    second: ren_death_n_108
+  - first:
+      213: 4144239294624391310
+    second: ren_death_n_109
+  - first:
+      213: 4382252415379138236
+    second: ren_death_n_110
+  - first:
+      213: -6150615228295252612
+    second: ren_death_n_111
+  - first:
+      213: 2955509464673029281
+    second: ren_death_n_112
+  - first:
+      213: -7950216891195693937
+    second: ren_death_n_113
+  - first:
+      213: -3890913748026748765
+    second: ren_death_n_114
+  - first:
+      213: -1675383507956438266
+    second: ren_death_n_115
+  - first:
+      213: -8986625678756749344
+    second: ren_death_n_116
+  - first:
+      213: 4899007788671390460
+    second: ren_death_n_117
+  - first:
+      213: 3329745425149403754
+    second: ren_death_n_118
+  - first:
+      213: 5238131388275906891
+    second: ren_death_n_119
+  - first:
+      213: 201630811735249855
+    second: ren_death_n_120
+  - first:
+      213: 4293954165249737360
+    second: ren_death_n_121
+  - first:
+      213: -1268116280574920593
+    second: ren_death_n_122
+  - first:
+      213: -5514482987496114495
+    second: ren_death_n_123
+  - first:
+      213: -4628271081832472217
+    second: ren_death_n_124
+  - first:
+      213: -1106221793000340176
+    second: ren_death_n_125
+  - first:
+      213: -2842363235455060398
+    second: ren_death_n_126
+  - first:
+      213: 9044790597636603503
+    second: ren_death_n_127
+  - first:
+      213: -216124681704668742
+    second: ren_death_n_128
+  - first:
+      213: 6273487526776917049
+    second: ren_death_n_129
+  - first:
+      213: -6903943420431997911
+    second: ren_death_n_130
+  - first:
+      213: 4107738171368284027
+    second: ren_death_n_131
+  - first:
+      213: 1244870872674402943
+    second: ren_death_n_132
+  - first:
+      213: -1614134798465869880
+    second: ren_death_n_133
+  - first:
+      213: 3490521047690217196
+    second: ren_death_n_134
+  - first:
+      213: -464306180878535519
+    second: ren_death_n_135
+  - first:
+      213: -189480390159453794
+    second: ren_death_n_136
+  - first:
+      213: -4054752072657529899
+    second: ren_death_n_137
+  - first:
+      213: -5752057664143691077
+    second: ren_death_n_138
+  - first:
+      213: -256196423948610209
+    second: ren_death_n_139
+  - first:
+      213: -7954525538510445019
+    second: ren_death_n_140
+  - first:
+      213: -1358988916302720420
+    second: ren_death_n_141
+  - first:
+      213: 8282699113325271076
+    second: ren_death_n_142
+  - first:
+      213: -1375128909602823699
+    second: ren_death_n_143
+  - first:
+      213: 5165297390603733867
+    second: ren_death_n_144
+  - first:
+      213: -4724338021595824393
+    second: ren_death_n_145
+  - first:
+      213: -1692205943537335522
+    second: ren_death_n_146
+  - first:
+      213: -1624112281823829443
+    second: ren_death_n_147
+  - first:
+      213: 7939411527002605680
+    second: ren_death_n_148
+  - first:
+      213: 8747169683392740943
+    second: ren_death_n_149
+  - first:
+      213: 6596186783821606643
+    second: ren_death_n_150
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_death_n_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56ea6f16f011b730800000000000000
+      internalID: 4013007392238921309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_1
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 23
+        width: 177
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b4d985f7d1d13a0800000000000000
+      internalID: -6693161038417933471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_2
+      rect:
+        serializedVersion: 2
+        x: 6470
+        y: 209
+        width: 57
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db4484b333cff4e0800000000000000
+      internalID: -1945621887161447466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_3
+      rect:
+        serializedVersion: 2
+        x: 6827
+        y: 232
+        width: 144
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdcd66d413060d6c0800000000000000
+      internalID: -4120687894175752993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_4
+      rect:
+        serializedVersion: 2
+        x: 6914
+        y: 380
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c877ece62c75d60800000000000000
+      internalID: 7878979854274104352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_5
+      rect:
+        serializedVersion: 2
+        x: 6921
+        y: 233
+        width: 63
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e1ab860fb7215c0800000000000000
+      internalID: -4246195226177560954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_6
+      rect:
+        serializedVersion: 2
+        x: 6935
+        y: 233
+        width: 63
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e981a2b4f4c4200800000000000000
+      internalID: 165594470553263741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_7
+      rect:
+        serializedVersion: 2
+        x: 6949
+        y: 232
+        width: 63
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1533276b13aafc6a0800000000000000
+      internalID: -6426731012743351471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_8
+      rect:
+        serializedVersion: 2
+        x: 6964
+        y: 232
+        width: 64
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d42934aabc90c990800000000000000
+      internalID: -7367716664945072937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_9
+      rect:
+        serializedVersion: 2
+        x: 6980
+        y: 232
+        width: 64
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00045964aafa2ae10800000000000000
+      internalID: 2207519913228451840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_10
+      rect:
+        serializedVersion: 2
+        x: 7328
+        y: 246
+        width: 140
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1884fdc3a18baf2b0800000000000000
+      internalID: -5549921167950788479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_11
+      rect:
+        serializedVersion: 2
+        x: 7413
+        y: 248
+        width: 71
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62af3c3573705caa0800000000000000
+      internalID: -6141494582639855066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_12
+      rect:
+        serializedVersion: 2
+        x: 7426
+        y: 248
+        width: 73
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c91a737e62532c10800000000000000
+      internalID: 2027554891584117190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_13
+      rect:
+        serializedVersion: 2
+        x: 7444
+        y: 249
+        width: 70
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d654bd9d84f6b1cd0800000000000000
+      internalID: -2586351202310863507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_14
+      rect:
+        serializedVersion: 2
+        x: 7459
+        y: 248
+        width: 108
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18be102e7105247e0800000000000000
+      internalID: -1782774438979048575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_15
+      rect:
+        serializedVersion: 2
+        x: 7828
+        y: 254
+        width: 125
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4ec727b01420540800000000000000
+      internalID: 4972608455991682238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_16
+      rect:
+        serializedVersion: 2
+        x: 7893
+        y: 255
+        width: 71
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74424a267204d9d30800000000000000
+      internalID: 4439775345560003655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_17
+      rect:
+        serializedVersion: 2
+        x: 7909
+        y: 254
+        width: 75
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3075be719b2bb0110800000000000000
+      internalID: 1228271831428585219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_18
+      rect:
+        serializedVersion: 2
+        x: 7925
+        y: 255
+        width: 76
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57dc8b940317b10e0800000000000000
+      internalID: -2298118732633289355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_19
+      rect:
+        serializedVersion: 2
+        x: 7942
+        y: 255
+        width: 77
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d268e10899519c390800000000000000
+      internalID: -7797677530791639507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_20
+      rect:
+        serializedVersion: 2
+        x: 7960
+        y: 250
+        width: 77
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb27cde291e21320800000000000000
+      internalID: 2527330362078997488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_21
+      rect:
+        serializedVersion: 2
+        x: 7978
+        y: 255
+        width: 78
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084491820f95d2e00800000000000000
+      internalID: 1021571578482738304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_22
+      rect:
+        serializedVersion: 2
+        x: 7997
+        y: 254
+        width: 78
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22788809d55cb97b0800000000000000
+      internalID: -5216358737731090654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_23
+      rect:
+        serializedVersion: 2
+        x: 8017
+        y: 254
+        width: 80
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c5cf0573331bde0800000000000000
+      internalID: -1319216903167910774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_24
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 23
+        width: 213
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea3761bc5edcbb60800000000000000
+      internalID: 7763324347374582501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_25
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 23
+        width: 201
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9b44dbfbeecd410800000000000000
+      internalID: 1503338882916465146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_26
+      rect:
+        serializedVersion: 2
+        x: 5877
+        y: 347
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c2bcc7997ba7040800000000000000
+      internalID: 4646227835437657159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_27
+      rect:
+        serializedVersion: 2
+        x: 6318
+        y: 209
+        width: 157
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe08f91195728810800000000000000
+      internalID: 1766103269949050556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_28
+      rect:
+        serializedVersion: 2
+        x: 6429
+        y: 209
+        width: 58
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907add94b5a377370800000000000000
+      internalID: 8320183000345978633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_29
+      rect:
+        serializedVersion: 2
+        x: 6442
+        y: 209
+        width: 57
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8aba710ac8b68d0800000000000000
+      internalID: -2852031319789295376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_30
+      rect:
+        serializedVersion: 2
+        x: 6456
+        y: 209
+        width: 57
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0981f77143bb571c0800000000000000
+      internalID: -4506490019707414384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_31
+      rect:
+        serializedVersion: 2
+        x: 6817
+        y: 345
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce3db10e566229f0800000000000000
+      internalID: -494720455115194688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_32
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 23
+        width: 173
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3694a7f88a0d7720800000000000000
+      internalID: 2845442122954610237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_33
+      rect:
+        serializedVersion: 2
+        x: 2742
+        y: 23
+        width: 165
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2321cf1d8a97c6340800000000000000
+      internalID: 4858391864010347058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_34
+      rect:
+        serializedVersion: 2
+        x: 5320
+        y: 322
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463e1373ea7d0d590800000000000000
+      internalID: -7651378623652175004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_35
+      rect:
+        serializedVersion: 2
+        x: 5376
+        y: 326
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b761b8ca8236a80800000000000000
+      internalID: -8474885352248149170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_36
+      rect:
+        serializedVersion: 2
+        x: 5806
+        y: 180
+        width: 183
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be2f3f6502d7d590800000000000000
+      internalID: -7649414521282416969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_37
+      rect:
+        serializedVersion: 2
+        x: 5950
+        y: 180
+        width: 77
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f288d27c27fa5d0800000000000000
+      internalID: -3049092222918578373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_38
+      rect:
+        serializedVersion: 2
+        x: 3242
+        y: 23
+        width: 199
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02966a370db310e0800000000000000
+      internalID: -2300287145913970164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_39
+      rect:
+        serializedVersion: 2
+        x: 3871
+        y: 304
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f4f6c9a0050bb10800000000000000
+      internalID: 1995182641429565258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_40
+      rect:
+        serializedVersion: 2
+        x: 4289
+        y: 307
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac66059f31bef670800000000000000
+      internalID: 8574485627201285285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_41
+      rect:
+        serializedVersion: 2
+        x: 4379
+        y: 296
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32393a44eedc3f520800000000000000
+      internalID: 2734755821981504291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_42
+      rect:
+        serializedVersion: 2
+        x: 5289
+        y: 307
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330513ff5be252640800000000000000
+      internalID: 5054497515998629939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_43
+      rect:
+        serializedVersion: 2
+        x: 5394
+        y: 307
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294c09c2e9d21e050800000000000000
+      internalID: 5827989550169900178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_44
+      rect:
+        serializedVersion: 2
+        x: 5791
+        y: 306
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efef7b0298765380800000000000000
+      internalID: -8982859838090383391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_45
+      rect:
+        serializedVersion: 2
+        x: 7032
+        y: 297
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe2a78c90f787570800000000000000
+      internalID: 8464655179637731006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_46
+      rect:
+        serializedVersion: 2
+        x: 3758
+        y: 27
+        width: 205
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e562ea0505d612b0800000000000000
+      internalID: -5614065667836582431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_47
+      rect:
+        serializedVersion: 2
+        x: 4938
+        y: 292
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1176f52314b7b950800000000000000
+      internalID: 6464833784447922458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_48
+      rect:
+        serializedVersion: 2
+        x: 5294
+        y: 141
+        width: 224
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea90b2b6e8a2fcc0800000000000000
+      internalID: -3678692236814411039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_49
+      rect:
+        serializedVersion: 2
+        x: 5315
+        y: 292
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdfaaf7b99f9d490800000000000000
+      internalID: -7720865639892845120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_50
+      rect:
+        serializedVersion: 2
+        x: 5408
+        y: 297
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47eaa2e05dc1148a0800000000000000
+      internalID: -6322740700460175756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_51
+      rect:
+        serializedVersion: 2
+        x: 5455
+        y: 288
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd58459cb9735bb0800000000000000
+      internalID: -4948477714684682824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_52
+      rect:
+        serializedVersion: 2
+        x: 4753
+        y: 283
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa4d86e971c0f690800000000000000
+      internalID: -7570338244306580737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_53
+      rect:
+        serializedVersion: 2
+        x: 4847
+        y: 274
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6075fd1816d9ae820800000000000000
+      internalID: 2948341948183697158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_54
+      rect:
+        serializedVersion: 2
+        x: 4908
+        y: 276
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8b508145aedf5c0800000000000000
+      internalID: -4179927232228771657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_55
+      rect:
+        serializedVersion: 2
+        x: 7313
+        y: 276
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff25e90169cd2c20800000000000000
+      internalID: 3183421930235834358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_56
+      rect:
+        serializedVersion: 2
+        x: 4270
+        y: 60
+        width: 214
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ee8c770d7f47dc0800000000000000
+      internalID: -3642013723900973541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_57
+      rect:
+        serializedVersion: 2
+        x: 4804
+        y: 269
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fafd8f198055fb0800000000000000
+      internalID: -4659808816406221001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_58
+      rect:
+        serializedVersion: 2
+        x: 4878
+        y: 257
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3102c69d571caf190800000000000000
+      internalID: -7927811482129260525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_59
+      rect:
+        serializedVersion: 2
+        x: 6295
+        y: 265
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb11f3a9f26bbc50800000000000000
+      internalID: 6682043296471129023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_60
+      rect:
+        serializedVersion: 2
+        x: 3434
+        y: 257
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d69ae9eaca14eb30800000000000000
+      internalID: 4315603801737959120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_61
+      rect:
+        serializedVersion: 2
+        x: 3735
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b864a8d36cdce870800000000000000
+      internalID: 8713581700449593526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_62
+      rect:
+        serializedVersion: 2
+        x: 4780
+        y: 252
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7245f0ef0a9af6850800000000000000
+      internalID: 6372498506674820135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_63
+      rect:
+        serializedVersion: 2
+        x: 4782
+        y: 100
+        width: 215
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a78f7666a8d2d90800000000000000
+      internalID: -7120883263367251412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_64
+      rect:
+        serializedVersion: 2
+        x: 6532
+        y: 254
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12e8859b18ec0a00800000000000000
+      internalID: 724208845270344222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_65
+      rect:
+        serializedVersion: 2
+        x: 6799
+        y: 249
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0827f88dba8b6e0800000000000000
+      internalID: -1821517102663434048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_66
+      rect:
+        serializedVersion: 2
+        x: 2923
+        y: 245
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f53a5019fffdf40800000000000000
+      internalID: 5755599847132716823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_67
+      rect:
+        serializedVersion: 2
+        x: 4771
+        y: 238
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a994865151e1206e0800000000000000
+      internalID: -1872901419130402406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_68
+      rect:
+        serializedVersion: 2
+        x: 5285
+        y: 246
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b2eda8a77031b10800000000000000
+      internalID: 1950911286478777091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_69
+      rect:
+        serializedVersion: 2
+        x: 7828
+        y: 247
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352006087f8c08c70800000000000000
+      internalID: 8971391423058281043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_70
+      rect:
+        serializedVersion: 2
+        x: 7880
+        y: 239
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8488fc4c71fd77ed0800000000000000
+      internalID: -2416217381881804728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_71
+      rect:
+        serializedVersion: 2
+        x: 5779
+        y: 230
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180730dbd558bc8e0800000000000000
+      internalID: -1672096198988435327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_72
+      rect:
+        serializedVersion: 2
+        x: 7487
+        y: 227
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da74d17890a3aa60800000000000000
+      internalID: 7684161965829421785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_73
+      rect:
+        serializedVersion: 2
+        x: 7898
+        y: 236
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d93babc25c80120800000000000000
+      internalID: 2380369198966873468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_74
+      rect:
+        serializedVersion: 2
+        x: 7900
+        y: 228
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8508dc66279bab760800000000000000
+      internalID: 7474490432576913496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_75
+      rect:
+        serializedVersion: 2
+        x: 7931
+        y: 225
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c2af97bc36a4160800000000000000
+      internalID: 7010525495531547785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_76
+      rect:
+        serializedVersion: 2
+        x: 3204
+        y: 218
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59487c8f85f11a40800000000000000
+      internalID: 5337317030296570203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_77
+      rect:
+        serializedVersion: 2
+        x: 6295
+        y: 225
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7aa7a9db0afc4c0800000000000000
+      internalID: -4265013585895577687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_78
+      rect:
+        serializedVersion: 2
+        x: 6851
+        y: 221
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19a395c53f69e120800000000000000
+      internalID: 2443606549563943197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_79
+      rect:
+        serializedVersion: 2
+        x: 6887
+        y: 213
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa9a0ab1b30e52d0800000000000000
+      internalID: -3288186616068531551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_80
+      rect:
+        serializedVersion: 2
+        x: 7360
+        y: 222
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7856477c71ac76190800000000000000
+      internalID: -7969178812129450617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_81
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 216
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2221ae966f1d812d0800000000000000
+      internalID: -3307663070034521566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_82
+      rect:
+        serializedVersion: 2
+        x: 4768
+        y: 215
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36de62ff1387c4120800000000000000
+      internalID: 2399424857611103587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_83
+      rect:
+        serializedVersion: 2
+        x: 6297
+        y: 209
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c67d4ad14d75320800000000000000
+      internalID: 2546737338086026302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_84
+      rect:
+        serializedVersion: 2
+        x: 6814
+        y: 208
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735b7b8f09a178030800000000000000
+      internalID: 3496792845626881335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_85
+      rect:
+        serializedVersion: 2
+        x: 7022
+        y: 216
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e9da45e463fcb60800000000000000
+      internalID: 7768487592293408312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_86
+      rect:
+        serializedVersion: 2
+        x: 7395
+        y: 209
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ebb50bb36a2e4d0800000000000000
+      internalID: -3106738017640137214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_87
+      rect:
+        serializedVersion: 2
+        x: 7478
+        y: 216
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1835acf36f941a0800000000000000
+      internalID: -6824653006465433160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_88
+      rect:
+        serializedVersion: 2
+        x: 8026
+        y: 212
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4db45b4d869d450800000000000000
+      internalID: 6114033231916160166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_89
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 203
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397226180e456aba0800000000000000
+      internalID: -6078077323869804653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_90
+      rect:
+        serializedVersion: 2
+        x: 2908
+        y: 195
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a6f5c3092ff8430800000000000000
+      internalID: 3787512512943974957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_91
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 203
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6bf4f16080306f0800000000000000
+      internalID: -719722693061003536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_92
+      rect:
+        serializedVersion: 2
+        x: 5254
+        y: 200
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaff0cafc8460820800000000000000
+      internalID: 2884072668159539951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_93
+      rect:
+        serializedVersion: 2
+        x: 7901
+        y: 193
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bd8b2d6a92d7ef0800000000000000
+      internalID: -108885019510383836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_94
+      rect:
+        serializedVersion: 2
+        x: 7964
+        y: 188
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682a2811ff384afa0800000000000000
+      internalID: -5790358089357942138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_95
+      rect:
+        serializedVersion: 2
+        x: 5291
+        y: 186
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0285847df5e268c50800000000000000
+      internalID: 6667067287537211424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_96
+      rect:
+        serializedVersion: 2
+        x: 6328
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85801eba3d7678f0800000000000000
+      internalID: -543109013801237108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_97
+      rect:
+        serializedVersion: 2
+        x: 6344
+        y: 189
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b4fbdedd1fca700800000000000000
+      internalID: 553082789738531645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_98
+      rect:
+        serializedVersion: 2
+        x: 6357
+        y: 182
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05255666411fc5f00800000000000000
+      internalID: 1107024678345855568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_99
+      rect:
+        serializedVersion: 2
+        x: 6935
+        y: 185
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c619e2cc97b19680800000000000000
+      internalID: -8750010717091326271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_100
+      rect:
+        serializedVersion: 2
+        x: 6965
+        y: 178
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0453489e21384f800800000000000000
+      internalID: 645284763871229248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_101
+      rect:
+        serializedVersion: 2
+        x: 7348
+        y: 183
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4385bda911ff1ae0800000000000000
+      internalID: -1576276251965553844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_102
+      rect:
+        serializedVersion: 2
+        x: 7453
+        y: 181
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89a0fc18a4c92650800000000000000
+      internalID: 6208709787626023308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_103
+      rect:
+        serializedVersion: 2
+        x: 2945
+        y: 180
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c8d09b9218fc0e0800000000000000
+      internalID: -2247435672836273069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_104
+      rect:
+        serializedVersion: 2
+        x: 3965
+        y: 176
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1048320afab0cebc0800000000000000
+      internalID: -3752611540572601343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_105
+      rect:
+        serializedVersion: 2
+        x: 4219
+        y: 181
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275ec183b489b6ba0800000000000000
+      internalID: -6094610221884447374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_106
+      rect:
+        serializedVersion: 2
+        x: 6007
+        y: 178
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645bb2b1d2b438750800000000000000
+      internalID: 6305966560350287174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_107
+      rect:
+        serializedVersion: 2
+        x: 6391
+        y: 178
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1077766bf3a8f50800000000000000
+      internalID: 6884385033041674688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_108
+      rect:
+        serializedVersion: 2
+        x: 6429
+        y: 175
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498f895e1714aa7b0800000000000000
+      internalID: -5212281661288810348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_109
+      rect:
+        serializedVersion: 2
+        x: 6469
+        y: 173
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e806d4c6eab438930800000000000000
+      internalID: 4144239294624391310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_110
+      rect:
+        serializedVersion: 2
+        x: 3204
+        y: 165
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb665c68a53e0dc30800000000000000
+      internalID: 4382252415379138236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_111
+      rect:
+        serializedVersion: 2
+        x: 3431
+        y: 164
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c757a578900a4aaa0800000000000000
+      internalID: -6150615228295252612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_112
+      rect:
+        serializedVersion: 2
+        x: 5774
+        y: 164
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac042cf234140920800000000000000
+      internalID: 2955509464673029281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_113
+      rect:
+        serializedVersion: 2
+        x: 5958
+        y: 172
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8468f80cd72ba190800000000000000
+      internalID: -7950216891195693937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_114
+      rect:
+        serializedVersion: 2
+        x: 6510
+        y: 167
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a09e25af82b00ac0800000000000000
+      internalID: -3890913748026748765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_115
+      rect:
+        serializedVersion: 2
+        x: 6999
+        y: 165
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b65b97397dfb8e0800000000000000
+      internalID: -1675383507956438266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_116
+      rect:
+        serializedVersion: 2
+        x: 7391
+        y: 166
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efdc40fe87194380800000000000000
+      internalID: -8986625678756749344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_117
+      rect:
+        serializedVersion: 2
+        x: 7460
+        y: 166
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf251a3b0a5ccf340800000000000000
+      internalID: 4899007788671390460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_118
+      rect:
+        serializedVersion: 2
+        x: 7524
+        y: 163
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62238a82d1a53e20800000000000000
+      internalID: 3329745425149403754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_119
+      rect:
+        serializedVersion: 2
+        x: 4261
+        y: 161
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49520daeb491b840800000000000000
+      internalID: 5238131388275906891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_120
+      rect:
+        serializedVersion: 2
+        x: 4480
+        y: 154
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3d04da7265cc200800000000000000
+      internalID: 201630811735249855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_121
+      rect:
+        serializedVersion: 2
+        x: 5920
+        y: 158
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092058d1090379b30800000000000000
+      internalID: 4293954165249737360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_122
+      rect:
+        serializedVersion: 2
+        x: 6489
+        y: 152
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68317a26feb66ee0800000000000000
+      internalID: -1268116280574920593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_123
+      rect:
+        serializedVersion: 2
+        x: 6880
+        y: 156
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6fb5a90fe9873b0800000000000000
+      internalID: -5514482987496114495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_124
+      rect:
+        serializedVersion: 2
+        x: 7427
+        y: 148
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761a92309f315cfb0800000000000000
+      internalID: -4628271081832472217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_125
+      rect:
+        serializedVersion: 2
+        x: 7995
+        y: 158
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0354b69e329e5a0f0800000000000000
+      internalID: -1106221793000340176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_126
+      rect:
+        serializedVersion: 2
+        x: 8003
+        y: 151
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256321462b5ed88d0800000000000000
+      internalID: -2842363235455060398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_127
+      rect:
+        serializedVersion: 2
+        x: 2717
+        y: 149
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e3cef802d858d70800000000000000
+      internalID: 9044790597636603503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_128
+      rect:
+        serializedVersion: 2
+        x: 3972
+        y: 147
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab18ccf3fbb200df0800000000000000
+      internalID: -216124681704668742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_129
+      rect:
+        serializedVersion: 2
+        x: 5790
+        y: 151
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cc160daa7ef0750800000000000000
+      internalID: 6273487526776917049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_130
+      rect:
+        serializedVersion: 2
+        x: 5836
+        y: 136
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92461cba9044030a0800000000000000
+      internalID: -6903943420431997911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_131
+      rect:
+        serializedVersion: 2
+        x: 5873
+        y: 123
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f18b66a1e910930800000000000000
+      internalID: 4107738171368284027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_132
+      rect:
+        serializedVersion: 2
+        x: 6362
+        y: 147
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f720dfc867ba64110800000000000000
+      internalID: 1244870872674402943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_133
+      rect:
+        serializedVersion: 2
+        x: 6414
+        y: 143
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c758dde3f07999e0800000000000000
+      internalID: -1614134798465869880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_134
+      rect:
+        serializedVersion: 2
+        x: 6826
+        y: 139
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce689983662d07030800000000000000
+      internalID: 3490521047690217196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_135
+      rect:
+        serializedVersion: 2
+        x: 7879
+        y: 145
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a477bd0df37e89f0800000000000000
+      internalID: -464306180878535519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_136
+      rect:
+        serializedVersion: 2
+        x: 2739
+        y: 138
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91b4acc694de5df0800000000000000
+      internalID: -189480390159453794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_137
+      rect:
+        serializedVersion: 2
+        x: 3734
+        y: 135
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d318f01970aab7c0800000000000000
+      internalID: -4054752072657529899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_138
+      rect:
+        serializedVersion: 2
+        x: 4265
+        y: 130
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2f629b7069c20b0800000000000000
+      internalID: -5752057664143691077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_139
+      rect:
+        serializedVersion: 2
+        x: 5313
+        y: 123
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5551d5b5bec17cf0800000000000000
+      internalID: -256196423948610209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_140
+      rect:
+        serializedVersion: 2
+        x: 5385
+        y: 130
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526ef48ea29db9190800000000000000
+      internalID: -7954525538510445019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_141
+      rect:
+        serializedVersion: 2
+        x: 5415
+        y: 134
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c525516e7c6e32de0800000000000000
+      internalID: -1358988916302720420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_142
+      rect:
+        serializedVersion: 2
+        x: 6889
+        y: 136
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428123fb5fe02f270800000000000000
+      internalID: 8282699113325271076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_143
+      rect:
+        serializedVersion: 2
+        x: 3237
+        y: 121
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1e0ceda8f8aece0800000000000000
+      internalID: -1375128909602823699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_144
+      rect:
+        serializedVersion: 2
+        x: 5913
+        y: 124
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b003e1c92dea740800000000000000
+      internalID: 5165297390603733867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_145
+      rect:
+        serializedVersion: 2
+        x: 5975
+        y: 126
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7feb8e79997cf6eb0800000000000000
+      internalID: -4724338021595824393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_146
+      rect:
+        serializedVersion: 2
+        x: 6915
+        y: 124
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1307a8f8a31488e0800000000000000
+      internalID: -1692205943537335522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_147
+      rect:
+        serializedVersion: 2
+        x: 2905
+        y: 45
+        width: 13
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32aa8e0c7ef579e0800000000000000
+      internalID: -1624112281823829443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_148
+      rect:
+        serializedVersion: 2
+        x: 3443
+        y: 111
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078c1a018b47e2e60800000000000000
+      internalID: 7939411527002605680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_149
+      rect:
+        serializedVersion: 2
+        x: 5379
+        y: 94
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4eb0b88b70346970800000000000000
+      internalID: 8747169683392740943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_n_150
+      rect:
+        serializedVersion: 2
+        x: 2727
+        y: 44
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe20d98eec5a8b50800000000000000
+      internalID: 6596186783821606643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_death_n_0: 4013007392238921309
+      ren_death_n_1: -6693161038417933471
+      ren_death_n_10: -5549921167950788479
+      ren_death_n_100: 645284763871229248
+      ren_death_n_101: -1576276251965553844
+      ren_death_n_102: 6208709787626023308
+      ren_death_n_103: -2247435672836273069
+      ren_death_n_104: -3752611540572601343
+      ren_death_n_105: -6094610221884447374
+      ren_death_n_106: 6305966560350287174
+      ren_death_n_107: 6884385033041674688
+      ren_death_n_108: -5212281661288810348
+      ren_death_n_109: 4144239294624391310
+      ren_death_n_11: -6141494582639855066
+      ren_death_n_110: 4382252415379138236
+      ren_death_n_111: -6150615228295252612
+      ren_death_n_112: 2955509464673029281
+      ren_death_n_113: -7950216891195693937
+      ren_death_n_114: -3890913748026748765
+      ren_death_n_115: -1675383507956438266
+      ren_death_n_116: -8986625678756749344
+      ren_death_n_117: 4899007788671390460
+      ren_death_n_118: 3329745425149403754
+      ren_death_n_119: 5238131388275906891
+      ren_death_n_12: 2027554891584117190
+      ren_death_n_120: 201630811735249855
+      ren_death_n_121: 4293954165249737360
+      ren_death_n_122: -1268116280574920593
+      ren_death_n_123: -5514482987496114495
+      ren_death_n_124: -4628271081832472217
+      ren_death_n_125: -1106221793000340176
+      ren_death_n_126: -2842363235455060398
+      ren_death_n_127: 9044790597636603503
+      ren_death_n_128: -216124681704668742
+      ren_death_n_129: 6273487526776917049
+      ren_death_n_13: -2586351202310863507
+      ren_death_n_130: -6903943420431997911
+      ren_death_n_131: 4107738171368284027
+      ren_death_n_132: 1244870872674402943
+      ren_death_n_133: -1614134798465869880
+      ren_death_n_134: 3490521047690217196
+      ren_death_n_135: -464306180878535519
+      ren_death_n_136: -189480390159453794
+      ren_death_n_137: -4054752072657529899
+      ren_death_n_138: -5752057664143691077
+      ren_death_n_139: -256196423948610209
+      ren_death_n_14: -1782774438979048575
+      ren_death_n_140: -7954525538510445019
+      ren_death_n_141: -1358988916302720420
+      ren_death_n_142: 8282699113325271076
+      ren_death_n_143: -1375128909602823699
+      ren_death_n_144: 5165297390603733867
+      ren_death_n_145: -4724338021595824393
+      ren_death_n_146: -1692205943537335522
+      ren_death_n_147: -1624112281823829443
+      ren_death_n_148: 7939411527002605680
+      ren_death_n_149: 8747169683392740943
+      ren_death_n_15: 4972608455991682238
+      ren_death_n_150: 6596186783821606643
+      ren_death_n_16: 4439775345560003655
+      ren_death_n_17: 1228271831428585219
+      ren_death_n_18: -2298118732633289355
+      ren_death_n_19: -7797677530791639507
+      ren_death_n_2: -1945621887161447466
+      ren_death_n_20: 2527330362078997488
+      ren_death_n_21: 1021571578482738304
+      ren_death_n_22: -5216358737731090654
+      ren_death_n_23: -1319216903167910774
+      ren_death_n_24: 7763324347374582501
+      ren_death_n_25: 1503338882916465146
+      ren_death_n_26: 4646227835437657159
+      ren_death_n_27: 1766103269949050556
+      ren_death_n_28: 8320183000345978633
+      ren_death_n_29: -2852031319789295376
+      ren_death_n_3: -4120687894175752993
+      ren_death_n_30: -4506490019707414384
+      ren_death_n_31: -494720455115194688
+      ren_death_n_32: 2845442122954610237
+      ren_death_n_33: 4858391864010347058
+      ren_death_n_34: -7651378623652175004
+      ren_death_n_35: -8474885352248149170
+      ren_death_n_36: -7649414521282416969
+      ren_death_n_37: -3049092222918578373
+      ren_death_n_38: -2300287145913970164
+      ren_death_n_39: 1995182641429565258
+      ren_death_n_4: 7878979854274104352
+      ren_death_n_40: 8574485627201285285
+      ren_death_n_41: 2734755821981504291
+      ren_death_n_42: 5054497515998629939
+      ren_death_n_43: 5827989550169900178
+      ren_death_n_44: -8982859838090383391
+      ren_death_n_45: 8464655179637731006
+      ren_death_n_46: -5614065667836582431
+      ren_death_n_47: 6464833784447922458
+      ren_death_n_48: -3678692236814411039
+      ren_death_n_49: -7720865639892845120
+      ren_death_n_5: -4246195226177560954
+      ren_death_n_50: -6322740700460175756
+      ren_death_n_51: -4948477714684682824
+      ren_death_n_52: -7570338244306580737
+      ren_death_n_53: 2948341948183697158
+      ren_death_n_54: -4179927232228771657
+      ren_death_n_55: 3183421930235834358
+      ren_death_n_56: -3642013723900973541
+      ren_death_n_57: -4659808816406221001
+      ren_death_n_58: -7927811482129260525
+      ren_death_n_59: 6682043296471129023
+      ren_death_n_6: 165594470553263741
+      ren_death_n_60: 4315603801737959120
+      ren_death_n_61: 8713581700449593526
+      ren_death_n_62: 6372498506674820135
+      ren_death_n_63: -7120883263367251412
+      ren_death_n_64: 724208845270344222
+      ren_death_n_65: -1821517102663434048
+      ren_death_n_66: 5755599847132716823
+      ren_death_n_67: -1872901419130402406
+      ren_death_n_68: 1950911286478777091
+      ren_death_n_69: 8971391423058281043
+      ren_death_n_7: -6426731012743351471
+      ren_death_n_70: -2416217381881804728
+      ren_death_n_71: -1672096198988435327
+      ren_death_n_72: 7684161965829421785
+      ren_death_n_73: 2380369198966873468
+      ren_death_n_74: 7474490432576913496
+      ren_death_n_75: 7010525495531547785
+      ren_death_n_76: 5337317030296570203
+      ren_death_n_77: -4265013585895577687
+      ren_death_n_78: 2443606549563943197
+      ren_death_n_79: -3288186616068531551
+      ren_death_n_8: -7367716664945072937
+      ren_death_n_80: -7969178812129450617
+      ren_death_n_81: -3307663070034521566
+      ren_death_n_82: 2399424857611103587
+      ren_death_n_83: 2546737338086026302
+      ren_death_n_84: 3496792845626881335
+      ren_death_n_85: 7768487592293408312
+      ren_death_n_86: -3106738017640137214
+      ren_death_n_87: -6824653006465433160
+      ren_death_n_88: 6114033231916160166
+      ren_death_n_89: -6078077323869804653
+      ren_death_n_9: 2207519913228451840
+      ren_death_n_90: 3787512512943974957
+      ren_death_n_91: -719722693061003536
+      ren_death_n_92: 2884072668159539951
+      ren_death_n_93: -108885019510383836
+      ren_death_n_94: -5790358089357942138
+      ren_death_n_95: 6667067287537211424
+      ren_death_n_96: -543109013801237108
+      ren_death_n_97: 553082789738531645
+      ren_death_n_98: 1107024678345855568
+      ren_death_n_99: -8750010717091326271
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

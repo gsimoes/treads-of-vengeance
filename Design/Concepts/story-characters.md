@@ -107,7 +107,7 @@ As Ren travels across the islands to take down the leaders, additional allies jo
 ## Art & Audio Notes
 - Give each leader a distinct silhouette tied to their element/ability (Rui's martial stance & rising kinetic aura; Taika's hazard/desert gear & shifting vapor trails; Chiyo's gothic attire & crimson accents; Arashi's buoyant coat & solid-air forms; Koji's clean sharp street/suit silhouette & rattling chains).
 - Ren's right-neck burn scar should remain clearly visible in portraits and close-ups as a constant visual anchor to Daichi. **Approved Ren reference:** [ren-turnaround.jpg](../References/character-ren/approved/ren-turnaround.jpg) (log: [character-ren/LOG.md](../References/character-ren/LOG.md)).
-- **Tokage** needs a distinct, immediately readable silhouette and palette next to Ren so mid-combat tag-switching reads cleanly in a single frame (e.g., reptilian/scale accents contrasting Ren's glowing space-time threads).
+- **Tokage** needs a distinct, immediately readable silhouette and palette next to Ren so mid-combat tag-switching reads cleanly in a single frame (short dark-teal hair, cropped black shadow jacket/scarf, thick tapering Komodo tail, subtle dark-emerald wrist scales). **Approved Tokage reference:** [tokage-turnaround.jpg](../References/character-tokage/approved/tokage-turnaround.jpg) (log: [character-tokage/LOG.md](../References/character-tokage/LOG.md)).
 
 ## Open Questions
 - **Names TBD:** Future-Sight Seer, Tokage's older wandering brother, and Ryu's host boy.

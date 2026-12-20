@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 9cde9c1af10d1fe42af77f0df10d5761
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -61849071139971369
+    second: ren_connection_strike_n_0
+  - first:
+      213: 5107183432023146212
+    second: ren_connection_strike_n_1
+  - first:
+      213: -5886388303455504300
+    second: ren_connection_strike_n_2
+  - first:
+      213: 55919911978792587
+    second: ren_connection_strike_n_3
+  - first:
+      213: -7523098884713484813
+    second: ren_connection_strike_n_4
+  - first:
+      213: -2142575615986672917
+    second: ren_connection_strike_n_5
+  - first:
+      213: 2971912833644646353
+    second: ren_connection_strike_n_6
+  - first:
+      213: 7433302979526195680
+    second: ren_connection_strike_n_7
+  - first:
+      213: 2442602931218507485
+    second: ren_connection_strike_n_8
+  - first:
+      213: 6410356091398814005
+    second: ren_connection_strike_n_9
+  - first:
+      213: 3301769178135292288
+    second: ren_connection_strike_n_10
+  - first:
+      213: -4509305040020758166
+    second: ren_connection_strike_n_11
+  - first:
+      213: -4233476189860332637
+    second: ren_connection_strike_n_12
+  - first:
+      213: 9129839181509001522
+    second: ren_connection_strike_n_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_connection_strike_n_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de9305f894442ff0800000000000000
+      internalID: -61849071139971369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_1
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 23
+        width: 340
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eeff7cb54c50e640800000000000000
+      internalID: 5107183432023146212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_2
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 23
+        width: 342
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458358286095f4ea0800000000000000
+      internalID: -5886388303455504300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_3
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 23
+        width: 350
+        height: 343
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86fd591ddaa6c000800000000000000
+      internalID: 55919911978792587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_4
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 23
+        width: 359
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fde3866c65989790800000000000000
+      internalID: -7523098884713484813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_5
+      rect:
+        serializedVersion: 2
+        x: 2597
+        y: 23
+        width: 365
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea53b044da0442e0800000000000000
+      internalID: -2142575615986672917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_6
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 23
+        width: 352
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df40d0f9fa5e3920800000000000000
+      internalID: 2971912833644646353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_7
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 23
+        width: 466
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9f2823da5682760800000000000000
+      internalID: 7433302979526195680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_8
+      rect:
+        serializedVersion: 2
+        x: 4133
+        y: 23
+        width: 466
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd66b9aac6ed5e120800000000000000
+      internalID: 2442602931218507485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_9
+      rect:
+        serializedVersion: 2
+        x: 4646
+        y: 23
+        width: 465
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539769fc6e826f850800000000000000
+      internalID: 6410356091398814005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_10
+      rect:
+        serializedVersion: 2
+        x: 5157
+        y: 23
+        width: 466
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0896611f29d32dd20800000000000000
+      internalID: 3301769178135292288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_11
+      rect:
+        serializedVersion: 2
+        x: 5669
+        y: 23
+        width: 466
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a612fa915fabb61c0800000000000000
+      internalID: -4509305040020758166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_12
+      rect:
+        serializedVersion: 2
+        x: 6181
+        y: 23
+        width: 466
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abfc42d5dbaf35c0800000000000000
+      internalID: -4233476189860332637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_connection_strike_n_13
+      rect:
+        serializedVersion: 2
+        x: 6840
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23189461d54b3be70800000000000000
+      internalID: 9129839181509001522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_connection_strike_n_0: -61849071139971369
+      ren_connection_strike_n_1: 5107183432023146212
+      ren_connection_strike_n_10: 3301769178135292288
+      ren_connection_strike_n_11: -4509305040020758166
+      ren_connection_strike_n_12: -4233476189860332637
+      ren_connection_strike_n_13: 9129839181509001522
+      ren_connection_strike_n_2: -5886388303455504300
+      ren_connection_strike_n_3: 55919911978792587
+      ren_connection_strike_n_4: -7523098884713484813
+      ren_connection_strike_n_5: -2142575615986672917
+      ren_connection_strike_n_6: 2971912833644646353
+      ren_connection_strike_n_7: 7433302979526195680
+      ren_connection_strike_n_8: 2442602931218507485
+      ren_connection_strike_n_9: 6410356091398814005
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

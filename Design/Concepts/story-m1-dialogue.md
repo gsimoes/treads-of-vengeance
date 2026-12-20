@@ -1,7 +1,7 @@
 # Story: Milestone 1 Dialogue Script (Island 1 — Courage)
 
 - **Type:** story
-- **Status:** Draft
+- **Status:** Accepted
 - **Pillars served:** Personal Vengeance, Layered Truth; Kinetic Space-Time Combat
 
 ## One-liner
@@ -147,5 +147,4 @@ Key dialogue beats, combat barks, and 2D portrait expression cues across Milesto
 - Keep Ren's **right-neck burn scar** clearly framed in every portrait from Scene 2 onward.
 
 ## Open questions
-- **Tone check for Matheus:** Do Ren, Tokage, and Rui's voices feel right—should Ren be even quieter/colder, Tokage funnier/more sarcastic, or Rui harsher?
-- **Prologue interactivity:** Should Scene 1 be a short playable sequence (walk through burning village → mash/hold interact on Daichi's beam → stumble into field) or an illustrated comic/cutscene intro? *(Proposal: 60–90s interactive playable sequence so the burn scar & first Rift feel personal right in the player's hands!)*
+- **Prologue presentation (M1 implementation choice):** Confirm during M1 greybox whether Scene 1 plays as a **short 60–90s interactive playable sequence** (proposal: walk through burning village → try to lift Daichi's beam → stagger into the field) or an **illustrated 2D comic cutscene**.

@@ -1,7 +1,7 @@
 # Visual Concept Log — Ren (Protagonist)
 
 - **Design Doc:** [story-characters.md](../../Concepts/story-characters.md)
-- **Art Pipeline:** Blender 3D-to-2D rendered stylized sprites + 2D illustrated dialogue portraits ([0002](../../Decisions/0002-combat-abilities-checkpoints-and-art-pipeline.md))
+- **Art Pipeline:** Lush hand-painted 2D living-illustration aesthetic—Blender 3D-to-2D painterly NPR sprites (`512×512` @ `256 PPU` + `_n.png` normal maps) + hand-painted 2D illustrated dialogue portraits ([0005](../../Decisions/0005-painterly-living-illustration-art-direction.md))
 - **Canon Anchors:** Age 18–20, stoic & quiet with fierce sense of justice, distinct **burn scar on the right side of his neck** from the village fire, unarmed martial arts (punches & kicks), solidifies invisible space-time threads on contact.
 
 ---
@@ -64,3 +64,24 @@
   - Hoodie: Deep violet-purple with drawstrings & kangaroo pocket; **asymmetrical bright neon-green stripe strictly along right shoulder & outer right sleeve**; bare hands
   - Pants: Dark crimson/burgundy baggy tactical pants with black torn/reinforced knee cutouts and subtle dark teal-green outer seam stripes
   - Boots: Dark charcoal strapped combat boots
+
+## Production rig, 19 December 2026
+
+The [Blender model](../../../ArtSource/Blender/character-ren/ren.blend) uses the approved softer sleeves.
+The shoulders round into tapered elbows and ribbed cuffs. The lime stripe follows the right sleeve through the bend.
+Silver locks, a crimson iris with catchlights, the right-side burn, finger joints, frayed knee seams and worn boots
+carry the close-up detail. Check the [detail sheet](../../../ArtSource/Blender/character-ren/ren_details.png)
+and [motion reel](../../../ArtSource/Blender/character-ren/ren_motion.mp4) against the locked turnaround above.
+
+The profile uses a continuous bridge, nose tip, lips and tapered chin. Preserve the narrow
+crimson eye and curved lash at full blink. In idle, the right wrist turns slightly inward.
+The ring and little fingers curl farther than the index and settle a little later. Keep
+the left hand in a loose guard. The right fist closes for the jab and the index finger
+extends for the time pluck. The thumb now grows out of the palm with a curved web
+to the index finger. Check the [idle close-up](../../../ArtSource/Blender/character-ren/ren_idle_detail.mp4)
+for the transition from the wrist into the thumb.
+
+The sleeve slopes under the collar with a soft edge at the shoulder. Both sleeves
+taper into narrower forearms. Keep the elbow folds, fitted ribbed cuffs and
+continuous right stripe. Leave the trousers roomy through the
+thigh, taper below the torn knee and keep a small fold over the top of each boot.

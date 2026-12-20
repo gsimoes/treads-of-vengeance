@@ -15,4 +15,4 @@ Workflow managed by the `visual-concept` skill (`.agents/skills/visual-concept/S
 | Concept | Subject | Latest | Status | Approved Ref |
 |---|---|---|---|---|
 | [character-ren](character-ren/LOG.md) | Protagonist — Ren | `v04` | **Approved** | [ren-turnaround.jpg](character-ren/approved/ren-turnaround.jpg) |
-| [character-tokage](character-tokage/LOG.md) | Playable Partner — Tokage | `v04` | Exploring | — |
+| [character-tokage](character-tokage/LOG.md) | Playable Partner — Tokage | `v05` | **Approved** | [tokage-turnaround.jpg](character-tokage/approved/tokage-turnaround.jpg) |

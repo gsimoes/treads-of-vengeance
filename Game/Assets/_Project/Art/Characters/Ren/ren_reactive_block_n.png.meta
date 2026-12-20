@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 001cfaae1bf739640bb0a6187a92fd9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2590180016591943749
+    second: ren_reactive_block_n_0
+  - first:
+      213: -8925405901721132342
+    second: ren_reactive_block_n_1
+  - first:
+      213: -2965749062331554691
+    second: ren_reactive_block_n_2
+  - first:
+      213: 2304589314391188258
+    second: ren_reactive_block_n_3
+  - first:
+      213: 419961656183119405
+    second: ren_reactive_block_n_4
+  - first:
+      213: -5321853269496364977
+    second: ren_reactive_block_n_5
+  - first:
+      213: -6820344751179242177
+    second: ren_reactive_block_n_6
+  - first:
+      213: -7792612771013270799
+    second: ren_reactive_block_n_7
+  - first:
+      213: -6018612496046154280
+    second: ren_reactive_block_n_8
+  - first:
+      213: -3300971728666419725
+    second: ren_reactive_block_n_9
+  - first:
+      213: -6016822028499757965
+    second: ren_reactive_block_n_10
+  - first:
+      213: 332086403496969958
+    second: ren_reactive_block_n_11
+  - first:
+      213: -1974565576249643881
+    second: ren_reactive_block_n_12
+  - first:
+      213: -1698056141071021942
+    second: ren_reactive_block_n_13
+  - first:
+      213: -660231204464886613
+    second: ren_reactive_block_n_14
+  - first:
+      213: 2185744446725004859
+    second: ren_reactive_block_n_15
+  - first:
+      213: -8739325522565671512
+    second: ren_reactive_block_n_16
+  - first:
+      213: 4310117834399857463
+    second: ren_reactive_block_n_17
+  - first:
+      213: 1739276144834449119
+    second: ren_reactive_block_n_18
+  - first:
+      213: 3244139291291597313
+    second: ren_reactive_block_n_19
+  - first:
+      213: 7830100638895567382
+    second: ren_reactive_block_n_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_reactive_block_n_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7c8be8ff4dd0cd0800000000000000
+      internalID: -2590180016591943749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_1
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 23
+        width: 195
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2acb70f96922480800000000000000
+      internalID: -8925405901721132342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_2
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 23
+        width: 236
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74a7c6e0fa87d6d0800000000000000
+      internalID: -2965749062331554691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_3
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 23
+        width: 176
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223a27d65cb8bff10800000000000000
+      internalID: 2304589314391188258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_4
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 131
+        width: 108
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e5418b6e004d500800000000000000
+      internalID: 419961656183119405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_5
+      rect:
+        serializedVersion: 2
+        x: 2232
+        y: 23
+        width: 171
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f400be4d5aaf426b0800000000000000
+      internalID: -5321853269496364977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_6
+      rect:
+        serializedVersion: 2
+        x: 2404
+        y: 125
+        width: 98
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35e244a5944951a0800000000000000
+      internalID: -6820344751179242177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_7
+      rect:
+        serializedVersion: 2
+        x: 2744
+        y: 23
+        width: 177
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2e497c8f31bd390800000000000000
+      internalID: -7792612771013270799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_8
+      rect:
+        serializedVersion: 2
+        x: 2920
+        y: 151
+        width: 92
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd1174a2d7997ca0800000000000000
+      internalID: -6018612496046154280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_9
+      rect:
+        serializedVersion: 2
+        x: 3014
+        y: 322
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd1b3bb3b79032d0800000000000000
+      internalID: -3300971728666419725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_10
+      rect:
+        serializedVersion: 2
+        x: 3256
+        y: 23
+        width: 230
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374d68a5e34ff7ca0800000000000000
+      internalID: -6016822028499757965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_11
+      rect:
+        serializedVersion: 2
+        x: 3768
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e68c2313decb9400800000000000000
+      internalID: 332086403496969958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_12
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 299
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cece1f11fe894e0800000000000000
+      internalID: -1974565576249643881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_13
+      rect:
+        serializedVersion: 2
+        x: 2521
+        y: 298
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a888ac6bfea4f68e0800000000000000
+      internalID: -1698056141071021942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_14
+      rect:
+        serializedVersion: 2
+        x: 3016
+        y: 296
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacfd34b73366d6f0800000000000000
+      internalID: -660231204464886613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_15
+      rect:
+        serializedVersion: 2
+        x: 3032
+        y: 287
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e93d46ef2555e10800000000000000
+      internalID: 2185744446725004859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_16
+      rect:
+        serializedVersion: 2
+        x: 3005
+        y: 277
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5d7fa7dbda7b680800000000000000
+      internalID: -8739325522565671512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_17
+      rect:
+        serializedVersion: 2
+        x: 2507
+        y: 267
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73bba7b955d90db30800000000000000
+      internalID: 4310117834399857463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_18
+      rect:
+        serializedVersion: 2
+        x: 2508
+        y: 244
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde0b2b4076232810800000000000000
+      internalID: 1739276144834449119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_19
+      rect:
+        serializedVersion: 2
+        x: 3007
+        y: 240
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ab25b4f7f750d20800000000000000
+      internalID: 3244139291291597313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_reactive_block_n_20
+      rect:
+        serializedVersion: 2
+        x: 3026
+        y: 246
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612fde0ab0b1aac60800000000000000
+      internalID: 7830100638895567382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_reactive_block_n_0: -2590180016591943749
+      ren_reactive_block_n_1: -8925405901721132342
+      ren_reactive_block_n_10: -6016822028499757965
+      ren_reactive_block_n_11: 332086403496969958
+      ren_reactive_block_n_12: -1974565576249643881
+      ren_reactive_block_n_13: -1698056141071021942
+      ren_reactive_block_n_14: -660231204464886613
+      ren_reactive_block_n_15: 2185744446725004859
+      ren_reactive_block_n_16: -8739325522565671512
+      ren_reactive_block_n_17: 4310117834399857463
+      ren_reactive_block_n_18: 1739276144834449119
+      ren_reactive_block_n_19: 3244139291291597313
+      ren_reactive_block_n_2: -2965749062331554691
+      ren_reactive_block_n_20: 7830100638895567382
+      ren_reactive_block_n_3: 2304589314391188258
+      ren_reactive_block_n_4: 419961656183119405
+      ren_reactive_block_n_5: -5321853269496364977
+      ren_reactive_block_n_6: -6820344751179242177
+      ren_reactive_block_n_7: -7792612771013270799
+      ren_reactive_block_n_8: -6018612496046154280
+      ren_reactive_block_n_9: -3300971728666419725
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

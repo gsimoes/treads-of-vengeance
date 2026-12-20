@@ -38,7 +38,7 @@ Every enemy is tuned to reinforce aggressive martial-arts flow and teach one spe
 - **Effect on backtracking:** Once Ren gains **Thread Connection Strike** (mid-Rui), returning through Courage lets him chain shockwaves through tagged groups of Enforcers and shatter Heavy Riot Trooper fronts effortlessly, showcasing his power growth.
 
 ## Art & audio notes
-- **Visual pipeline:** Blender 3D-to-2D rendered sprites with strong silhouette contrast:
+- **Visual pipeline:** Blender 3D-to-2D painterly NPR sprites (`512×512` @ `256 PPU` + `_n.png` normal maps) with strong silhouette contrast under heavy directional URP 2D lighting:
   - *Street Enforcer:* Lean cyberpunk street jacket + glowing shock-baton/knuckles.
   - *Heavy Riot Trooper:* Bulky shoulder plates + wide glowing riot shield (immediately readable "don't punch blindly from front").
   - *Elevated Marksman / Drone:* Sleek visor/chassis with crisp laser-sight telegraph line cutting through dark rain.

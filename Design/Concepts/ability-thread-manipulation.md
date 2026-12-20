@@ -35,6 +35,8 @@ Ren perceives invisible strings of space and time and turns them into physical o
 
 ## Art & audio notes
 - **Visuals:** Threads shimmer faintly as translucent space-time filaments until Ren gets close or touches them, snapping into crisp, glowing physical cords with a sharp visual flash. Time Freeze desaturates/tints frozen objects with subtle clockwork/string-vibration distortion; Thread Teleport leaves a taut luminous snap-line between origin and destination.
+- Ren's [24 fps animations](art-sprite-pipeline.md#ren-actions) use silver-white for resting threads, cyan for active strands, violet clock fragments for Time Freeze and a near-white core for Connection Strike. The block weaves a guard and healing stitches loop around the body. Keep the crimson and gold power accents for Rui.
+- Ren's sprite contains the local flash, trail and dissolve. Unity needs to span the distance between teleport endpoints and apply the frozen palette to affected scenery. The Blender lighting studies illustrate the intended result.
 - **Audio:** Subtle harmonic string hum when near threads; crisp plucked-string/snap transient on solidification; deep bass-drop hush during Time Freeze; sharp whip-crack/zip on teleport.
 
 ## Open questions

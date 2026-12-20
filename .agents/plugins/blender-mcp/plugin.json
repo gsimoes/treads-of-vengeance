@@ -1,0 +1,10 @@
+{
+  "name": "blender-mcp",
+  "displayName": "Blender MCP",
+  "description": "Connects Antigravity to a live Blender session via MCP (safe mode) to inspect and edit 3D scenes and sprite-rig assets.",
+  "suggestedPrompts": [
+    "Inspect the current Blender scene and list all objects",
+    "Check the camera, lighting, and armature in the active Blender file",
+    "Report Blender MCP addon status and active mode"
+  ]
+}

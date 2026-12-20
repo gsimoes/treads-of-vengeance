@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: a662c5829153f4e45988f50fddd81cb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4748361094677561840
+    second: ren_punch_2_n_0
+  - first:
+      213: 4167544303933095176
+    second: ren_punch_2_n_1
+  - first:
+      213: 7704845167565296446
+    second: ren_punch_2_n_2
+  - first:
+      213: 7213535042617627758
+    second: ren_punch_2_n_3
+  - first:
+      213: -4996652050443103513
+    second: ren_punch_2_n_4
+  - first:
+      213: -7448074697428281772
+    second: ren_punch_2_n_5
+  - first:
+      213: 194175182034157272
+    second: ren_punch_2_n_6
+  - first:
+      213: 1045962455927760302
+    second: ren_punch_2_n_7
+  - first:
+      213: 761590970324428389
+    second: ren_punch_2_n_8
+  - first:
+      213: 1092933262539609216
+    second: ren_punch_2_n_9
+  - first:
+      213: -7297234810788051271
+    second: ren_punch_2_n_10
+  - first:
+      213: 578201081306332423
+    second: ren_punch_2_n_11
+  - first:
+      213: 1442832009521285834
+    second: ren_punch_2_n_12
+  - first:
+      213: 4635652211488787300
+    second: ren_punch_2_n_13
+  - first:
+      213: 3284941983592948564
+    second: ren_punch_2_n_14
+  - first:
+      213: 8563751787378213199
+    second: ren_punch_2_n_15
+  - first:
+      213: -2032304751960678529
+    second: ren_punch_2_n_16
+  - first:
+      213: -6847935228886454432
+    second: ren_punch_2_n_17
+  - first:
+      213: 593474114084497815
+    second: ren_punch_2_n_18
+  - first:
+      213: 6513855532951121112
+    second: ren_punch_2_n_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_punch_2_n_0
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f18a89f14195e140800000000000000
+      internalID: 4748361094677561840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_1
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 23
+        width: 163
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d72adb67716d930800000000000000
+      internalID: 4167544303933095176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_2
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 23
+        width: 163
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e335d1e9bdb1dea60800000000000000
+      internalID: 7704845167565296446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_3
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 23
+        width: 217
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e645e0ef6ef9b1460800000000000000
+      internalID: 7213535042617627758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_4
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 23
+        width: 288
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e29c1bfe6358aab0800000000000000
+      internalID: -4996652050443103513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_5
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 313
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4565637368f13a890800000000000000
+      internalID: -7448074697428281772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_6
+      rect:
+        serializedVersion: 2
+        x: 2750
+        y: 23
+        width: 281
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8deb75d9c49d1b200800000000000000
+      internalID: 194175182034157272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_7
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 311
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea528f9df41048e00800000000000000
+      internalID: 1045962455927760302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_8
+      rect:
+        serializedVersion: 2
+        x: 3260
+        y: 23
+        width: 279
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5662552d3f6b19a00800000000000000
+      internalID: 761590970324428389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_9
+      rect:
+        serializedVersion: 2
+        x: 3770
+        y: 23
+        width: 279
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084d1ecf201ea2f00800000000000000
+      internalID: 1092933262539609216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_10
+      rect:
+        serializedVersion: 2
+        x: 4281
+        y: 23
+        width: 206
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b60d5c1a930bba90800000000000000
+      internalID: -7297234810788051271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_11
+      rect:
+        serializedVersion: 2
+        x: 4792
+        y: 23
+        width: 195
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70db20ce1de260800800000000000000
+      internalID: 578201081306332423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_12
+      rect:
+        serializedVersion: 2
+        x: 2524
+        y: 293
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca44167118f50410800000000000000
+      internalID: 1442832009521285834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_13
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 304
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b0b082025255040800000000000000
+      internalID: 4635652211488787300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_14
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 284
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45323d76455769d20800000000000000
+      internalID: 3284941983592948564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_15
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 279
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f418b4fb0ee88d670800000000000000
+      internalID: 8563751787378213199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_16
+      rect:
+        serializedVersion: 2
+        x: 3034
+        y: 288
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f9b00889dcbc3e0800000000000000
+      internalID: -2032304751960678529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_17
+      rect:
+        serializedVersion: 2
+        x: 2519
+        y: 258
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fe655f03f37f0a0800000000000000
+      internalID: -6847935228886454432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_18
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 270
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7996569ff817c3800800000000000000
+      internalID: 593474114084497815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_punch_2_n_19
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 255
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dca3c7681dd56a50800000000000000
+      internalID: 6513855532951121112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_punch_2_n_0: 4748361094677561840
+      ren_punch_2_n_1: 4167544303933095176
+      ren_punch_2_n_10: -7297234810788051271
+      ren_punch_2_n_11: 578201081306332423
+      ren_punch_2_n_12: 1442832009521285834
+      ren_punch_2_n_13: 4635652211488787300
+      ren_punch_2_n_14: 3284941983592948564
+      ren_punch_2_n_15: 8563751787378213199
+      ren_punch_2_n_16: -2032304751960678529
+      ren_punch_2_n_17: -6847935228886454432
+      ren_punch_2_n_18: 593474114084497815
+      ren_punch_2_n_19: 6513855532951121112
+      ren_punch_2_n_2: 7704845167565296446
+      ren_punch_2_n_3: 7213535042617627758
+      ren_punch_2_n_4: -4996652050443103513
+      ren_punch_2_n_5: -7448074697428281772
+      ren_punch_2_n_6: 194175182034157272
+      ren_punch_2_n_7: 1045962455927760302
+      ren_punch_2_n_8: 761590970324428389
+      ren_punch_2_n_9: 1092933262539609216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
