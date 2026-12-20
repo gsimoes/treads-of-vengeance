@@ -6,10 +6,13 @@ A metroidvania made with Unity.
 
 ```
 .
-├── CLAUDE.md          # instructions for Claude Code
-├── .mcp.json          # MCP servers shared by the team (Unity, Blender)
+├── AGENTS.md          # the brief every coding agent reads (CLAUDE.md imports it)
+├── .mcp.json          # MCP servers for Claude Code (Unity, Blender)
 ├── .claude/skills/    # project skills for Claude Code
-├── Design/            # GDD, concepts, decisions, references
+├── .agents/           # the same skills, plus plugins, for Codex and Antigravity
+├── .codex/            # Codex project config
+├── Design/            # GDD, concepts, decisions, references, feel targets
+├── Playtests/         # scripted playthroughs and how the agent loop works
 ├── ArtSource/         # .blend / .psd / .aseprite / raw audio sources
 ├── Tools/             # helper scripts, not shipped
 └── Game/              # Unity project (open in Unity Hub)
@@ -28,7 +31,35 @@ A metroidvania made with Unity.
 4. In Unity: **Edit → Project Settings → Editor**, check *Version Control: Visible Meta Files*
    and *Asset Serialization: Force Text* (both are defaults in Unity 6).
 
-## Claude Code setup
+## Playing the game without a person
+
+Agents (and you) can play the game headless and get a report:
+
+```
+python Tools/playtest.py run      # play every scenario
+python Tools/playtest.py check    # unit tests and scenarios; run before a pull request
+```
+
+It needs Python 3.9+ and the Unity version above, and no MCP server. It works with the editor
+open or closed, and with any agent. [`Playtests/README.md`](Playtests/README.md) explains the loop, the report, and how to
+write a scenario. [`Design/Feel/`](Design/Feel/README.md) explains how feel feedback is recorded
+so later work stays consistent with it.
+
+## Agent setup
+
+Every agent reads the same brief, [`AGENTS.md`](AGENTS.md). Codex and Antigravity read it
+directly; Claude Code reads `CLAUDE.md`, which imports it. Skills are kept identical in
+`.claude/skills/` (Claude Code) and `.agents/skills/` (Codex, Antigravity).
+
+| Agent | Brief | Skills | Unity MCP | Blender MCP |
+|---|---|---|---|---|
+| Claude Code | `CLAUDE.md` → `AGENTS.md` | `.claude/skills/` | `unity` in `.mcp.json` | `blender` in `.mcp.json` |
+| Codex | `AGENTS.md` | `.agents/skills/` | `unityMCP`, added to your user config by the MCP for Unity window | `blender` in `.codex/config.toml` |
+| Antigravity | `AGENTS.md` | `.agents/skills/` | `unityMCP`, added to your user config by the MCP for Unity window | `.agents/plugins/blender-mcp/` |
+
+The playtest command needs no MCP server. The Unity MCP is for scene and prefab work in the open editor.
+
+### Claude Code
 
 Install [Claude Code](https://docs.claude.com/en/docs/claude-code) and run `claude` in the repo
 root. It reads `CLAUDE.md` automatically and asks once to approve the servers in `.mcp.json`.
@@ -41,6 +72,8 @@ Both MCP servers need **Python 3.10+** and **[uv](https://docs.astral.sh/uv/)** 
 2. Open its window (**Window → MCP for Unity**) and start the server. It listens on
    `http://localhost:8080/mcp`, which is what `.mcp.json` points to.
 3. In Claude Code, `/mcp` should show `unity` as connected while Unity is open.
+4. For Codex and Antigravity, use the window's client setup once. It adds the same server to
+   each agent's user config under the name `unityMCP`.
 
 Alternative: Unity's official MCP (`com.unity.ai.assistant`, Unity 6+, part of Unity AI,
 still pre-release). Its relay path is machine-specific, so configure it in your user
@@ -64,5 +97,9 @@ localhost.
 - `design-concept`: drafts a new concept doc in `Design/Concepts/` from a rough idea.
   Try: *"make a design concept for a grappling hook ability"*.
 - `visual-concept`: manages versioned visual concepts (`v01`, `v02`, `LOG.md`, `approved/`) under `Design/References/`.
+- `playtest`: plays the game headless, reads the run, and fixes what it shows.
+  Try: *"playtest the game and fix what you find"*.
+- `feel-feedback`: turns feedback on how the game feels into a recorded target and a check.
+  Try: *"the jump feels floaty"*.
 
 Other helpful built-ins: `/init` (refresh CLAUDE.md later), `/code-review`, `/security-review`.
