@@ -59,6 +59,21 @@ directly; Claude Code reads `CLAUDE.md`, which imports it. Skills are kept ident
 
 The playtest command needs no MCP server. The Unity MCP is for scene and prefab work in the open editor.
 
+### Running an agent unattended
+
+The playtest command starts Unity, and Unity cannot work inside an agent's terminal sandbox: it
+has to reach its licensing service. Each agent gets out of its sandbox differently. Both of these
+were run on Windows with the task *"Playtest the game and fix what the run turns up"*, and both
+found and fixed two planted bugs without being told what was wrong:
+
+| Agent | Command | What happens |
+|---|---|---|
+| Codex 0.179 | `codex exec --approve-for-me "<task>"` | Commands that must leave the sandbox go through Codex's automatic review. On a machine where the Windows *Secondary Logon* service is disabled, Codex's sandbox cannot start at all, and without this flag no command runs. |
+| Antigravity 1.6 | `agy --mode auto -p "<task>"` | `auto` mode runs commands in a sandbox. The first playtest run reports `BLOCKED` after about a minute; the agent then runs it again outside the sandbox. |
+
+In an interactive session the agent asks you before leaving its sandbox. Allow it for
+`python Tools/playtest.py`.
+
 ### Claude Code
 
 Install [Claude Code](https://docs.claude.com/en/docs/claude-code) and run `claude` in the repo
