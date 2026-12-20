@@ -159,8 +159,12 @@ def choose(patterns: list[str]) -> list[str]:
 def stop(process: subprocess.Popen) -> None:
     """End the Unity this command launched, and the helpers Unity started."""
     if sys.platform == "win32":
-        subprocess.run(["taskkill", "/PID", str(process.pid), "/T", "/F"], capture_output=True)
-    else:
+        try:
+            # /T ends the helpers too. Inside a sandbox taskkill can hang; kill() below still works there.
+            subprocess.run(["taskkill", "/PID", str(process.pid), "/T", "/F"], capture_output=True, timeout=10)
+        except subprocess.TimeoutExpired:
+            pass
+    if process.poll() is None:
         process.kill()
     process.wait()
 
