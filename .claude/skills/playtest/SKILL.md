@@ -9,6 +9,8 @@ The procedure lives in one place so every agent follows the same one. Read
 `Playtests/README.md` before doing anything, then follow it.
 
 1. `python Tools/playtest.py run` plays every scenario. Add names or patterns to play some.
+   It starts Unity, which cannot work inside a sandboxed terminal. If your commands run in a
+   sandbox, run this one outside it, asking for that permission if you need to.
 2. Read the verdict it prints, then `.playtest/runs/<time>/summary.json`. Open a scenario's
    `events.jsonl` and `shots/` only when the summary is not enough.
 3. For each failure decide: the game is wrong, the scenario is wrong, or the loop is wrong.

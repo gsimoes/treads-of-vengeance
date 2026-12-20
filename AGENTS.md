@@ -93,7 +93,8 @@ scenario, and screenshots. Read the summary first.
 ## Tools available (see README for setup)
 
 - **Playtest command** (`python Tools/playtest.py`): works for every agent, with the editor open
-  or closed. This is how you compile, test and play.
+  or closed. This is how you compile, test and play. It starts Unity, which cannot work inside a
+  sandboxed terminal: run it outside your sandbox, asking for that permission if you need to.
 - **Unity MCP** (`unity` in Claude Code, `unityMCP` in Codex and Antigravity): read console
   errors, inspect/edit scenes, create GameObjects, run tests in the open editor. Requires Unity
   open with MCP for Unity running. Needed for scene and prefab changes; not needed for the loop.

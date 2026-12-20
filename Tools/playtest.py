@@ -8,6 +8,7 @@
     python Tools/playtest.py last             show the latest run again
 
 Exit code: 0 everything passed, 1 something failed, 2 the run itself could not finish.
+It starts Unity, which cannot work inside a sandboxed terminal: run it outside the sandbox.
 Each run writes .playtest/runs/<time>/summary.json. Read that first. Playtests/README.md has the rest.
 Needs only Python 3.9+ and the Unity version named in Game/ProjectSettings/ProjectVersion.txt.
 """
@@ -33,6 +34,9 @@ SHADOW = WORK / "shadow" / "Game"
 MIRRORED = ("Assets", "Packages", "ProjectSettings")
 SCENARIO_TEST = re.compile(r'Scenarios\.Play\("(.+)"\)$')
 COMPILE_ERROR = re.compile(r"^(.+?\(\d+,\d+\)): error (CS\d+: .*)$", re.MULTILINE)
+# Unity gives up on its licensing client. It then retries forever instead of exiting.
+NO_LICENSING = re.compile(r"\[Licensing::Module\] (?:Error: )?(?:Timed-out after [\d.]+s, waiting for"
+                          r"|Licensing initialization failed|The re-connection attempt was UN-successful)")
 
 
 class Stop(Exception):
@@ -152,6 +156,47 @@ def choose(patterns: list[str]) -> list[str]:
     return chosen
 
 
+def stop(process: subprocess.Popen) -> None:
+    """End the Unity this command launched, and the helpers Unity started."""
+    if sys.platform == "win32":
+        subprocess.run(["taskkill", "/PID", str(process.pid), "/T", "/F"], capture_output=True)
+    else:
+        process.kill()
+    process.wait()
+
+
+def wait_for(process: subprocess.Popen, log: Path, limit: float) -> int | str:
+    """Wait for Unity to exit and return its exit code.
+
+    Returns "timeout" or "blocked" instead, after stopping Unity, when it runs past the limit or
+    its log shows it cannot reach its licensing client. The second is what a sandboxed terminal
+    looks like, and Unity would otherwise sit there retrying.
+    """
+    deadline = time.monotonic() + limit
+    read = 0
+    try:
+        while True:
+            try:
+                return process.wait(timeout=2)
+            except subprocess.TimeoutExpired:
+                pass
+            if time.monotonic() > deadline:
+                stop(process)
+                return "timeout"
+            if log.exists():
+                with open(log, "rb") as handle:
+                    handle.seek(max(0, read - 200))
+                    fresh = handle.read()
+                    read = handle.tell()
+                if NO_LICENSING.search(fresh.decode("utf-8", errors="replace")):
+                    stop(process)
+                    return "blocked"
+    except BaseException:
+        # Interrupted: do not leave a headless Unity behind holding the mirror.
+        stop(process)
+        raise
+
+
 def launch(unity: Path, project: Path, platform: str, category: str | None, run: Path,
            env: dict, limit: float) -> dict:
     """Run one test platform in a headless editor and say how it ended."""
@@ -163,17 +208,7 @@ def launch(unity: Path, project: Path, platform: str, category: str | None, run:
         command += ["-testCategory", category]
 
     started = time.monotonic()
-    process = subprocess.Popen(command, env=env)
-    try:
-        code = process.wait(timeout=limit)
-    except subprocess.TimeoutExpired:
-        process.kill()
-        process.wait()
-        code = None
-    except BaseException:
-        # Interrupted: do not leave a headless Unity behind holding the mirror.
-        process.kill()
-        raise
+    code = wait_for(subprocess.Popen(command, env=env), log, limit)
 
     text = log.read_text(encoding="utf-8", errors="replace") if log.exists() else ""
     outcome = {
@@ -197,8 +232,8 @@ def launch(unity: Path, project: Path, platform: str, category: str | None, run:
             elif case.get("result") == "Failed":
                 outcome["failed"].append({"test": case.get("fullname"), "message": message})
 
-    if code is None:
-        outcome["status"] = "timeout"
+    if code in ("timeout", "blocked"):
+        outcome["status"], outcome["exit"] = code, None
     elif outcome["compile_errors"]:
         outcome["status"] = "compile-error"
     elif not results.exists():
@@ -310,6 +345,11 @@ def report(summary: dict) -> None:
     for outcome in summary["tests"]:
         if outcome["status"] == "timeout":
             print(f"  {outcome['platform']} did not finish in time and was stopped. See {outcome['log']}")
+        elif outcome["status"] == "blocked":
+            print(f"  {outcome['platform']} could not start: Unity cannot reach its licensing client from this shell,\n"
+                  "  which is what a sandboxed terminal looks like. Unity was stopped. Run this command outside\n"
+                  "  the sandbox, asking for that permission if your agent needs it, then try again.\n"
+                  f"  If the shell is not sandboxed, open Unity Hub and check that you are signed in. See {outcome['log']}")
         elif outcome["status"] == "crashed":
             print(f"  {outcome['platform']} ended without results (exit {outcome['exit']}). Last lines of {outcome['log']}:")
             for line in outcome.get("log_tail", []):

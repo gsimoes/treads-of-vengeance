@@ -42,7 +42,7 @@ python Tools/playtest.py last               print the latest verdict again
 ```
 
 Exit code `0` means everything passed, `1` means something failed, `2` means the run could not
-finish (compile error, Unity missing, timeout).
+finish (compile error, Unity missing, sandboxed terminal, timeout).
 
 It needs Python 3.9+ and the Unity version in `Game/ProjectSettings/ProjectVersion.txt`. It finds
 Unity through Unity Hub's install folder; set `UNITY_EDITOR` to the executable if yours is elsewhere.
@@ -54,6 +54,12 @@ working tree as it was. The first run in a checkout imports every asset and take
 minutes; after that `run` takes about 20 seconds and `check` about 40.
 If Unity writes `.meta` files for new assets there, the command copies them back and lists them.
 Commit them with the assets.
+
+**Not in a sandbox.** Unity has to reach its licensing service and its own helper processes, and
+a sandboxed terminal blocks both. If your agent runs commands in a sandbox, run this one outside
+it, asking for that permission if you need to. When it does run sandboxed, the command notices
+within about a minute, stops Unity, reports `BLOCKED` and says so. The README's
+[agent setup](../README.md#agent-setup) has what each agent needs.
 
 **From inside the editor.** Scenarios are ordinary PlayMode tests in the `Playtest` category, so
 the Test Runner window and the Unity MCP's `run_tests` play them too and write the same files,
