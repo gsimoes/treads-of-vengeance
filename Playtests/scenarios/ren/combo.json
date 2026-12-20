@@ -10,8 +10,10 @@
     { "press": "j" },
     { "until": "ren.move == Kick", "within": 2 },
     { "release": "j" },
+    { "until": "ren.frame >= 6", "within": 1, "note": "capture the kick at full extension" },
+    { "expect": "ren.move == Kick" },
     { "shot": "kick" },
-    { "until": "ren.move == Idle", "within": 2 },
+    { "until": "ren.move == Idle", "within": 1 },
     { "expect": "path(ren.move) == Idle>Jab>Cross>Kick>Idle" },
 
     { "mark": "re-pressed" },
@@ -21,7 +23,14 @@
     { "until": "ren.move == Cross", "within": 1 },
     { "tap": "space" },
     { "until": "ren.move == Idle", "within": 2 },
-    { "expect": "path(ren.move) == Idle>Jab>Cross>Kick>Idle" },
+    { "expect": "path(ren.move) == Idle>Jab>Cross>Kick>Idle", "note": "a tap during Cross queues Kick even after Space is released" },
+
+    { "mark": "two taps" },
+    { "tap": "j" },
+    { "until": "ren.frame >= 1", "within": 1 },
+    { "tap": "j" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Jab>Cross>Idle", "note": "the tap during Jab queues only Cross" },
 
     { "mark": "mouse" },
     { "tap": "lmb" },
@@ -32,6 +41,13 @@
     { "tap": "k" },
     { "until": "ren.move == Idle", "within": 2 },
     { "expect": "path(ren.move) == Idle>Cross>Idle" },
+
+    { "mark": "click during cross" },
+    { "tap": "k" },
+    { "until": "ren.frame >= 1", "within": 1 },
+    { "tap": "lmb" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Cross>Kick>Idle", "note": "a click during a standalone Cross queues Kick" },
 
     { "mark": "kick alone" },
     { "tap": "l" },
