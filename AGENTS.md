@@ -59,6 +59,8 @@ scenario, and screenshots. Read the summary first.
 - **Always improve the loop.** If a bug got past the scenarios, a message was unclear, or a step
   was manual, fix that in the same change. The loop is part of the game's code.
 - Never make a run pass by weakening a check or deleting a scenario.
+- Stop only programs you started. Guilherme's Unity editor may be open with unsaved work, and
+  the playtest command ends the Unity it launches by itself.
 
 ## Unity conventions
 
