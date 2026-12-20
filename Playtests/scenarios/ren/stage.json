@@ -1,0 +1,24 @@
+{
+  "about": "Ren cannot run off either side of the stage, and Backspace puts everything back.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "hold": "d", "seconds": 4 },
+    { "mark": "against the right edge" },
+    { "hold": "d", "seconds": 0.5 },
+    { "expect": "delta(ren.x) ~ 0 +- 0.001" },
+    { "expect": "ren.x > 3" },
+    { "shot": "right-edge" },
+
+    { "hold": "a", "seconds": 7 },
+    { "mark": "against the left edge" },
+    { "hold": "a", "seconds": 0.5 },
+    { "expect": "delta(ren.x) ~ 0 +- 0.001" },
+    { "expect": "ren.x < -3" },
+
+    { "tap": "backspace" },
+    { "wait": 0.1 },
+    { "expect": "ren.x ~ 0 +- 0.001" },
+    { "expect": "ren.move == Idle" },
+    { "expect": "ren.facing == 1" }
+  ]
+}

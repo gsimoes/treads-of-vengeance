@@ -1,3 +1,4 @@
+using ThreadsOfVengeance.Core;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -47,6 +48,9 @@ namespace ThreadsOfVengeance.Player
         private float Rate => SlowMotion ? 0.5f : 1f;
         private float Limit => Mathf.Clamp(stageCamera.orthographicSize * stageCamera.aspect - 1f, 0f, walkLimit);
         private int Facing => actor.flipX ? -1 : 1;
+        // A kick that ends as Ren lands holds its last frame: a fall shorter than one of its own
+        // frames would only flash between the kick and the landing.
+        private bool RoomToFall => (jumpDuration - jumpTime) / jumpPace >= 1f / framesPerSecond;
 
         private void Awake()
         {
@@ -54,6 +58,19 @@ namespace ThreadsOfVengeance.Player
             start = transform.position;
             Play(Move.Idle);
         }
+
+        private void OnEnable()
+        {
+            Telemetry.Text("ren.move", () => Current.ToString());
+            Telemetry.Number("ren.frame", () => Frame);
+            Telemetry.Number("ren.x", () => transform.position.x);
+            Telemetry.Number("ren.height", () => transform.position.y - start.y);
+            Telemetry.Number("ren.facing", () => Facing);
+            Telemetry.Flag("ren.slowmo", () => SlowMotion);
+            Telemetry.Flag("ren.guide", () => ShowGuide);
+        }
+
+        private void OnDisable() => Telemetry.Forget("ren.");
 
         private void Update()
         {
@@ -177,7 +194,7 @@ namespace ThreadsOfVengeance.Player
                 usedAirAttack = true;
                 Play(Move.AirAttack);
             }
-            else if ((Current == Move.Rise || Current == Move.AirAttack) && finished)
+            else if (finished && (Current == Move.Rise || (Current == Move.AirAttack && RoomToFall)))
                 Play(Move.Fall);
 
             if (direction != 0 && Current != Move.AirAttack) actor.flipX = direction < 0;

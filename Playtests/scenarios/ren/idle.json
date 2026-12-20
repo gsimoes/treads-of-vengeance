@@ -1,0 +1,12 @@
+{
+  "about": "The preview stage loads and Ren stands still at its centre, facing right.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "wait": 1 },
+    { "expect": "ren.move == Idle" },
+    { "expect": "ren.x ~ 0 +- 0.001" },
+    { "expect": "ren.height ~ 0 +- 0.001" },
+    { "expect": "ren.facing == 1" },
+    { "shot": "idle" }
+  ]
+}

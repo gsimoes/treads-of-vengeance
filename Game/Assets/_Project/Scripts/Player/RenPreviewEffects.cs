@@ -1,3 +1,4 @@
+using ThreadsOfVengeance.Core;
 using UnityEngine;
 
 namespace ThreadsOfVengeance.Player
@@ -82,6 +83,7 @@ namespace ThreadsOfVengeance.Player
             target = new Vector3(toX, origin.y, origin.z);
             snapHalf = dissolveTime;
             snapTime = snapHalf * 2f;
+            Telemetry.Emit("fx.snap");
         }
 
         public void Strike(Vector3 from, int direction)
@@ -89,12 +91,14 @@ namespace ThreadsOfVengeance.Player
             facing = direction;
             fist = from + Vector3.up * 0.99f + Vector3.right * (0.72f * facing);
             waveTime = waveSeconds;
+            Telemetry.Emit("fx.strike");
         }
 
         public void Freeze(Vector3 from)
         {
             center = from + Vector3.up * 0.85f;
             frozen = freezeSeconds;
+            Telemetry.Emit("fx.freeze");
         }
 
         public void Tick(float dt)
@@ -206,6 +210,10 @@ namespace ThreadsOfVengeance.Player
                 }
             }
         }
+
+        private void OnEnable() => Telemetry.Flag("fx.frozen", () => frozen > 0);
+
+        private void OnDisable() => Telemetry.Forget("fx.");
 
         private void OnDestroy()
         {

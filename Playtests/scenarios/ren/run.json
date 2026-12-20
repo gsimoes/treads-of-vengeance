@@ -1,0 +1,25 @@
+{
+  "about": "Holding a direction runs that way and faces it; letting go stops.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "press": "d" },
+    { "wait": 0.5 },
+    { "shot": "running-right" },
+    { "expect": "path(ren.move) == Idle>Run" },
+    { "expect": "ren.facing == 1" },
+    { "expect": "delta(ren.x) > 1" },
+    { "release": "d" },
+    { "until": "ren.move == Idle", "within": 0.2 },
+
+    { "mark": "left" },
+    { "hold": "a", "seconds": 0.5 },
+    { "expect": "ren.facing == -1" },
+    { "expect": "delta(ren.x) < -1" },
+    { "until": "ren.move == Idle", "within": 0.2 },
+
+    { "mark": "arrow keys" },
+    { "hold": "rightArrow", "seconds": 0.25 },
+    { "expect": "ren.facing == 1" },
+    { "expect": "delta(ren.x) > 0.4" }
+  ]
+}

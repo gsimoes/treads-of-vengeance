@@ -1,0 +1,23 @@
+{
+  "about": "Feel: Time Freeze holds the room for 1.25 seconds, and death hands Ren back after 1.1 seconds.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "e" },
+    { "until": "fx.frozen == true", "within": 1 },
+    { "expect": "time ~ 0.21 +- 0.03", "note": "Design/Feel/ren.md: freeze wind-up, key press to the room freezing" },
+    { "mark": "frozen" },
+    { "until": "fx.frozen == false", "within": 3 },
+    { "expect": "time ~ 1.25 +- 0.03", "note": "Design/Feel/ren.md: freeze length" },
+
+    { "mark": "strike" },
+    { "tap": "r" },
+    { "until": "count(fx.strike) == 1", "within": 1 },
+    { "expect": "time ~ 0.33 +- 0.03", "note": "Design/Feel/ren.md: strike wind-up, key press to the shockwave" },
+    { "until": "ren.move == Idle", "within": 1 },
+
+    { "mark": "death" },
+    { "tap": "z" },
+    { "until": "ren.move == TeleportIn", "within": 3 },
+    { "expect": "time ~ 1.12 +- 0.04", "note": "Design/Feel/ren.md: death to respawn" }
+  ]
+}

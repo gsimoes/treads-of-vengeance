@@ -1,0 +1,26 @@
+{
+  "about": "A jump rises, falls, lands on the floor it left, and can be steered in the air.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "w" },
+    { "until": "ren.move == Land", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Rise>Fall>Land" },
+    { "expect": "max(ren.height) > 1" },
+    { "expect": "delta(ren.x) ~ 0 +- 0.001", "note": "a jump with no direction held goes straight up" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "ren.height ~ 0 +- 0.001" },
+
+    { "mark": "steered" },
+    { "press": "d" },
+    { "tap": "upArrow" },
+    { "wait": 0.4 },
+    { "shot": "mid-air" },
+    { "until": "ren.move == Land", "within": 2 },
+    { "release": "d" },
+    { "expect": "path(ren.move) has Rise>Fall>Land" },
+    { "expect": "delta(ren.x) > 1.5" },
+    { "expect": "ren.facing == 1" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "ren.height ~ 0 +- 0.001" }
+  ]
+}

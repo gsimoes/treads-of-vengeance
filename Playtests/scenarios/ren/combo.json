@@ -1,0 +1,41 @@
+{
+  "about": "One press is a jab; holding or re-pressing attack chains jab, cross, kick; K and L start the later hits directly.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "j" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Jab>Idle" },
+
+    { "mark": "held" },
+    { "press": "j" },
+    { "until": "ren.move == Kick", "within": 2 },
+    { "release": "j" },
+    { "shot": "kick" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Jab>Cross>Kick>Idle" },
+
+    { "mark": "re-pressed" },
+    { "tap": "space" },
+    { "wait": 0.15 },
+    { "tap": "space" },
+    { "until": "ren.move == Cross", "within": 1 },
+    { "tap": "space" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Jab>Cross>Kick>Idle" },
+
+    { "mark": "mouse" },
+    { "tap": "lmb" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Jab>Idle" },
+
+    { "mark": "cross alone" },
+    { "tap": "k" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Cross>Idle" },
+
+    { "mark": "kick alone" },
+    { "tap": "l" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Kick>Idle" }
+  ]
+}

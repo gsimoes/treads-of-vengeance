@@ -1,0 +1,17 @@
+{
+  "about": "Block and hit stagger each play once and return to idle.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "f" },
+    { "wait": 0.15 },
+    { "shot": "block" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Block>Idle" },
+
+    { "mark": "stagger" },
+    { "tap": "x" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Stagger>Idle" },
+    { "expect": "delta(ren.x) ~ 0 +- 0.001" }
+  ]
+}
