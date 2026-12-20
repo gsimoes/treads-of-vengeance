@@ -77,7 +77,7 @@ def find_unity() -> Path:
 
 
 def is_open(project: Path) -> bool:
-    """True while a Unity editor holds the project. Unity refuses to open it a second time."""
+    """True while a Unity process holds the project. Unity refuses to open it a second time."""
     lock = project / "Temp" / "UnityLockfile"
     if not lock.exists():
         return False
@@ -157,12 +157,10 @@ def launch(unity: Path, project: Path, platform: str, category: str | None, run:
     """Run one test platform in a headless editor and say how it ended."""
     results = run / f"results-{platform.lower()}.xml"
     log = run / f"unity-{platform.lower()}.log"
-    command = [str(unity), "-batchmode", "-projectPath", str(project), "-runTests",
+    command = [str(unity), "-batchmode", "-projectPath", str(project), "-forgetProjectPath", "-runTests",
                "-testPlatform", platform, "-testResults", str(results), "-logFile", str(log)]
     if category:
         command += ["-testCategory", category]
-    if project != PROJECT:
-        command.append("-forgetProjectPath")
 
     started = time.monotonic()
     process = subprocess.Popen(command, env=env)
@@ -172,6 +170,10 @@ def launch(unity: Path, project: Path, platform: str, category: str | None, run:
         process.kill()
         process.wait()
         code = None
+    except BaseException:
+        # Interrupted: do not leave a headless Unity behind holding the mirror.
+        process.kill()
+        raise
 
     text = log.read_text(encoding="utf-8", errors="replace") if log.exists() else ""
     outcome = {
@@ -216,17 +218,16 @@ def execute(command: str, patterns: list[str], limit: float) -> int:
     unity = find_unity()
     chosen = choose(patterns) if command != "test" else []
 
-    project, where = PROJECT, "Game"
-    if is_open(PROJECT):
-        # The editor has the project, so play a mirror of the working tree with its own Library.
-        project, where = SHADOW, "a mirror of Game, because the editor has Game open"
-        if is_open(SHADOW):
-            raise Stop("Another playtest is still running. Wait for it, then try again.")
-        fresh = not (SHADOW / "Library").exists()
-        print(f"playtest: the Unity editor has the project open, so this run uses {SHADOW.relative_to(REPO)}."
-              + (" The first run imports every asset and takes a few minutes." if fresh else ""), flush=True)
-        for name in MIRRORED:
-            mirror(PROJECT / name, SHADOW / name)
+    # Unity opens a project once at a time and rewrites files in it as it does. So a run never opens
+    # Game: it plays a mirror of the working tree, which works while the editor has Game open and
+    # leaves the working tree as it was.
+    if is_open(SHADOW):
+        raise Stop("Another playtest is still running. Wait for it, then try again.")
+    if not (SHADOW / "Library").exists():
+        print("playtest: first run in this checkout. Unity imports every asset, which takes about four minutes.",
+              flush=True)
+    for name in MIRRORED:
+        mirror(PROJECT / name, SHADOW / name)
 
     run = WORK / "runs" / time.strftime("%Y%m%d-%H%M%S")
     run.mkdir(parents=True)
@@ -240,20 +241,19 @@ def execute(command: str, patterns: list[str], limit: float) -> int:
     for platform, category in plan:
         print(f"playtest: running {platform} in Unity (log: {(run / f'unity-{platform.lower()}.log').relative_to(REPO)})",
               flush=True)
-        launches.append(launch(unity, project, platform, category, run, env, limit))
+        launches.append(launch(unity, SHADOW, platform, category, run, env, limit))
         if launches[-1]["status"] not in ("passed", "failed"):
             break
 
-    adopted = adopt_metas(SHADOW / "Assets", PROJECT / "Assets") if project == SHADOW else []
-    summary = assemble(command, run, where, chosen, launches, adopted)
+    adopted = adopt_metas(SHADOW / "Assets", PROJECT / "Assets")
+    summary = assemble(command, run, chosen, launches, adopted)
     (run / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     (WORK / "latest").write_text(run.relative_to(REPO).as_posix(), encoding="utf-8")
     report(summary)
     return {"passed": 0, "failed": 1}.get(summary["status"], 2)
 
 
-def assemble(command: str, run: Path, where: str, chosen: list[str], launches: list[dict],
-             adopted: list[str]) -> dict:
+def assemble(command: str, run: Path, chosen: list[str], launches: list[dict], adopted: list[str]) -> dict:
     """Join what Unity wrote about the scenarios with what the test runner and the log say."""
     played = {}
     written = run / "summary.json"
@@ -285,7 +285,7 @@ def assemble(command: str, run: Path, where: str, chosen: list[str], launches: l
         "status": halted or ("failed" if failed else "passed"),
         "command": command,
         "run": run.relative_to(REPO).as_posix(),
-        "project": where,
+        "project": SHADOW.relative_to(REPO).as_posix(),
         "compile_errors": [e for o in launches for e in o["compile_errors"]],
         "scenarios": scenarios,
         "tests": launches,

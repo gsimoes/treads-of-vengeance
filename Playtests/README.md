@@ -47,9 +47,11 @@ finish (compile error, Unity missing, timeout).
 It needs Python 3.9+ and the Unity version in `Game/ProjectSettings/ProjectVersion.txt`. It finds
 Unity through Unity Hub's install folder; set `UNITY_EDITOR` to the executable if yours is elsewhere.
 
-**When the editor is open.** Unity cannot open one project twice. If the editor has `Game/` open,
-the command mirrors your working tree into `.playtest/shadow/` and plays that, uncommitted changes
-included. The first mirrored run imports every asset and takes a few minutes; later runs do not.
+**It plays a copy.** Unity opens a project once at a time, and rewrites files in it as it does.
+So the command never opens `Game/`: it mirrors your working tree into `.playtest/shadow/` and plays
+that, uncommitted changes included. It works whether or not the editor is open, and leaves your
+working tree as it was. The first run in a checkout imports every asset and takes about four
+minutes; after that `run` takes about 20 seconds and `check` about 40.
 If Unity writes `.meta` files for new assets there, the command copies them back and lists them.
 Commit them with the assets.
 
@@ -232,7 +234,7 @@ The pieces, all small enough to read:
 
 | Where | What |
 |---|---|
-| `Tools/playtest.py` | Finds Unity, mirrors the project when the editor has it, runs, assembles the report. |
+| `Tools/playtest.py` | Finds Unity, mirrors the working tree, runs, assembles the report. |
 | `Game/Assets/_Project/Tests/PlayMode/Playtest/` | Plays scenarios inside Unity: inputs, readings, checks, timeline, screenshots. |
 | `Game/Assets/_Project/Tests/EditMode/` | Unit tests for the above and the scenario file check. |
 | `Game/Assets/_Project/Scripts/Core/Telemetry.cs` | How the game reports readings and events. |
