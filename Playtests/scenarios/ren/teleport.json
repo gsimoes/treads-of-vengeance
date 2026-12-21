@@ -1,0 +1,32 @@
+{
+  "about": "Thread Teleport snaps Ren forward, turns back at the stage edge, and goes to the cursor on right click.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "q" },
+    { "wait": 0.15 },
+    { "shot": "dissolving" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>TeleportOut>TeleportIn>Idle" },
+    { "expect": "count(fx.snap) == 1" },
+    { "expect": "delta(ren.x) > 1" },
+    { "expect": "ren.facing == 1" },
+
+    { "hold": "d", "seconds": 3 },
+    { "until": "ren.move == Idle", "within": 0.2 },
+    { "mark": "at the right edge" },
+    { "tap": "q" },
+    { "until": "ren.move == TeleportIn", "within": 2 },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "delta(ren.x) < -1", "note": "no room ahead, so the teleport goes back the way Ren came" },
+    { "expect": "ren.facing == -1" },
+
+    { "mark": "to the cursor" },
+    { "aim": [0.25, 0.5] },
+    { "tap": "rmb" },
+    { "until": "ren.move == TeleportIn", "within": 2 },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "ren.x ~ -4.444 +- 0.01", "note": "a quarter across a 16:9 view of the size-5 camera is x = -4.444" },
+    { "expect": "ren.facing == -1" },
+    { "expect": "count(fx.snap) == 1" }
+  ]
+}

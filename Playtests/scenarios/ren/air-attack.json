@@ -1,0 +1,28 @@
+{
+  "about": "Attack in the air kicks once per jump and still lands on the floor.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "w" },
+    { "wait": 0.2 },
+    { "tap": "j" },
+    { "wait": 0.1 },
+    { "shot": "air-kick" },
+    { "wait": 0.4 },
+    { "tap": "j" },
+    { "until": "ren.move == Land", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Rise>AirAttack>Fall>Land", "note": "the second press must not start another kick" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "ren.height ~ 0 +- 0.001" },
+
+    { "tap": "w" },
+    { "wait": 0.7 },
+    { "expect": "ren.move == Fall" },
+    { "tap": "k" },
+    { "mark": "late kick" },
+    { "until": "ren.move == Land", "within": 2 },
+    { "expect": "path(ren.move) == AirAttack>Land", "note": "a kick started just before landing plays out, then Ren lands with no falling pose in between" },
+    { "expect": "max(ren.frame) == 9", "note": "the kick reached its last frame" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "ren.height ~ 0 +- 0.001" }
+  ]
+}
