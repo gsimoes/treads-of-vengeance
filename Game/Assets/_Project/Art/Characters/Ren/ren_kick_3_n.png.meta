@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 3545a69e9f290ec4c94913438c9fb01a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 47324497949973968
+    second: ren_kick_3_n_0
+  - first:
+      213: -45191911583519426
+    second: ren_kick_3_n_1
+  - first:
+      213: -1371448271837035370
+    second: ren_kick_3_n_2
+  - first:
+      213: 2939937618048722885
+    second: ren_kick_3_n_3
+  - first:
+      213: 5017292510730558559
+    second: ren_kick_3_n_4
+  - first:
+      213: -7742474005058942555
+    second: ren_kick_3_n_5
+  - first:
+      213: -4431226946839036372
+    second: ren_kick_3_n_6
+  - first:
+      213: -8578885981836528065
+    second: ren_kick_3_n_7
+  - first:
+      213: -1082120209804849103
+    second: ren_kick_3_n_8
+  - first:
+      213: -5888721082147279797
+    second: ren_kick_3_n_9
+  - first:
+      213: -108062248957257863
+    second: ren_kick_3_n_10
+  - first:
+      213: -4708913847671037536
+    second: ren_kick_3_n_11
+  - first:
+      213: -1890622768737748758
+    second: ren_kick_3_n_12
+  - first:
+      213: -4025738538364903559
+    second: ren_kick_3_n_13
+  - first:
+      213: 2402246176312483683
+    second: ren_kick_3_n_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_kick_3_n_0
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 23
+        width: 207
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd5b71516128a000800000000000000
+      internalID: 47324497949973968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_1
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 24
+        width: 153
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3de75322327f5ff0800000000000000
+      internalID: -45191911583519426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_2
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 23
+        width: 168
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69484512013a7fce0800000000000000
+      internalID: -1371448271837035370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_3
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 24
+        width: 245
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c72a99efa1ccc820800000000000000
+      internalID: 2939937618048722885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_4
+      rect:
+        serializedVersion: 2
+        x: 2188
+        y: 23
+        width: 335
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c925ca4f001a540800000000000000
+      internalID: 5017292510730558559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_5
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 24
+        width: 357
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a904cde9e43d8490800000000000000
+      internalID: -7742474005058942555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_6
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 279
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e358ac19e1182c0800000000000000
+      internalID: -4431226946839036372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_7
+      rect:
+        serializedVersion: 2
+        x: 3175
+        y: 23
+        width: 354
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f363e0407aca1f880800000000000000
+      internalID: -8578885981836528065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_8
+      rect:
+        serializedVersion: 2
+        x: 3729
+        y: 23
+        width: 323
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1309f4a07698bf0f0800000000000000
+      internalID: -1082120209804849103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_9
+      rect:
+        serializedVersion: 2
+        x: 4263
+        y: 23
+        width: 223
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ce145206f074ea0800000000000000
+      internalID: -5888721082147279797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_10
+      rect:
+        serializedVersion: 2
+        x: 4804
+        y: 23
+        width: 154
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977d54505f5108ef0800000000000000
+      internalID: -108062248957257863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_11
+      rect:
+        serializedVersion: 2
+        x: 5274
+        y: 23
+        width: 212
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a166afedc396aeb0800000000000000
+      internalID: -4708913847671037536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_12
+      rect:
+        serializedVersion: 2
+        x: 5786
+        y: 23
+        width: 212
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8fe19db9823c5e0800000000000000
+      internalID: -1890622768737748758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_13
+      rect:
+        serializedVersion: 2
+        x: 3021
+        y: 263
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fd82ee024b128c0800000000000000
+      internalID: -4025738538364903559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_kick_3_n_14
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 69
+        width: 152
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f55227b2e765120800000000000000
+      internalID: 2402246176312483683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_kick_3_n_0: 47324497949973968
+      ren_kick_3_n_1: -45191911583519426
+      ren_kick_3_n_10: -108062248957257863
+      ren_kick_3_n_11: -4708913847671037536
+      ren_kick_3_n_12: -1890622768737748758
+      ren_kick_3_n_13: -4025738538364903559
+      ren_kick_3_n_14: 2402246176312483683
+      ren_kick_3_n_2: -1371448271837035370
+      ren_kick_3_n_3: 2939937618048722885
+      ren_kick_3_n_4: 5017292510730558559
+      ren_kick_3_n_5: -7742474005058942555
+      ren_kick_3_n_6: -4431226946839036372
+      ren_kick_3_n_7: -8578885981836528065
+      ren_kick_3_n_8: -1082120209804849103
+      ren_kick_3_n_9: -5888721082147279797
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

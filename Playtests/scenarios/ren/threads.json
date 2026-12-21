@@ -1,0 +1,38 @@
+{
+  "about": "Time Freeze and Connection Strike each fire their effect once; healing lasts while C is held.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "e" },
+    { "until": "fx.frozen == true", "within": 1 },
+    { "wait": 0.15 },
+    { "shot": "time-freeze" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Freeze>Idle" },
+    { "expect": "count(fx.freeze) == 1" },
+    { "until": "fx.frozen == false", "within": 3 },
+
+    { "mark": "strike" },
+    { "tap": "r" },
+    { "until": "count(fx.strike) == 1", "within": 1 },
+    { "wait": 0.1 },
+    { "shot": "connection-strike" },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "path(ren.move) == Idle>Strike>Idle" },
+    { "expect": "count(fx.strike) == 1" },
+
+    { "mark": "heal" },
+    { "press": "c" },
+    { "wait": 1.5 },
+    { "expect": "ren.move == Heal" },
+    { "shot": "healing" },
+    { "release": "c" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "path(ren.move) == Idle>Heal>Idle" },
+
+    { "mark": "short heal" },
+    { "hold": "c", "seconds": 0.2 },
+    { "wait": 0.2 },
+    { "expect": "ren.move == Heal", "note": "a short press still plays one full heal cycle" },
+    { "until": "ren.move == Idle", "within": 1 }
+  ]
+}

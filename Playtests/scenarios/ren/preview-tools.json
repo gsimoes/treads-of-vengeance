@@ -1,0 +1,20 @@
+{
+  "about": "V toggles half speed and H toggles the control guide.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "expect": "ren.slowmo == false" },
+    { "expect": "ren.guide == true" },
+    { "tap": "v" },
+    { "wait": 0.05 },
+    { "expect": "ren.slowmo == true" },
+    { "tap": "v" },
+    { "wait": 0.05 },
+    { "expect": "ren.slowmo == false" },
+    { "tap": "h" },
+    { "wait": 0.05 },
+    { "expect": "ren.guide == false" },
+    { "tap": "h" },
+    { "wait": 0.05 },
+    { "expect": "ren.guide == true" }
+  ]
+}

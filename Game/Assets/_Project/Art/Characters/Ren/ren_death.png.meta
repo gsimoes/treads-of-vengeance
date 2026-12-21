@@ -1,0 +1,942 @@
+fileFormatVersion: 2
+guid: 151c00033dffb8e4baff74ce20b6cfb5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1336886907296202942
+    second: ren_death_0
+  - first:
+      213: 8399454547271967906
+    second: ren_death_1
+  - first:
+      213: -8301760413640653175
+    second: ren_death_2
+  - first:
+      213: 4963258202208690265
+    second: ren_death_3
+  - first:
+      213: 3906856993585512977
+    second: ren_death_4
+  - first:
+      213: 2382351888731818166
+    second: ren_death_5
+  - first:
+      213: 2664030192832958556
+    second: ren_death_6
+  - first:
+      213: 7846436225580577288
+    second: ren_death_7
+  - first:
+      213: 6818008547888839937
+    second: ren_death_8
+  - first:
+      213: 4427975973805082825
+    second: ren_death_9
+  - first:
+      213: 3711174012388566485
+    second: ren_death_10
+  - first:
+      213: 7509031166984489314
+    second: ren_death_11
+  - first:
+      213: -8967415483027655510
+    second: ren_death_12
+  - first:
+      213: -5667230735258801580
+    second: ren_death_13
+  - first:
+      213: 8201078112925676690
+    second: ren_death_14
+  - first:
+      213: -3785227062401008461
+    second: ren_death_15
+  - first:
+      213: -1625243093473938019
+    second: ren_death_16
+  - first:
+      213: 7806039214503698137
+    second: ren_death_17
+  - first:
+      213: 2404850823388159965
+    second: ren_death_18
+  - first:
+      213: -1699262530622892615
+    second: ren_death_19
+  - first:
+      213: -2305692944459497634
+    second: ren_death_20
+  - first:
+      213: 3538936148755256645
+    second: ren_death_21
+  - first:
+      213: 7733938380512340443
+    second: ren_death_22
+  - first:
+      213: -6530933476496457646
+    second: ren_death_23
+  - first:
+      213: 8219386199780714639
+    second: ren_death_24
+  - first:
+      213: 8309378468810594088
+    second: ren_death_25
+  - first:
+      213: 8855252382700785286
+    second: ren_death_26
+  - first:
+      213: -2747677991515268727
+    second: ren_death_27
+  - first:
+      213: 7830983073973153609
+    second: ren_death_28
+  - first:
+      213: 5080304265794695486
+    second: ren_death_29
+  - first:
+      213: 5492601117902558180
+    second: ren_death_30
+  - first:
+      213: -3078318560148546539
+    second: ren_death_31
+  - first:
+      213: 8056770947719892403
+    second: ren_death_32
+  - first:
+      213: -9187986963559984428
+    second: ren_death_33
+  - first:
+      213: -4685462729326861860
+    second: ren_death_34
+  - first:
+      213: 3614159229887142871
+    second: ren_death_35
+  - first:
+      213: -7024079435810866238
+    second: ren_death_36
+  - first:
+      213: 7011727730696159660
+    second: ren_death_37
+  - first:
+      213: -4851070878656272654
+    second: ren_death_38
+  - first:
+      213: 964123154051336181
+    second: ren_death_39
+  - first:
+      213: 3178313023911852932
+    second: ren_death_40
+  - first:
+      213: 5553715667604681143
+    second: ren_death_41
+  - first:
+      213: -6320865996090703780
+    second: ren_death_42
+  - first:
+      213: -5141209367528406300
+    second: ren_death_43
+  - first:
+      213: 4287393064192731160
+    second: ren_death_44
+  - first:
+      213: 2225888538307473630
+    second: ren_death_45
+  - first:
+      213: -5222027564956569390
+    second: ren_death_46
+  - first:
+      213: -3497624647735459416
+    second: ren_death_47
+  - first:
+      213: -516312684366812459
+    second: ren_death_48
+  - first:
+      213: -9039723779437619605
+    second: ren_death_49
+  - first:
+      213: 7829284579733932381
+    second: ren_death_50
+  - first:
+      213: -24875106200855373
+    second: ren_death_51
+  - first:
+      213: 5599484069786259018
+    second: ren_death_52
+  - first:
+      213: -5647271292286651769
+    second: ren_death_53
+  - first:
+      213: 1297673332260960078
+    second: ren_death_54
+  - first:
+      213: 1187069421580891638
+    second: ren_death_55
+  - first:
+      213: 9199900898559571131
+    second: ren_death_56
+  - first:
+      213: 4488933819205972708
+    second: ren_death_57
+  - first:
+      213: -2482218244141536169
+    second: ren_death_58
+  - first:
+      213: 6505284455002388327
+    second: ren_death_59
+  - first:
+      213: 2029518633086683092
+    second: ren_death_60
+  - first:
+      213: 153031700790265350
+    second: ren_death_61
+  - first:
+      213: -5518753927279787329
+    second: ren_death_62
+  - first:
+      213: -5771721296851159223
+    second: ren_death_63
+  - first:
+      213: -2026108951088933564
+    second: ren_death_64
+  - first:
+      213: -4794875970038680354
+    second: ren_death_65
+  - first:
+      213: 1578724230727355368
+    second: ren_death_66
+  - first:
+      213: -1939538588108160638
+    second: ren_death_67
+  - first:
+      213: 8415597378330856537
+    second: ren_death_68
+  - first:
+      213: -4856827481204890373
+    second: ren_death_69
+  - first:
+      213: -8956434947644705738
+    second: ren_death_70
+  - first:
+      213: -4504512913654523536
+    second: ren_death_71
+  - first:
+      213: 4755849812604953467
+    second: ren_death_72
+  - first:
+      213: 6409231624765524884
+    second: ren_death_73
+  - first:
+      213: -101641568304342570
+    second: ren_death_74
+  - first:
+      213: 194973709429279167
+    second: ren_death_75
+  - first:
+      213: 2430005861023296062
+    second: ren_death_76
+  - first:
+      213: -6605294548843818300
+    second: ren_death_77
+  - first:
+      213: -2584241410484329105
+    second: ren_death_78
+  - first:
+      213: 6241302511221270779
+    second: ren_death_79
+  - first:
+      213: 5890977348927510961
+    second: ren_death_80
+  - first:
+      213: 1578043327373118552
+    second: ren_death_81
+  - first:
+      213: -2662771300755535927
+    second: ren_death_82
+  - first:
+      213: -6668324651148857071
+    second: ren_death_83
+  - first:
+      213: 585652651396659866
+    second: ren_death_84
+  - first:
+      213: -6550409294696803808
+    second: ren_death_85
+  - first:
+      213: -4586316033472802489
+    second: ren_death_86
+  - first:
+      213: -1529026000601008378
+    second: ren_death_87
+  - first:
+      213: -5108486929927370721
+    second: ren_death_88
+  - first:
+      213: -5653983016408871325
+    second: ren_death_89
+  - first:
+      213: 776185436272017306
+    second: ren_death_90
+  - first:
+      213: 2235884958006596612
+    second: ren_death_91
+  - first:
+      213: 3550461735811982585
+    second: ren_death_92
+  - first:
+      213: 8195312204150522339
+    second: ren_death_93
+  - first:
+      213: 3183891761228473619
+    second: ren_death_94
+  - first:
+      213: 9040021668055929184
+    second: ren_death_95
+  - first:
+      213: 7187505806663587195
+    second: ren_death_96
+  - first:
+      213: 3545878425068519230
+    second: ren_death_97
+  - first:
+      213: -7174907478631152374
+    second: ren_death_98
+  - first:
+      213: -1357800801282478286
+    second: ren_death_99
+  - first:
+      213: 1634892575106002827
+    second: ren_death_100
+  - first:
+      213: -4343408055873213178
+    second: ren_death_101
+  - first:
+      213: 7793215581126442268
+    second: ren_death_102
+  - first:
+      213: 8650688319811812029
+    second: ren_death_103
+  - first:
+      213: -7409382223547679979
+    second: ren_death_104
+  - first:
+      213: 8945262335698981337
+    second: ren_death_105
+  - first:
+      213: -2899589131347135837
+    second: ren_death_106
+  - first:
+      213: 1764078667616245150
+    second: ren_death_107
+  - first:
+      213: -7585051867346162781
+    second: ren_death_108
+  - first:
+      213: -1440297492794082562
+    second: ren_death_109
+  - first:
+      213: -3715943467655524581
+    second: ren_death_110
+  - first:
+      213: -4053235421261044518
+    second: ren_death_111
+  - first:
+      213: -6291813911998653672
+    second: ren_death_112
+  - first:
+      213: -1543824134202466406
+    second: ren_death_113
+  - first:
+      213: -5746256767814229326
+    second: ren_death_114
+  - first:
+      213: -2145839908804859771
+    second: ren_death_115
+  - first:
+      213: 2570863971040927124
+    second: ren_death_116
+  - first:
+      213: -71434336690087484
+    second: ren_death_117
+  - first:
+      213: -3148674277489907982
+    second: ren_death_118
+  - first:
+      213: -420535009042527343
+    second: ren_death_119
+  - first:
+      213: 4079890826479192603
+    second: ren_death_120
+  - first:
+      213: -5327766755715724542
+    second: ren_death_121
+  - first:
+      213: -6031129360666505850
+    second: ren_death_122
+  - first:
+      213: -6978811851410477344
+    second: ren_death_123
+  - first:
+      213: -4924076658570030325
+    second: ren_death_124
+  - first:
+      213: -5873968997686796957
+    second: ren_death_125
+  - first:
+      213: 1568090050250903670
+    second: ren_death_126
+  - first:
+      213: 8672376033767425982
+    second: ren_death_127
+  - first:
+      213: 7441310868211517019
+    second: ren_death_128
+  - first:
+      213: -7049734459565049809
+    second: ren_death_129
+  - first:
+      213: -2370098125044221627
+    second: ren_death_130
+  - first:
+      213: -8886289200366798643
+    second: ren_death_131
+  - first:
+      213: -4798787766420286370
+    second: ren_death_132
+  - first:
+      213: 6974004091690870886
+    second: ren_death_133
+  - first:
+      213: -767201952999172025
+    second: ren_death_134
+  - first:
+      213: -8394807492359573383
+    second: ren_death_135
+  - first:
+      213: 6040636959082544941
+    second: ren_death_136
+  - first:
+      213: 8402041371811359379
+    second: ren_death_137
+  - first:
+      213: -2357292092786898601
+    second: ren_death_138
+  - first:
+      213: -2076647251226810708
+    second: ren_death_139
+  - first:
+      213: 7656416061817022860
+    second: ren_death_140
+  - first:
+      213: 2469296270302251210
+    second: ren_death_141
+  - first:
+      213: -1938318834640389721
+    second: ren_death_142
+  - first:
+      213: 9081476288049752751
+    second: ren_death_143
+  - first:
+      213: 1185989552353782290
+    second: ren_death_144
+  - first:
+      213: -1427781261531885348
+    second: ren_death_145
+  - first:
+      213: -2226514595074603000
+    second: ren_death_146
+  - first:
+      213: 2704652546638380179
+    second: ren_death_147
+  - first:
+      213: 3487500319829478679
+    second: ren_death_148
+  - first:
+      213: -4093738693588750336
+    second: ren_death_149
+  - first:
+      213: 8226676136078500238
+    second: ren_death_150
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0c24e1f839d8210800000000000000
+      internalID: 1336886907296202942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a46f25986bd09470800000000000000
+      internalID: 8399454547271967906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_3
+      rect:
+        serializedVersion: 2
+        x: 6656
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9506137d90901e440800000000000000
+      internalID: 4963258202208690265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_10
+      rect:
+        serializedVersion: 2
+        x: 7168
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5e4140a1db08330800000000000000
+      internalID: 3711174012388566485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_15
+      rect:
+        serializedVersion: 2
+        x: 7680
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc746faa0c287bc0800000000000000
+      internalID: -3785227062401008461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f886da55330211270800000000000000
+      internalID: 8219386199780714639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_25
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8271cb141b7d05370800000000000000
+      internalID: 8309378468810594088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_27
+      rect:
+        serializedVersion: 2
+        x: 6144
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989d29eac694ed9d0800000000000000
+      internalID: -2747677991515268727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_32
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd08878d766fcf60800000000000000
+      internalID: 8056770947719892403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_33
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d256146986bd7080800000000000000
+      internalID: -9187986963559984428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_36
+      rect:
+        serializedVersion: 2
+        x: 5632
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbfd52e7f4758e90800000000000000
+      internalID: -7024079435810866238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_38
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f66379ecb88dacb0800000000000000
+      internalID: -4851070878656272654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_46
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0377fd891a787b0800000000000000
+      internalID: -5222027564956569390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_48
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daa94f5950b5d8f0800000000000000
+      internalID: -516312684366812459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_56
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb4b073cf1d9caf70800000000000000
+      internalID: 9199900898559571131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_death_63
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 0
+        width: 512
+        height: 512
+      alignment: 9
+      pivot: {x: 0.5, y: 0.046875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94731a67f0ab6efa0800000000000000
+      internalID: -5771721296851159223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b94ae3b81d73d84882d6d621af88e35
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures:
+    - texture: {fileID: 2800000, guid: 230285c9b77b5a748bee6e28383a7c0f, type: 3}
+      name: _NormalMap
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_death_0: 1336886907296202942
+      ren_death_1: 8399454547271967906
+      ren_death_10: 3711174012388566485
+      ren_death_15: -3785227062401008461
+      ren_death_24: 8219386199780714639
+      ren_death_25: 8309378468810594088
+      ren_death_27: -2747677991515268727
+      ren_death_3: 4963258202208690265
+      ren_death_32: 8056770947719892403
+      ren_death_33: -9187986963559984428
+      ren_death_36: -7024079435810866238
+      ren_death_38: -4851070878656272654
+      ren_death_46: -5222027564956569390
+      ren_death_48: -516312684366812459
+      ren_death_56: 9199900898559571131
+      ren_death_63: -5771721296851159223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

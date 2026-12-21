@@ -1,0 +1,17 @@
+{
+  "about": "Dying dissolves Ren and brings him back where the stage started.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "hold": "d", "seconds": 0.6 },
+    { "until": "ren.move == Idle", "within": 0.2 },
+    { "expect": "ren.x > 1" },
+    { "tap": "z" },
+    { "wait": 0.4 },
+    { "shot": "dying" },
+    { "until": "ren.move == TeleportIn", "within": 3 },
+    { "expect": "ren.x ~ 0 +- 0.001" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "path(ren.move) has Idle>Death>TeleportIn>Idle" },
+    { "expect": "ren.height ~ 0 +- 0.001" }
+  ]
+}

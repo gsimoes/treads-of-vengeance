@@ -1,4 +1,18 @@
 # References
 
-Moodboards and reference images, one folder per concept or theme
-(e.g. `References/ability-grapple/`). Images are stored with Git LFS.
+Versioned visual concepts, character sheets, portraits, and moodboards—one folder per subject (`<type>-<slug>/`). Images are stored with Git LFS (`.gitattributes`).
+
+## Folder Convention
+Each visual concept folder contains:
+- `LOG.md` — version history (`v01`, `v02`, …), intent, review feedback, and decision verdicts.
+- `iterations/` — numbered explorations (never overwritten; keep only meaningful versions).
+- `approved/` — locked canonical reference(s) used for Blender modeling, sprite rendering, and 2D dialogue portraits.
+
+Workflow managed by the `visual-concept` skill (`.agents/skills/visual-concept/SKILL.md` and `.claude/skills/visual-concept/SKILL.md`).
+
+## Index
+
+| Concept | Subject | Latest | Status | Approved Ref |
+|---|---|---|---|---|
+| [character-ren](character-ren/LOG.md) | Protagonist — Ren | `v04` | **Approved** | [ren-turnaround.jpg](character-ren/approved/ren-turnaround.jpg) |
+| [character-tokage](character-tokage/LOG.md) | Playable Partner — Tokage | `v05` | **Approved** | [tokage-turnaround.jpg](character-tokage/approved/tokage-turnaround.jpg) |

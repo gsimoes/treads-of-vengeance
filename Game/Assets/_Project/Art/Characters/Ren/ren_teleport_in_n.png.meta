@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: c3d3c1b8a37b525429fb89cbc16075f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3803663575487147776
+    second: ren_teleport_in_n_0
+  - first:
+      213: -7480494977162444103
+    second: ren_teleport_in_n_1
+  - first:
+      213: 6199514821434030701
+    second: ren_teleport_in_n_2
+  - first:
+      213: 2957084095085878056
+    second: ren_teleport_in_n_3
+  - first:
+      213: -6707355597040700566
+    second: ren_teleport_in_n_4
+  - first:
+      213: -7383018720195065621
+    second: ren_teleport_in_n_5
+  - first:
+      213: -8521188370773889340
+    second: ren_teleport_in_n_6
+  - first:
+      213: -9039731725470656931
+    second: ren_teleport_in_n_7
+  - first:
+      213: -5343781954874097884
+    second: ren_teleport_in_n_8
+  - first:
+      213: -2774888259174874579
+    second: ren_teleport_in_n_9
+  - first:
+      213: 1184496207822250112
+    second: ren_teleport_in_n_10
+  - first:
+      213: -8693136400235439851
+    second: ren_teleport_in_n_11
+  - first:
+      213: 4609019898450542770
+    second: ren_teleport_in_n_12
+  - first:
+      213: 4580425345692255998
+    second: ren_teleport_in_n_13
+  - first:
+      213: -3588610648698989602
+    second: ren_teleport_in_n_14
+  - first:
+      213: 7722453473272070325
+    second: ren_teleport_in_n_15
+  - first:
+      213: -2382702144984178730
+    second: ren_teleport_in_n_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_teleport_in_n_0
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 365
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0011ff9712ca63bc0800000000000000
+      internalID: -3803663575487147776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_1
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 376
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2832e9371ff2890800000000000000
+      internalID: -7480494977162444103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_2
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 366
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a385732e9190650800000000000000
+      internalID: 6199514821434030701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_3
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 367
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b1d82315ca90920800000000000000
+      internalID: 2957084095085878056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_4
+      rect:
+        serializedVersion: 2
+        x: 3763
+        y: 23
+        width: 200
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6339202f9faae2a0800000000000000
+      internalID: -6707355597040700566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_5
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 358
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8c6b4479f3a8990800000000000000
+      internalID: -7383018720195065621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_6
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 353
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce25dfe258aeb980800000000000000
+      internalID: -8521188370773889340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_7
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 24
+        width: 481
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d561e76e3eb6c8280800000000000000
+      internalID: -9039731725470656931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_8
+      rect:
+        serializedVersion: 2
+        x: 3086
+        y: 23
+        width: 481
+        height: 352
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f3696ef9217d5b0800000000000000
+      internalID: -5343781954874097884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_9
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 51
+        width: 481
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22ca7c84dd9d79d0800000000000000
+      internalID: -2774888259174874579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 47
+        width: 481
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080ea09760d207010800000000000000
+      internalID: 1184496207822250112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_11
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 347
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519d2ff8086cb5780800000000000000
+      internalID: -8693136400235439851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_12
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 47
+        width: 481
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b00ad19d2786ff30800000000000000
+      internalID: 4609019898450542770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_13
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 51
+        width: 481
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6ce227590f09f30800000000000000
+      internalID: 4580425345692255998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_14
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 52
+        width: 481
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3dc17d0a1b23ec0800000000000000
+      internalID: -3588610648698989602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_15
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 42
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b00dd4c48aab2b60800000000000000
+      internalID: 7722453473272070325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_teleport_in_n_16
+      rect:
+        serializedVersion: 2
+        x: 1785
+        y: 37
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df18a2f501feeed0800000000000000
+      internalID: -2382702144984178730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_teleport_in_n_0: -3803663575487147776
+      ren_teleport_in_n_1: -7480494977162444103
+      ren_teleport_in_n_10: 1184496207822250112
+      ren_teleport_in_n_11: -8693136400235439851
+      ren_teleport_in_n_12: 4609019898450542770
+      ren_teleport_in_n_13: 4580425345692255998
+      ren_teleport_in_n_14: -3588610648698989602
+      ren_teleport_in_n_15: 7722453473272070325
+      ren_teleport_in_n_16: -2382702144984178730
+      ren_teleport_in_n_2: 6199514821434030701
+      ren_teleport_in_n_3: 2957084095085878056
+      ren_teleport_in_n_4: -6707355597040700566
+      ren_teleport_in_n_5: -7383018720195065621
+      ren_teleport_in_n_6: -8521188370773889340
+      ren_teleport_in_n_7: -9039731725470656931
+      ren_teleport_in_n_8: -5343781954874097884
+      ren_teleport_in_n_9: -2774888259174874579
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

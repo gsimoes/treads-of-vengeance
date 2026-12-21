@@ -1,0 +1,12 @@
+{
+  "about": "Feel: Thread Teleport covers 4 units and hands control back 0.67 seconds after the key press.",
+  "scene": "Assets/_Project/Scenes/RenPreview.unity",
+  "steps": [
+    { "tap": "q" },
+    { "until": "ren.move == TeleportIn", "within": 1 },
+    { "expect": "time ~ 0.33 +- 0.03", "note": "Design/Feel/ren.md: teleport dissolve, key press to reappearing" },
+    { "expect": "delta(ren.x) ~ 4 +- 0.001", "note": "Design/Feel/ren.md: teleport range" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "time ~ 0.67 +- 0.03", "note": "Design/Feel/ren.md: teleport total, key press to control" }
+  ]
+}
