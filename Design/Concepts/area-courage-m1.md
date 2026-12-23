@@ -10,7 +10,7 @@ A ~15-minute vertical slice spanning Ren's burning mountain village prologue, th
 ## How it plays
 The Milestone 1 slice plays as **Ren-only** (Tokage joins the playable crew immediately afterward) and follows 4 distinct beats with clear pacing shifts between quiet exploration, intense combat, and active dialogue:
 
-1. **Prologue — The Original Mountain Village (~1–2 min, short interactive/cutscene):**
+1. **Prologue — The Original Mountain Village (~1–2 min, illustrated cutscene, see [0008](../Decisions/0008-prologue-illustrated-cutscene.md)):**
    - Nighttime fire engulfing the traditional rural village ringed by mountains (Aethel's original village).
    - Ren tries to free **Daichi** from beneath a burning log; Daichi pushes him clear (inflicting Ren's right-neck burn scar) and dies.
    - Ren overhears two culprits state that the six island leaders ordered the rural villages purged to expand each island's central megacity for inter-island trade.

@@ -15,4 +15,5 @@ in `../Decisions/` and are folded into `../GDD.md`.
 | [enemy-courage-enforcers.md](enemy-courage-enforcers.md) | enemy | Accepted | M1 Courage enemy pack: Street Enforcers, Heavy Riot Troopers, and Elevated Marksmen/Drones (no passive touch damage). |
 | [boss-rui.md](boss-rui.md) | boss | Accepted | M1 boss fight: Cold, mocking Rui holding back with Harm Escalation leaks, ~45% HP Thread Connection Strike awakening, staged death. |
 | [story-m1-dialogue.md](story-m1-dialogue.md) | story | Accepted | Milestone 1 dialogue script & 2D portrait cues across all 6 scenes (Daichi prologue → Tokage test → Rui showdown → Gate outro). |
+| [story-prologue-storyboard.md](story-prologue-storyboard.md) | story | Draft | Storyboard for the burning village cutscene: 14 shots, about 74 seconds, text only. |
 | [art-sprite-pipeline.md](art-sprite-pipeline.md) | art | Accepted | Blender 3D-to-2D sprite sheet spec (`512×512` @ `256 PPU`), Ren's 17 M1 Actions at `24 fps`, rig template, and CLI export workflow. |

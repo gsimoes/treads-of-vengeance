@@ -147,4 +147,4 @@ Key dialogue beats, combat barks, and 2D portrait expression cues across Milesto
 - Keep Ren's **right-neck burn scar** clearly framed in every portrait from Scene 2 onward.
 
 ## Open questions
-- **Prologue presentation (M1 implementation choice):** Confirm during M1 greybox whether Scene 1 plays as a **short 60–90s interactive playable sequence** (proposal: walk through burning village → try to lift Daichi's beam → stagger into the field) or an **illustrated 2D comic cutscene**.
+- None for Scene 1. It is an illustrated cutscene ([0008](../Decisions/0008-prologue-illustrated-cutscene.md)), storyboarded in [story-prologue-storyboard.md](story-prologue-storyboard.md).
