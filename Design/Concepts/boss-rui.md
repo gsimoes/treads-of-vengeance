@@ -43,7 +43,7 @@ A high-velocity martial-arts duel atop a rain-slicked neon dojo tower where **Ru
 - **Effect on backtracking:** Awakening **Thread Connection Strike** immediately recontextualizes earlier Courage rooms (distant thread-linked switches, hidden shortcuts, and armored riot fronts), and Rui's survival pays off massively later when Ren backtracks to the original mountain village and uncovers Rui's real fate.
 
 ## Art & audio notes
-- **Visuals:** Blender 3D-to-2D painterly NPR martial-arts sprite sheet (`512×512` @ `256 PPU` + `_n.png` normal maps) with expressive painted smear frames; clean silhouette contrasting Ren's hoodie/scar silhouette. When Harm Escalation leaks, sharp crimson-gold rim-lighting / afterimages pulse around Rui's fists and feet before extinguishing when he exhales.
+- **Visuals:** Blender 3D-to-2D painterly NPR martial-arts sprite sheet (`512×512` @ `256 PPU` + `_n.png` normal maps) with expressive painted smear frames; tall, imposing ivory/gold/mahogany silhouette contrasting Ren's hoodie/scar silhouette. When Harm Escalation leaks, sharp crimson-gold rim-lighting / afterimages pulse around Rui's fists and feet before extinguishing when he exhales. **Approved Rui reference:** [rui-turnaround.jpg](../References/boss-rui/approved/rui-turnaround.jpg) (log: [boss-rui/LOG.md](../References/boss-rui/LOG.md)).
 - **Dialogue Portraits:** 2D illustrated portraits capturing Rui's calm, intimidating "villain" mask—with one micro-expression of quiet respect/relief when Ren awakens Thread Connection Strike.
 - **Audio:** Rain + thunder under a sharp Japanese-cyberpunk percussion/shamisen-synth boss track; sudden bass-tightening hum whenever Harm Escalation leaks; resonant plucked-string thunderclap when Ren awakens Thread Connection Strike.
 
