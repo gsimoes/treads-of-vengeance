@@ -18,3 +18,4 @@ Workflow managed by the `visual-concept` skill (`.agents/skills/visual-concept/S
 | [character-tokage](character-tokage/LOG.md) | Playable Partner — Tokage | `v05` | **Approved** | [tokage-turnaround.jpg](character-tokage/approved/tokage-turnaround.jpg) |
 | [boss-rui](boss-rui/LOG.md) | Island 1 Boss — Rui (Courage) | `v04` | **Approved** | [rui-turnaround.jpg](boss-rui/approved/rui-turnaround.jpg) |
 | [character-daichi](character-daichi/LOG.md) | Prologue / Ren's Father — Daichi | `v05` | **Approved** | [daichi-turnaround.png](character-daichi/approved/daichi-turnaround.png) |
+| [enemy-street-enforcer](enemy-street-enforcer/LOG.md) | Courage — Street Enforcer | [`v02`](enemy-street-enforcer/iterations/v02-hostile-glare.png) | Exploring | — |
