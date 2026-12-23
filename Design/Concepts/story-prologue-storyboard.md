@@ -35,6 +35,7 @@ The game opens on it. Each shot is a layered illustration with a slow camera mov
 - **Effect on backtracking:** Establishes the village the player returns to late in the game.
 
 ## Art & audio notes
+- Every shot follows the approved sheets in [`Design/References/`](../References/README.md). When a sheet and a placeholder differ, the sheet wins.
 - Ren has **no neck burn in shots 1–7**. He gets it on the right side in shot 8.
 - The culprits stay as backlit silhouettes, so they need no full design.
 - The figures in v01 are placeholders cut from existing Ren and Daichi art. Judge order, framing and timing, not finish.
