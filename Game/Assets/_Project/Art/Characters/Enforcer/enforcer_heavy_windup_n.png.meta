@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: 6607647b32e495e43808f30394a3cb84
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8304367789804729048
+    second: enforcer_heavy_windup_n_0
+  - first:
+      213: -8821497097746541858
+    second: enforcer_heavy_windup_n_1
+  - first:
+      213: -7537871820533962108
+    second: enforcer_heavy_windup_n_2
+  - first:
+      213: -2569748003917347919
+    second: enforcer_heavy_windup_n_3
+  - first:
+      213: -7607643107213810276
+    second: enforcer_heavy_windup_n_4
+  - first:
+      213: 5961444545590651381
+    second: enforcer_heavy_windup_n_5
+  - first:
+      213: 6927406354479426643
+    second: enforcer_heavy_windup_n_6
+  - first:
+      213: 7122594732451330903
+    second: enforcer_heavy_windup_n_7
+  - first:
+      213: -3419961098849422256
+    second: enforcer_heavy_windup_n_8
+  - first:
+      213: -3932792209346765038
+    second: enforcer_heavy_windup_n_9
+  - first:
+      213: -2825193945067197100
+    second: enforcer_heavy_windup_n_10
+  - first:
+      213: -8606626654776279099
+    second: enforcer_heavy_windup_n_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_0
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 25
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2b183a18a0f3370800000000000000
+      internalID: 8304367789804729048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_1
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 24
+        width: 154
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed29dadb02fb39580800000000000000
+      internalID: -8821497097746541858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_2
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 24
+        width: 144
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a65ae3489146790800000000000000
+      internalID: -7537871820533962108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_3
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 24
+        width: 163
+        height: 391
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3cc383ecb665cd0800000000000000
+      internalID: -2569748003917347919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_4
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 24
+        width: 199
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c956298a6e83c6690800000000000000
+      internalID: -7607643107213810276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_5
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 24
+        width: 245
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9ee18aa3e4bb250800000000000000
+      internalID: 5961444545590651381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_6
+      rect:
+        serializedVersion: 2
+        x: 3182
+        y: 24
+        width: 257
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ca78d5067132060800000000000000
+      internalID: 6927406354479426643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_7
+      rect:
+        serializedVersion: 2
+        x: 3686
+        y: 24
+        width: 262
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b74da0c2a88d260800000000000000
+      internalID: 7122594732451330903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_8
+      rect:
+        serializedVersion: 2
+        x: 4177
+        y: 24
+        width: 282
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054fc65108bd980d0800000000000000
+      internalID: -3419961098849422256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_9
+      rect:
+        serializedVersion: 2
+        x: 4690
+        y: 24
+        width: 279
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f567a825aeb69c0800000000000000
+      internalID: -3932792209346765038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_10
+      rect:
+        serializedVersion: 2
+        x: 5204
+        y: 24
+        width: 275
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d6fa25315eac8d0800000000000000
+      internalID: -2825193945067197100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_heavy_windup_n_11
+      rect:
+        serializedVersion: 2
+        x: 5716
+        y: 24
+        width: 274
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfb6a748ae1f8880800000000000000
+      internalID: -8606626654776279099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enforcer_heavy_windup_n_0: 8304367789804729048
+      enforcer_heavy_windup_n_1: -8821497097746541858
+      enforcer_heavy_windup_n_10: -2825193945067197100
+      enforcer_heavy_windup_n_11: -8606626654776279099
+      enforcer_heavy_windup_n_2: -7537871820533962108
+      enforcer_heavy_windup_n_3: -2569748003917347919
+      enforcer_heavy_windup_n_4: -7607643107213810276
+      enforcer_heavy_windup_n_5: 5961444545590651381
+      enforcer_heavy_windup_n_6: 6927406354479426643
+      enforcer_heavy_windup_n_7: 7122594732451330903
+      enforcer_heavy_windup_n_8: -3419961098849422256
+      enforcer_heavy_windup_n_9: -3932792209346765038
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

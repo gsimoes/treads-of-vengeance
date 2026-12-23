@@ -47,6 +47,7 @@ The [Street Enforcer](../../Concepts/enemy-courage-enforcers.md) is the first me
 - **Source** Built-in imagegen edit of [v01](iterations/v01-shock-baton.png), composited onto the original sheet.
 - **Intent** Give the masked Enforcer a hostile stare in the front view, profile and portrait. His brows draw together over narrowed eyes, with a short healed scar through the left brow.
 - **Review notes** The portrait now faces the viewer with his chin lowered. The gear, back view and separate baton carry over from v01.
+- **Used by** The [Blender model and sprites](../../../ArtSource/Blender/README.md#street-enforcer) follow this version.
 - **Status** `Exploring`
 
 <details>

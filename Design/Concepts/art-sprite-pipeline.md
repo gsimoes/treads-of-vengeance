@@ -64,6 +64,24 @@ a full-length teleport line and frozen room lighting separate in Unity.
 For the 32-frame idle, allow a 16,384 px texture width on both sheets. See
 [export and import settings](../../ArtSource/Blender/README.md#review-in-unity).
 
+#### Street Enforcer actions
+
+The Street Enforcer has 8 clips, totaling **140 frames at 24 fps**, in
+[street_enforcer.blend](../../ArtSource/Blender/enemy-street-enforcer/street_enforcer.blend).
+The [motion preview](../../ArtSource/Blender/enemy-street-enforcer/enforcer_motion.mp4) shows him beside Ren.
+Contact frames and the walk speed below describe the drawings. Gameplay timing is still open.
+
+| Action | Frames | Loop | What to review |
+|---|---:|---|---|
+| `idle` | 32 | Yes | Slouch, breath and two restless baton flicks |
+| `walk` | 20 | Yes | Planted feet match about 1.1 units per second |
+| `jab_1` | 14 | No | Shoulder wind-up, lead fist lands on frame 9 |
+| `jab_2` | 14 | No | Starts from the last pose of `jab_1`, baton lands on frame 6 |
+| `heavy_windup` | 12 | No | Amber warning from frame 9. Hold frame 12 to lengthen the warning |
+| `heavy_swing` | 16 | No | Overhead arc, contact on frame 5, long recovery |
+| `hit_stagger` | 10 | No | Head and chest thrown back |
+| `death` | 22 | No | Falls backward, the baton spins loose and lands beside him |
+
 ### 5. File Paths & Safe-Mode Export Workflow
 - **Shared Render Rig:** `ArtSource/Blender/templates/sprite_render_rig.blend`
 - **Character Source:** `ArtSource/Blender/character-ren/ren.blend` (smooth/subdivided rigged mesh + painterly NPR materials + actions named exactly per table above)

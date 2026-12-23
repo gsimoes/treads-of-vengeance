@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: 6f5e018042568974c829c7b465526c1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6838177261325855691
+    second: enforcer_idle_0
+  - first:
+      213: -5237557927755072113
+    second: enforcer_idle_1
+  - first:
+      213: 7404986186607655271
+    second: enforcer_idle_2
+  - first:
+      213: 8520309586780503297
+    second: enforcer_idle_3
+  - first:
+      213: -2537418601491026942
+    second: enforcer_idle_4
+  - first:
+      213: 3347457385765239775
+    second: enforcer_idle_5
+  - first:
+      213: 312880239417305191
+    second: enforcer_idle_6
+  - first:
+      213: -1032569620015575490
+    second: enforcer_idle_7
+  - first:
+      213: -1324849560636527080
+    second: enforcer_idle_8
+  - first:
+      213: -7244009587555309756
+    second: enforcer_idle_9
+  - first:
+      213: 8359242093581013617
+    second: enforcer_idle_10
+  - first:
+      213: -6818057677168722140
+    second: enforcer_idle_11
+  - first:
+      213: 5560340554129012068
+    second: enforcer_idle_12
+  - first:
+      213: -6727063950367192798
+    second: enforcer_idle_13
+  - first:
+      213: -6379853558087071117
+    second: enforcer_idle_14
+  - first:
+      213: -8550322568817591204
+    second: enforcer_idle_15
+  - first:
+      213: -5112059090264414235
+    second: enforcer_idle_16
+  - first:
+      213: 2195025016359179270
+    second: enforcer_idle_17
+  - first:
+      213: -218208425347198863
+    second: enforcer_idle_18
+  - first:
+      213: -8062231686988069137
+    second: enforcer_idle_19
+  - first:
+      213: 9204668929512622428
+    second: enforcer_idle_20
+  - first:
+      213: 8557509107819812056
+    second: enforcer_idle_21
+  - first:
+      213: -6896426808342809026
+    second: enforcer_idle_22
+  - first:
+      213: -1995681142101631163
+    second: enforcer_idle_23
+  - first:
+      213: 1659693563462341358
+    second: enforcer_idle_24
+  - first:
+      213: -5514273505276323324
+    second: enforcer_idle_25
+  - first:
+      213: 6308050378503663967
+    second: enforcer_idle_26
+  - first:
+      213: -6342097939076240345
+    second: enforcer_idle_27
+  - first:
+      213: -8999261374588040284
+    second: enforcer_idle_28
+  - first:
+      213: 3404734565159709199
+    second: enforcer_idle_29
+  - first:
+      213: 5789640053970694194
+    second: enforcer_idle_30
+  - first:
+      213: -7387980045946548191
+    second: enforcer_idle_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enforcer_idle_0
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 25
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb2b7c2df516ee50800000000000000
+      internalID: 6838177261325855691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_1
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 25
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8db0a180d47057b0800000000000000
+      internalID: -5237557927755072113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_2
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 24
+        width: 143
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7697c6314bbc3c660800000000000000
+      internalID: 7404986186607655271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_3
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 24
+        width: 142
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d38683d683e3670800000000000000
+      internalID: 8520309586780503297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_4
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 24
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ca8abc93749ccd0800000000000000
+      internalID: -2537418601491026942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_5
+      rect:
+        serializedVersion: 2
+        x: 2759
+        y: 24
+        width: 144
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb7b4bb1ce847e20800000000000000
+      internalID: 3347457385765239775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_6
+      rect:
+        serializedVersion: 2
+        x: 3271
+        y: 24
+        width: 145
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76825b78be2975400800000000000000
+      internalID: 312880239417305191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_7
+      rect:
+        serializedVersion: 2
+        x: 3783
+        y: 24
+        width: 145
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e8c11c6639ba1f0800000000000000
+      internalID: -1032569620015575490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_8
+      rect:
+        serializedVersion: 2
+        x: 4295
+        y: 24
+        width: 145
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e6d6d08503d9de0800000000000000
+      internalID: -1324849560636527080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_9
+      rect:
+        serializedVersion: 2
+        x: 4807
+        y: 24
+        width: 145
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447ed3819ab187b90800000000000000
+      internalID: -7244009587555309756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_10
+      rect:
+        serializedVersion: 2
+        x: 5319
+        y: 24
+        width: 145
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172936b156ef10470800000000000000
+      internalID: 8359242093581013617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_11
+      rect:
+        serializedVersion: 2
+        x: 5831
+        y: 24
+        width: 145
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fbb3e8aa46161a0800000000000000
+      internalID: -6818057677168722140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_12
+      rect:
+        serializedVersion: 2
+        x: 6343
+        y: 24
+        width: 147
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465fe07264c4a2d40800000000000000
+      internalID: 5560340554129012068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_13
+      rect:
+        serializedVersion: 2
+        x: 6855
+        y: 24
+        width: 149
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22907098afaa4a2a0800000000000000
+      internalID: -6727063950367192798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_14
+      rect:
+        serializedVersion: 2
+        x: 7367
+        y: 24
+        width: 150
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a4537adf43677a0800000000000000
+      internalID: -6379853558087071117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_15
+      rect:
+        serializedVersion: 2
+        x: 7879
+        y: 24
+        width: 151
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c3f9adce6275980800000000000000
+      internalID: -8550322568817591204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_16
+      rect:
+        serializedVersion: 2
+        x: 8391
+        y: 24
+        width: 151
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7abfd97515e09b0800000000000000
+      internalID: -5112059090264414235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_17
+      rect:
+        serializedVersion: 2
+        x: 8903
+        y: 24
+        width: 152
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6045f256f9b467e10800000000000000
+      internalID: 2195025016359179270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_18
+      rect:
+        serializedVersion: 2
+        x: 9415
+        y: 24
+        width: 151
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170de20e794c8fcf0800000000000000
+      internalID: -218208425347198863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_19
+      rect:
+        serializedVersion: 2
+        x: 9927
+        y: 24
+        width: 149
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe68d280ff23d1090800000000000000
+      internalID: -8062231686988069137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_20
+      rect:
+        serializedVersion: 2
+        x: 10439
+        y: 24
+        width: 153
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59ccaa7f9d8dbf70800000000000000
+      internalID: 9204668929512622428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_21
+      rect:
+        serializedVersion: 2
+        x: 10951
+        y: 24
+        width: 153
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d415c5a13162c670800000000000000
+      internalID: 8557509107819812056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_22
+      rect:
+        serializedVersion: 2
+        x: 11463
+        y: 24
+        width: 153
+        height: 396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36fe3d4b58fa40a0800000000000000
+      internalID: -6896426808342809026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_23
+      rect:
+        serializedVersion: 2
+        x: 11975
+        y: 25
+        width: 152
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f1618239aed44e0800000000000000
+      internalID: -1995681142101631163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_24
+      rect:
+        serializedVersion: 2
+        x: 12487
+        y: 25
+        width: 148
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2dc26a08a680710800000000000000
+      internalID: 1659693563462341358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_25
+      rect:
+        serializedVersion: 2
+        x: 12999
+        y: 25
+        width: 145
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a18ab767d5973b0800000000000000
+      internalID: -5514273505276323324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_26
+      rect:
+        serializedVersion: 2
+        x: 13511
+        y: 25
+        width: 146
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51baf3d562ba8750800000000000000
+      internalID: 6308050378503663967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_27
+      rect:
+        serializedVersion: 2
+        x: 14023
+        y: 25
+        width: 145
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72caf9ab6875cf7a0800000000000000
+      internalID: -6342097939076240345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_28
+      rect:
+        serializedVersion: 2
+        x: 14535
+        y: 25
+        width: 143
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab49ceb5733c1380800000000000000
+      internalID: -8999261374588040284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_29
+      rect:
+        serializedVersion: 2
+        x: 15047
+        y: 25
+        width: 143
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0aa6d64c0c004f20800000000000000
+      internalID: 3404734565159709199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_30
+      rect:
+        serializedVersion: 2
+        x: 15559
+        y: 25
+        width: 143
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230fb4a44fee85050800000000000000
+      internalID: 5789640053970694194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_idle_31
+      rect:
+        serializedVersion: 2
+        x: 16071
+        y: 25
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1209ea99a4f987990800000000000000
+      internalID: -7387980045946548191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enforcer_idle_0: 6838177261325855691
+      enforcer_idle_1: -5237557927755072113
+      enforcer_idle_10: 8359242093581013617
+      enforcer_idle_11: -6818057677168722140
+      enforcer_idle_12: 5560340554129012068
+      enforcer_idle_13: -6727063950367192798
+      enforcer_idle_14: -6379853558087071117
+      enforcer_idle_15: -8550322568817591204
+      enforcer_idle_16: -5112059090264414235
+      enforcer_idle_17: 2195025016359179270
+      enforcer_idle_18: -218208425347198863
+      enforcer_idle_19: -8062231686988069137
+      enforcer_idle_2: 7404986186607655271
+      enforcer_idle_20: 9204668929512622428
+      enforcer_idle_21: 8557509107819812056
+      enforcer_idle_22: -6896426808342809026
+      enforcer_idle_23: -1995681142101631163
+      enforcer_idle_24: 1659693563462341358
+      enforcer_idle_25: -5514273505276323324
+      enforcer_idle_26: 6308050378503663967
+      enforcer_idle_27: -6342097939076240345
+      enforcer_idle_28: -8999261374588040284
+      enforcer_idle_29: 3404734565159709199
+      enforcer_idle_3: 8520309586780503297
+      enforcer_idle_30: 5789640053970694194
+      enforcer_idle_31: -7387980045946548191
+      enforcer_idle_4: -2537418601491026942
+      enforcer_idle_5: 3347457385765239775
+      enforcer_idle_6: 312880239417305191
+      enforcer_idle_7: -1032569620015575490
+      enforcer_idle_8: -1324849560636527080
+      enforcer_idle_9: -7244009587555309756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
