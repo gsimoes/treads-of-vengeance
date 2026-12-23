@@ -18,6 +18,7 @@ The core cast of *Threads of Vengeance*—Ren's family and mythic bloodline, the
 - **Combat & Rift Power:** Fights initially with **fists and legs (punches and kicks)**; awakens the ability to **see invisible space-time threads and solidify them into physical objects** upon contact. Learns to master them progressively (starting with brief time-freeze and thread-to-thread teleportation).
 
 ### Daichi (Ren's Father)
+- **Age & Visual Hook:** Mid-40s, broad-shouldered quiet-leader build; shares **Ren's silver-white hair** (long, tied up in a rugged samurai topknot), wears grounded rustic rural village clothing, and carries **droopy, stern piercing blue eyes** as his signature mark.
 - **Role:** Inciting catalyst (dies in prologue).
 - **Bloodline:** Direct descendant of **Suta**.
 - **Backstory:** Knew the dangers of their bloodline and tried to keep Ren trapped in the safety of their rural village on Courage, creating tension between them. Pinned under a burning log during the purge, he pushed Ren to safety and died.
@@ -44,6 +45,7 @@ The core cast of *Threads of Vengeance*—Ren's family and mythic bloodline, the
 ## The Six Island Leaders
 
 ### 1. Rui — Leader of Courage *(Island 1: Japanese Cyberpunk + Rural Villages)*
+- **Age & Build:** Mid-20s, tall and imposing martial artist.
 - **Pre-fight Feeling:** **Courage**.
 - **Role:** First major leader boss (Milestone 1 target).
 - **Rift Ability:** **Harm Escalation** — dealing harm and taking harm both make him stronger, faster, and heighten his senses. Every blow exchanged amps him further.
@@ -105,9 +107,10 @@ As Ren travels across the islands to take down the leaders, additional allies jo
 - **Effect on backtracking:** Revisiting earlier islands—especially returning to **Aethel's original mountain village** on Courage—uncovers the shocking aftermath of Rui's full-power final stand against Ryu, deeper character arcs, and the criteria to unlock Aethel.
 
 ## Art & Audio Notes
-- Give each leader a distinct silhouette tied to their element/ability (Rui's martial stance & rising kinetic aura; Taika's hazard/desert gear & shifting vapor trails; Chiyo's gothic attire & crimson accents; Arashi's buoyant coat & solid-air forms; Koji's clean sharp street/suit silhouette & rattling chains).
+- Give each leader a distinct silhouette tied to their element/ability (Rui's tall ivory/gold/mahogany dojo-leader cloak, green eyes & rising crimson-gold kinetic aura; Taika's hazard/desert gear & shifting vapor trails; Chiyo's gothic attire & crimson accents; Arashi's buoyant coat & solid-air forms; Koji's clean sharp street/suit silhouette & rattling chains). **Approved Rui reference:** [rui-turnaround.jpg](../References/boss-rui/approved/rui-turnaround.jpg) (log: [boss-rui/LOG.md](../References/boss-rui/LOG.md)).
 - Ren's right-neck burn scar should remain clearly visible in portraits and close-ups as a constant visual anchor to Daichi. **Approved Ren reference:** [ren-turnaround.jpg](../References/character-ren/approved/ren-turnaround.jpg) (log: [character-ren/LOG.md](../References/character-ren/LOG.md)).
 - **Tokage** needs a distinct, immediately readable silhouette and palette next to Ren so mid-combat tag-switching reads cleanly in a single frame (short dark-teal hair, cropped black shadow jacket/scarf, thick tapering Komodo tail, subtle dark-emerald wrist scales). **Approved Tokage reference:** [tokage-turnaround.jpg](../References/character-tokage/approved/tokage-turnaround.jpg) (log: [character-tokage/LOG.md](../References/character-tokage/LOG.md)).
+- **Daichi** echoes Ren's silver-white bloodline hair (worn long in a rugged samurai topknot) with grounded rustic village attire and unmistakable droopy stern blue eyes. **Approved Daichi reference:** [daichi-turnaround.png](../References/character-daichi/approved/daichi-turnaround.png) (log: [character-daichi/LOG.md](../References/character-daichi/LOG.md)).
 
 ## Open Questions
 - **Names TBD:** Future-Sight Seer, Tokage's older wandering brother, and Ryu's host boy.
