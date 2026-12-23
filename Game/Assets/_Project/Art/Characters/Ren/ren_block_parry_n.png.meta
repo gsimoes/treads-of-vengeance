@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: cdc39c54da10b9e44b7d52711f57c607
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7421381520414169869
+    second: ren_block_parry_n_0
+  - first:
+      213: 5303784760130140944
+    second: ren_block_parry_n_1
+  - first:
+      213: 7097918336711673833
+    second: ren_block_parry_n_2
+  - first:
+      213: 6214996827212872008
+    second: ren_block_parry_n_3
+  - first:
+      213: 3412177807508862687
+    second: ren_block_parry_n_4
+  - first:
+      213: 4230333584607859195
+    second: ren_block_parry_n_5
+  - first:
+      213: 9192640689479894167
+    second: ren_block_parry_n_6
+  - first:
+      213: 2916359568204928203
+    second: ren_block_parry_n_7
+  - first:
+      213: 902159654582473200
+    second: ren_block_parry_n_8
+  - first:
+      213: -805010001150384119
+    second: ren_block_parry_n_9
+  - first:
+      213: 7013197305657798222
+    second: ren_block_parry_n_10
+  - first:
+      213: -2836939703312641433
+    second: ren_block_parry_n_11
+  - first:
+      213: 3508565811841095942
+    second: ren_block_parry_n_12
+  - first:
+      213: 642233138566936257
+    second: ren_block_parry_n_13
+  - first:
+      213: -8450310319315905934
+    second: ren_block_parry_n_14
+  - first:
+      213: 6840677669947735072
+    second: ren_block_parry_n_15
+  - first:
+      213: -2742883825981873423
+    second: ren_block_parry_n_16
+  - first:
+      213: -6907602305079594172
+    second: ren_block_parry_n_17
+  - first:
+      213: -6009193162078550255
+    second: ren_block_parry_n_18
+  - first:
+      213: -7266730956781095486
+    second: ren_block_parry_n_19
+  - first:
+      213: 6679812750439972743
+    second: ren_block_parry_n_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_block_parry_n_0
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 24
+        width: 257
+        height: 447
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4a01dc3d4f10990800000000000000
+      internalID: -7421381520414169869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_1
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 24
+        width: 246
+        height: 429
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bffa08324da9940800000000000000
+      internalID: 5303784760130140944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_2
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 24
+        width: 247
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e74e60fe1fd08260800000000000000
+      internalID: 7097918336711673833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_3
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 365
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849f3369faa104650800000000000000
+      internalID: 6214996827212872008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_4
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 24
+        width: 219
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6790f23ad7a5f20800000000000000
+      internalID: 3412177807508862687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_5
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 349
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1d4ff5bf925ba30800000000000000
+      internalID: 4230333584607859195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_6
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 345
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794404c9002d29f70800000000000000
+      internalID: 9192640689479894167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_7
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 343
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc49a24639df87820800000000000000
+      internalID: 2916359568204928203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_8
+      rect:
+        serializedVersion: 2
+        x: 2185
+        y: 20
+        width: 241
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1d31e0d6d158c00800000000000000
+      internalID: 902159654582473200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_9
+      rect:
+        serializedVersion: 2
+        x: 2708
+        y: 21
+        width: 242
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9086bc84ba704d4f0800000000000000
+      internalID: -805010001150384119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_10
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 24
+        width: 223
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ea57fbac1e35160800000000000000
+      internalID: 7013197305657798222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_11
+      rect:
+        serializedVersion: 2
+        x: 3758
+        y: 24
+        width: 205
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76219dede5a21a8d0800000000000000
+      internalID: -2836939703312641433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_12
+      rect:
+        serializedVersion: 2
+        x: 4274
+        y: 24
+        width: 201
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6095ed5440ee0b030800000000000000
+      internalID: 3508565811841095942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_13
+      rect:
+        serializedVersion: 2
+        x: 4787
+        y: 24
+        width: 200
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6344703aba9e800800000000000000
+      internalID: 642233138566936257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_14
+      rect:
+        serializedVersion: 2
+        x: 5299
+        y: 24
+        width: 199
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2729b5749877aba80800000000000000
+      internalID: -8450310319315905934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_15
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 328
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c7e2ce818feee50800000000000000
+      internalID: 6840677669947735072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_16
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 336
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2af2451b15fe9d0800000000000000
+      internalID: -2742883825981873423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_17
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 320
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443bf043d444320a0800000000000000
+      internalID: -6907602305079594172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_18
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 301
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1170a9b38ae0b9ca0800000000000000
+      internalID: -6009193162078550255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_19
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 299
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c57ab212b2672b90800000000000000
+      internalID: -7266730956781095486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_block_parry_n_20
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 303
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f791c2e4673bc50800000000000000
+      internalID: 6679812750439972743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_block_parry_n_0: -7421381520414169869
+      ren_block_parry_n_1: 5303784760130140944
+      ren_block_parry_n_10: 7013197305657798222
+      ren_block_parry_n_11: -2836939703312641433
+      ren_block_parry_n_12: 3508565811841095942
+      ren_block_parry_n_13: 642233138566936257
+      ren_block_parry_n_14: -8450310319315905934
+      ren_block_parry_n_15: 6840677669947735072
+      ren_block_parry_n_16: -2742883825981873423
+      ren_block_parry_n_17: -6907602305079594172
+      ren_block_parry_n_18: -6009193162078550255
+      ren_block_parry_n_19: -7266730956781095486
+      ren_block_parry_n_2: 7097918336711673833
+      ren_block_parry_n_20: 6679812750439972743
+      ren_block_parry_n_3: 6214996827212872008
+      ren_block_parry_n_4: 3412177807508862687
+      ren_block_parry_n_5: 4230333584607859195
+      ren_block_parry_n_6: 9192640689479894167
+      ren_block_parry_n_7: 2916359568204928203
+      ren_block_parry_n_8: 902159654582473200
+      ren_block_parry_n_9: -805010001150384119
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

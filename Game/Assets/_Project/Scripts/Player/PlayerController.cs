@@ -12,7 +12,7 @@ namespace ThreadsOfVengeance.Player
     public sealed class PlayerController : MonoBehaviour, IHittable
     {
         // The names match RenPreview's, so scenarios read the same on both.
-        public enum Move { Idle, Run, Rise, Fall, Land, Jab, Cross, Kick, AirAttack, Block, Stagger, Death, TeleportIn, Heal }
+        public enum Move { Idle, Run, Rise, Fall, Land, Jab, Cross, Kick, Counter, AirAttack, AirHeel, Dive, Block, Parry, Stagger, Death, TeleportIn, Heal }
 
         private SpriteAnimator animator;
         private CharacterMotor motor;
@@ -23,8 +23,9 @@ namespace ThreadsOfVengeance.Player
         private PlayerHealth health;
         private HitZone reaction;
         private Vector2 start;
-        private bool usedAirAttack;
-        private float attackBuffered, locked;
+        private bool airHitDone;
+        private int airAttacks;
+        private float attackBuffered, locked, stuck;
 
         public Move Current { get; private set; }
         public PlayerReactiveBlock Block => block;
@@ -35,10 +36,11 @@ namespace ThreadsOfVengeance.Player
         public bool DeathFinished => Dead && animator.Finished;
 
         private bool Locomotion => Current == Move.Idle || Current == Move.Run;
-        private bool Attacking => Current == Move.Jab || Current == Move.Cross || Current == Move.Kick;
+        private bool Attacking => Current == Move.Jab || Current == Move.Cross || Current == Move.Kick || Current == Move.Counter;
         // Past the point where the move has done its work, so the next one may cut in.
         private bool Flowing => Attacking ? animator.Frame >= combat.Current.flowFrame : Current == Move.Stagger && locked <= 0f;
-        private bool InAir => Current == Move.Rise || Current == Move.Fall || Current == Move.AirAttack;
+        private bool AirAttacking => Current == Move.AirAttack || Current == Move.AirHeel || Current == Move.Dive;
+        private bool InAir => Current == Move.Rise || Current == Move.Fall || AirAttacking;
 
         private void Awake()
         {
@@ -89,7 +91,10 @@ namespace ThreadsOfVengeance.Player
             if (block.Stops(hit))
             {
                 combat.ReadyCounter();
+                motor.Push(hit.Direction * combat.Config.blockPush);
+                animator.Face(-hit.Direction);
                 Telemetry.Emit("ren.blocked");
+                Play(Move.Parry);
                 return HitResult.Blocked;
             }
             if (health.Protected) return HitResult.Ignored;
@@ -115,20 +120,22 @@ namespace ThreadsOfVengeance.Player
             attackBuffered = input.AttackPressed ? combat.Config.attackBuffer : attackBuffered - dt;
 
             bool canBlock = Current != Move.Stagger && Current != Move.TeleportIn && !Dead;
-            if (block.Tick(dt, canBlock)) Play(Move.Block);
+            // He throws his guard up even when the press was wrong. It only holds when it was right.
+            if (block.Tick(dt, canBlock) && !movement.Airborne) Play(Move.Block);
             else Continue(dt);
 
-            movement.CanRun = Current == Move.Run || InAir;
+            movement.CanRun = Current == Move.Run || (InAir && Current != Move.Dive);
             movement.CanJump = Locomotion || Current == Move.Land || Current == Move.Fall || Flowing;
             movement.Carry = Attacking
-                ? combat.Carry(animator.Frame, animator.Elapsed, animator.FrameSeconds, animator.Facing, input.Direction) : 0f;
+                ? combat.Carry(animator.Frame, animator.Elapsed, animator.FrameSeconds, animator.Facing, input.Direction)
+                : Current == Move.Dive && !combat.Landed && animator.Frame >= combat.Config.dive.firstFrame ? animator.Facing * combat.Config.diveSpeed.x : 0f;
         }
 
         private void Continue(float dt)
         {
             if (movement.TakeJumpStarted() && !Dead)
             {
-                usedAirAttack = false;
+                airAttacks = 0;
                 Play(Move.Rise);
                 return;
             }
@@ -142,11 +149,14 @@ namespace ThreadsOfVengeance.Player
                 case Move.Rise:
                 case Move.Fall:
                 case Move.AirAttack:
+                case Move.AirHeel:
+                case Move.Dive:
                     Air();
                     break;
                 case Move.Jab:
                 case Move.Cross:
                 case Move.Kick:
+                case Move.Counter:
                     combat.Tick(animator.Frame, animator.Facing);
                     if (Flowing) FlowOn();
                     break;
@@ -155,8 +165,11 @@ namespace ThreadsOfVengeance.Player
                     if (!input.HealHeld || !health.CanHeal) Settle();
                     break;
                 case Move.Block:
-                    // A block that worked can go straight into its counter-kick.
-                    if (combat.CounterReady && WantsAttack) Hit(Move.Kick);
+                    // The guard stays up until the hit arrives. After a wrong press anything else takes over.
+                    if (block.Current != PlayerReactiveBlock.State.Guarding && (animator.Finished || WantsAttack || input.Direction != 0)) Ground();
+                    break;
+                case Move.Parry:
+                    if (WantsAttack && animator.Frame >= combat.Config.counterFrame) Hit(Move.Counter);
                     else if (animator.Finished) Settle();
                     break;
                 case Move.Death:
@@ -179,12 +192,12 @@ namespace ThreadsOfVengeance.Player
         {
             if (movement.Airborne)
             {
-                usedAirAttack = false;
+                airAttacks = 0;
                 Play(Move.Fall);
                 return;
             }
             animator.Face(input.Direction);
-            if (WantsAttack) Hit(combat.CounterReady ? Move.Kick : Move.Jab);
+            if (WantsAttack) Hit(combat.CounterReady ? Move.Counter : Move.Jab);
             else if (input.HealHeld && health.CanHeal)
             {
                 health.BeginHeal();
@@ -200,16 +213,57 @@ namespace ThreadsOfVengeance.Player
                 Play(Move.Land);
                 return;
             }
-            if (Current == Move.AirAttack) combat.Tick(animator.Frame, animator.Facing);
-            else animator.Face(input.Direction);
+            if (AirAttacking && AirHit()) return;
+            if (!AirAttacking) animator.Face(input.Direction);
 
-            if (input.AttackPressed && !usedAirAttack)
+            bool ready = !AirAttacking || (Current == Move.AirAttack && animator.Frame >= combat.Current.flowFrame);
+            if (attackBuffered > 0f && ready && (input.DownHeld || airAttacks < 2))
             {
-                usedAirAttack = true;
                 animator.Face(input.Direction);
-                Hit(Move.AirAttack);
+                if (input.DownHeld) Hit(Move.Dive);
+                else Hit(airAttacks++ == 0 ? Move.AirAttack : Move.AirHeel);
+                airHitDone = false;
+                if (Current == Move.AirAttack) motor.SetRise(Mathf.Min(motor.Rising, combat.Config.airKickRise));
+                if (Current == Move.AirHeel) motor.SetRise(Mathf.Max(motor.Rising, combat.Config.heelLift));
             }
-            else if (Current != Move.Fall && animator.Finished) Play(Move.Fall);
+            else if (Current != Move.Fall && Current != Move.Dive && animator.Finished) Play(Move.Fall);
+        }
+
+        // Plays out the attack he is in. True when it ended in something else.
+        private bool AirHit()
+        {
+            PlayerConfig config = combat.Config;
+            combat.Tick(animator.Frame, animator.Facing);
+            bool justHit = combat.Landed && !airHitDone;
+            airHitDone = combat.Landed;
+
+            if (Current == Move.Dive)
+            {
+                if (justHit) stuck = config.diveStick;
+                if (combat.Landed && (stuck -= Time.deltaTime) > 0f)
+                {
+                    motor.SetRise(0f);
+                    return false;
+                }
+                if (combat.Landed)
+                {
+                    // Off his target and up again, with every air attack back.
+                    movement.Bounce(config.diveBounce);
+                    airAttacks = 0;
+                    Telemetry.Emit("ren.bounce");
+                    Play(Move.Rise);
+                    return true;
+                }
+                bool diving = animator.Frame >= config.dive.firstFrame;
+                motor.SetRise(diving ? -config.diveSpeed.y : 0f);
+            }
+            else if (Current == Move.AirHeel)
+            {
+                if (animator.Frame >= config.airHeel.firstFrame && animator.Frame <= config.airHeel.lastFrame)
+                    motor.SetRise(-config.heelDrop);
+            }
+            else if (justHit) motor.SetRise(Mathf.Max(motor.Rising, config.airHitLift));
+            return false;
         }
 
         private bool WantsAttack => attackBuffered > 0f || input.AttackHeld;
@@ -247,7 +301,8 @@ namespace ThreadsOfVengeance.Player
             {
                 Move.Idle => "idle", Move.Run => "run", Move.Rise => "jump_rise", Move.Fall => "jump_fall",
                 Move.Land => "land", Move.Jab => "punch_1", Move.Cross => "punch_2", Move.Kick => "kick_3",
-                Move.AirAttack => "air_attack", Move.Block => "reactive_block", Move.Stagger => Reaction(reaction),
+                Move.AirAttack => "air_attack", Move.AirHeel => "air_heel",
+                Move.Dive => "dive_kick", Move.Counter => "counter", Move.Block => "block_guard", Move.Parry => "block_parry", Move.Stagger => Reaction(reaction),
                 Move.Death => "death", Move.TeleportIn => "teleport_in", Move.Heal => "heal_channel",
                 _ => throw new ArgumentOutOfRangeException(nameof(move))
             }, fromFrame);

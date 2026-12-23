@@ -280,7 +280,7 @@ namespace ThreadsOfVengeance.Editor
             RectTransform enemy = Bar(holder.transform, "Enforcer health", right, new Vector2(-48f, -74f), new Vector2(480f, 28f), Amber);
             Text message = Label(holder.transform, "", new Vector2(0.5f, 1f), new Vector2(0f, -170f), new Vector2(900f, 130f), 44, TextAnchor.MiddleCenter);
             message.name = "Message";
-            Label(holder.transform, "A/D run    W jump    J, Space or click attack    hold C heal    Q/E/R/F block when asked    Backspace restart",
+            Label(holder.transform, "A/D run    W jump    J, Space or click attack    S + attack in the air dive    hold C heal    Q/E/R/F block when asked    Backspace restart",
                 low, new Vector2(0f, 26f), new Vector2(1700f, 40f), 24, TextAnchor.MiddleCenter);
             Set(holder.AddComponent<FightHud>(), ("player", ren), ("enforcer", enforcer), ("room", room),
                 ("health", health), ("reserve", reserve), ("enemyHealth", enemy), ("message", message));

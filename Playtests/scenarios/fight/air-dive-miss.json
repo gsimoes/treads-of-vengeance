@@ -1,0 +1,20 @@
+{
+  "about": "A dive that hits nobody ends in a landing Ren can act out of at once.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "w" },
+    { "until": "ren.height > 1", "within": 0.6 },
+    { "release": "w" },
+    { "press": "s" },
+    { "tap": "j" },
+    { "until": "ren.move == Dive", "within": 0.2 },
+    { "mark": "dive" },
+    { "until": "ren.move == Land", "within": 0.6 },
+    { "release": "s" },
+    { "expect": "count(ren.bounce) == 0" },
+    { "mark": "landed" },
+    { "press": "a" },
+    { "until": "ren.move == Run", "within": 0.1 },
+    { "release": "a" }
+  ]
+}

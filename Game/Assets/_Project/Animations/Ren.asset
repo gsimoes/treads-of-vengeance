@@ -27,6 +27,42 @@ MonoBehaviour:
     - {fileID: 5508464999244628424, guid: 6220c1bd13f8d86408c13f117cf57dca, type: 3}
     - {fileID: 8712035202914039037, guid: 6220c1bd13f8d86408c13f117cf57dca, type: 3}
     - {fileID: -5933874374348770297, guid: 6220c1bd13f8d86408c13f117cf57dca, type: 3}
+  - name: air_heel
+    loop: 0
+    frames:
+    - {fileID: -695806746991554959, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: -8176523037999216074, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 3849251383320728028, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: -4763985555831210477, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 2727152377914125336, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 2730450860603110897, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 7492266502337802730, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 2688665853826020531, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 1285908457380025780, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: -7356875220544416795, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: 2940913570880400250, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+    - {fileID: -2537625142623218434, guid: 12bc1a52232756e409cb13a0e16ed090, type: 3}
+  - name: block_guard
+    loop: 0
+    frames:
+    - {fileID: -3504930117468970166, guid: 7d68eb837718663439f0bc9c5193d087, type: 3}
+    - {fileID: -2011352044622032564, guid: 7d68eb837718663439f0bc9c5193d087, type: 3}
+    - {fileID: -4280831218885440274, guid: 7d68eb837718663439f0bc9c5193d087, type: 3}
+    - {fileID: -777418040506303469, guid: 7d68eb837718663439f0bc9c5193d087, type: 3}
+  - name: block_parry
+    loop: 0
+    frames:
+    - {fileID: 1639186371021045685, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: 7471191984807831386, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: 5531710241133904541, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: 1302038459765445315, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: -87212036230756855, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: 2982406518818874218, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: 7614344001566192116, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: -5163106743264266560, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: -8683322076281831946, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: 6123759433401334665, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
+    - {fileID: -142176522858597585, guid: 834ee31d0e56cb34d8db16c3514ce63b, type: 3}
   - name: connection_strike
     loop: 0
     frames:
@@ -44,6 +80,22 @@ MonoBehaviour:
     - {fileID: 3758981343330429919, guid: 7ce8485f54686e044ad68d89064209fb, type: 3}
     - {fileID: 841677884480358790, guid: 7ce8485f54686e044ad68d89064209fb, type: 3}
     - {fileID: 8445819785304716897, guid: 7ce8485f54686e044ad68d89064209fb, type: 3}
+  - name: counter
+    loop: 0
+    frames:
+    - {fileID: 3882447633900597775, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 3307372576581319060, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: -1828342514714870345, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: -2541330980493712421, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 4358477916682065538, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: -4816968676311411688, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: -1574396368241617026, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: -1727594107953847872, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 4868215741242264812, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 7314587451652744586, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 6582811152562636173, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 5827325859309945583, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
+    - {fileID: 628222167979586676, guid: 26378f48771c4e14782783415f0ffccd, type: 3}
   - name: death
     loop: 0
     frames:
@@ -63,6 +115,15 @@ MonoBehaviour:
     - {fileID: -516312684366812459, guid: 151c00033dffb8e4baff74ce20b6cfb5, type: 3}
     - {fileID: 9199900898559571131, guid: 151c00033dffb8e4baff74ce20b6cfb5, type: 3}
     - {fileID: -5771721296851159223, guid: 151c00033dffb8e4baff74ce20b6cfb5, type: 3}
+  - name: dive_kick
+    loop: 0
+    frames:
+    - {fileID: 4866418744172176011, guid: b261be6b7ddf9f0408c30f97827a55c3, type: 3}
+    - {fileID: -4710408938428626341, guid: b261be6b7ddf9f0408c30f97827a55c3, type: 3}
+    - {fileID: 6012693000658609241, guid: b261be6b7ddf9f0408c30f97827a55c3, type: 3}
+    - {fileID: 8743506928121267448, guid: b261be6b7ddf9f0408c30f97827a55c3, type: 3}
+    - {fileID: 6107061758260181842, guid: b261be6b7ddf9f0408c30f97827a55c3, type: 3}
+    - {fileID: -1007426156975386770, guid: b261be6b7ddf9f0408c30f97827a55c3, type: 3}
   - name: heal_channel
     loop: 1
     frames:

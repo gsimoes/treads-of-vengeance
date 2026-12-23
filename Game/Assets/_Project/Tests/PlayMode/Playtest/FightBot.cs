@@ -27,7 +27,7 @@ namespace ThreadsOfVengeance.Playtest
         private readonly Dictionary<string, float> taps = new Dictionary<string, float>();
         private Sight now;
         private bool wasReeling;
-        private float time, nextTap, pressAt = -1f, retreatUntil, nextJump = 1f;
+        private float time, nextTap, pressAt = -1f, retreatUntil, nextJump = 1f, diveAt = -1f;
 
         public FightBot(string style, int seed, InputDriver input)
         {
@@ -67,6 +67,17 @@ namespace ThreadsOfVengeance.Playtest
                 nextJump = time + 1.6f + (float)random.NextDouble();
                 Tap("w", 0.25f);
                 nextTap = time + 0.22f;
+                diveAt = random.NextDouble() < 0.5 ? time + 0.35f : -1f;
+            }
+            if (diveAt > 0f && time >= diveAt)
+            {
+                diveAt = -1f;
+                if (now.Me == "Rise" || now.Me == "Fall")
+                {
+                    Tap("s", 0.15f);
+                    Tap("j", 0.05f);
+                    nextTap = time + 0.3f;
+                }
             }
             Hold(distance > 0.7f ? toward : null);
             if (distance > 1.15f || time < nextTap) return;

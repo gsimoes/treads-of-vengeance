@@ -49,6 +49,13 @@ namespace ThreadsOfVengeance.Player
             return started;
         }
 
+        // Up again off whoever he hit. Letting go of the jump key no longer shortens it.
+        public void Bounce(float speed)
+        {
+            motor.Launch(speed);
+            jumping = cut = true;
+        }
+
         public void Stop()
         {
             buffered = sinceFloor = 0f;

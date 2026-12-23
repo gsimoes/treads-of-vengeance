@@ -176,7 +176,7 @@ and lists every problem in a file at once.
 Scripted presses prove that a rule works. They do not show how a fight plays. The `play/` scenarios do:
 a bot fights through the keyboard, seeing the game 0.2 s late, tapping at a human pace and mistiming
 some blocks. `brawler` runs in and punches, `careful` backs off, blocks and heals, and `mobile` also
-jumps in and kicks from the air. The same `seed` plays the same fight.
+jumps in, chains air attacks and dives. The same `seed` plays the same fight.
 
 After a change to the fight, run `play/*`, then read the timeline and look through `film/` before
 showing it to anyone. `ren.free` says whether Ren would answer a new input at that moment, so long

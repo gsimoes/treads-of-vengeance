@@ -47,6 +47,9 @@ namespace ThreadsOfVengeance.Core
             Grounded = false;
         }
 
+        // For moves that decide their own fall, such as a dive or the pause of a hit in the air.
+        public void SetRise(float speed) => body.linearVelocity = new Vector2(body.linearVelocity.x, speed);
+
         public void CutRise(float share)
         {
             if (Rising > 0f) body.linearVelocity = new Vector2(body.linearVelocity.x, Rising * share);

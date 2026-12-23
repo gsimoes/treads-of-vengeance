@@ -16,6 +16,9 @@ namespace ThreadsOfVengeance.Player
         private Attack attack;
         private float damage;
 
+        // Whether the attack that is out has hit anyone.
+        public bool Landed { get; private set; }
+
         public PlayerConfig Config => config;
         public Attack Current => attack;
         public bool CounterReady { get; private set; }
@@ -40,11 +43,15 @@ namespace ThreadsOfVengeance.Player
                 PlayerController.Move.Jab => config.jab,
                 PlayerController.Move.Cross => config.cross,
                 PlayerController.Move.Kick => config.kick,
+                PlayerController.Move.Counter => config.counter,
                 PlayerController.Move.AirAttack => config.airAttack,
+                PlayerController.Move.AirHeel => config.airHeel,
+                PlayerController.Move.Dive => config.dive,
                 _ => throw new System.ArgumentOutOfRangeException(nameof(move))
             };
             damage = attack.damage * (CounterReady ? config.counterMultiplier : 1f);
             CounterReady = false;
+            Landed = false;
             swing.Begin();
         }
 
@@ -62,6 +69,7 @@ namespace ThreadsOfVengeance.Player
         public void Tick(int frame, int facing) =>
             swing.Check(attack, frame, damage, motor.Feet, facing, targets, this, _ =>
             {
+                Landed = true;
                 health.GainReserve(damage);
                 Telemetry.Emit("ren.hit", damage.ToString("0.#", System.Globalization.CultureInfo.InvariantCulture));
             });

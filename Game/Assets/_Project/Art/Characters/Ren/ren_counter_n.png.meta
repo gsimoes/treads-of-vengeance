@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: 8429c66515ad57a4aa13e92ed5bb170d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4470202442764551495
+    second: ren_counter_n_0
+  - first:
+      213: 1311187458424054142
+    second: ren_counter_n_1
+  - first:
+      213: 6142893524832158514
+    second: ren_counter_n_2
+  - first:
+      213: 6073215212238288923
+    second: ren_counter_n_3
+  - first:
+      213: 1779496733612104702
+    second: ren_counter_n_4
+  - first:
+      213: -8646156488326475235
+    second: ren_counter_n_5
+  - first:
+      213: 5216898594511236969
+    second: ren_counter_n_6
+  - first:
+      213: -2251813410479533319
+    second: ren_counter_n_7
+  - first:
+      213: -4558377365532664694
+    second: ren_counter_n_8
+  - first:
+      213: -2780663410068108093
+    second: ren_counter_n_9
+  - first:
+      213: -2037235049918959648
+    second: ren_counter_n_10
+  - first:
+      213: 4260181361616580093
+    second: ren_counter_n_11
+  - first:
+      213: 4865729871638676463
+    second: ren_counter_n_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_counter_n_0
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 19
+        width: 189
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74580130079590e30800000000000000
+      internalID: 4470202442764551495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_1
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 27
+        width: 189
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e712055eb06423210800000000000000
+      internalID: 1311187458424054142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_2
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 24
+        width: 156
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2330ba84d11ff3550800000000000000
+      internalID: 6142893524832158514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_3
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 24
+        width: 225
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1836f9ee05684450800000000000000
+      internalID: 6073215212238288923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_4
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 24
+        width: 317
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbdaedd9da02b810800000000000000
+      internalID: 1779496733612104702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_5
+      rect:
+        serializedVersion: 2
+        x: 2738
+        y: 24
+        width: 305
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d129cd0bb7ea20880800000000000000
+      internalID: -8646156488326475235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_6
+      rect:
+        serializedVersion: 2
+        x: 3251
+        y: 24
+        width: 288
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96fa313a1a5266840800000000000000
+      internalID: 5216898594511236969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_7
+      rect:
+        serializedVersion: 2
+        x: 3747
+        y: 26
+        width: 226
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f218ef32a3ffb0e0800000000000000
+      internalID: -2251813410479533319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_8
+      rect:
+        serializedVersion: 2
+        x: 4309
+        y: 27
+        width: 166
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c9e37ffe36db0c0800000000000000
+      internalID: -4558377365532664694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_9
+      rect:
+        serializedVersion: 2
+        x: 4799
+        y: 26
+        width: 178
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccc6f27c591969d0800000000000000
+      internalID: -2780663410068108093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_10
+      rect:
+        serializedVersion: 2
+        x: 5304
+        y: 24
+        width: 187
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efea9d04894ab3e0800000000000000
+      internalID: -2037235049918959648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_11
+      rect:
+        serializedVersion: 2
+        x: 5816
+        y: 24
+        width: 198
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd65e180643f1b30800000000000000
+      internalID: 4260181361616580093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_counter_n_12
+      rect:
+        serializedVersion: 2
+        x: 6328
+        y: 24
+        width: 202
+        height: 359
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3c70cd98b868340800000000000000
+      internalID: 4865729871638676463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_counter_n_0: 4470202442764551495
+      ren_counter_n_1: 1311187458424054142
+      ren_counter_n_10: -2037235049918959648
+      ren_counter_n_11: 4260181361616580093
+      ren_counter_n_12: 4865729871638676463
+      ren_counter_n_2: 6142893524832158514
+      ren_counter_n_3: 6073215212238288923
+      ren_counter_n_4: 1779496733612104702
+      ren_counter_n_5: -8646156488326475235
+      ren_counter_n_6: 5216898594511236969
+      ren_counter_n_7: -2251813410479533319
+      ren_counter_n_8: -4558377365532664694
+      ren_counter_n_9: -2780663410068108093
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

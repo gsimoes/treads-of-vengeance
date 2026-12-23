@@ -33,7 +33,7 @@ Defines the visual consistency contract between `ArtSource/Blender/`, `ArtSource
 
 #### Ren actions
 
-Ren has 19 clips, totaling **214 frames at 24 fps**. Both phases are in
+Ren has 24 clips, totaling **260 frames at 24 fps**. Both phases are in
 [ren.blend](../../ArtSource/Blender/character-ren/ren.blend).
 The [motion reel](../../ArtSource/Blender/character-ren/ren_motion.mp4) shows the timing.
 Frame numbers start at 1. See [0006](../Decisions/0006-ren-animation-and-thread-effects.md).
@@ -48,8 +48,13 @@ Frame numbers start at 1. See [0006](../Decisions/0006-ren-animation-and-thread-
 | 1 | `kick_3` | 12 | No | Frame 7 extension, planted boot and curved trail |
 | 2 | `land` | 6 | No | Crouch, sole contact and recovery |
 | 2 | `punch_2` | 10 | No | Cross with a second thread flash |
-| 2 | `air_attack` | 10 | No | Midair kick and arcing trail |
-| 2 | `reactive_block` | 8 | No | Woven guard and parry flash |
+| 2 | `air_attack` | 10 | No | Flying kick angled down, contact on frame 5 |
+| 2 | `air_heel` | 12 | No | Somersault into a dropping heel, contact on frame 6 |
+| 2 | `dive_kick` | 6 | No | Tuck, then a heel-first dive from frame 3. Holds on frame 6 |
+| 2 | `reactive_block` | 8 | No | Woven guard and parry flash. `RenPreview` only: the fight uses the next three |
+| 2 | `block_guard` | 4 | No | Sinks and crosses the forearms overhead. Holds on frame 4 until the hit |
+| 2 | `block_parry` | 11 | No | Driven down by the blow, throws it off, coils |
+| 2 | `counter` | 13 | No | Spinning back kick, heel lands on frame 5 |
 | 2 | `hit_stagger` | 8 | No | Head and chest recoil, for heavy hits to the body |
 | 2 | `hit_head` | 10 | No | Head snaps back on frame 3, the body follows a frame behind |
 | 2 | `hit_stomach` | 12 | No | Folds over the hit, hands to the belly, slow to straighten |

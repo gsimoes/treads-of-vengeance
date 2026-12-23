@@ -44,7 +44,7 @@ Run this from the repository root with Blender's bundled Python.
 & 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe' --background --factory-startup ArtSource/Blender/character-ren/ren.blend --python-exit-code 1 --python Tools/render_sprites.py -- --samples 20 --preview ArtSource/Blender/character-ren/ren_actions.png
 ```
 
-The scene's `sprite_actions` property selects the 19 clips. Each produces a painted
+The scene's `sprite_actions` property selects the 24 clips. Each produces a painted
 `ren_<action>.png` and a linear `ren_<action>_n.png` in `Game/Assets/_Project/Art/Characters/Ren/`.
 The exporter selects the sole sprite stage even if a lighting study was open when saved.
 The [color sheet](character-ren/ren_actions.png) and [normal sheet](character-ren/ren_actions_normals.png)

@@ -1,0 +1,27 @@
+{
+  "about": "Down and attack in the air dives, bounces off whoever it hits, and gives the air attacks back.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 1.1", "within": 4 },
+    { "press": "w" },
+    { "until": "ren.height > 1.1", "within": 0.6 },
+    { "release": "d" },
+    { "press": "s" },
+    { "tap": "j" },
+    { "until": "ren.move == Dive", "within": 0.2 },
+    { "release": "s" },
+    { "release": "w" },
+    { "until": "count(ren.hit) == 1", "within": 0.6 },
+    { "expect": "ren.move == Dive" },
+    { "wait": 0.05 },
+    { "shot": "dive" },
+    { "until": "count(ren.bounce) == 1", "within": 0.2 },
+    { "mark": "bounce" },
+    { "until": "ren.move == Fall", "within": 1 },
+    { "expect": "delta(ren.height) > 0.3", "note": "up off the target" },
+    { "tap": "j" },
+    { "until": "ren.move == AirAttack", "within": 0.2 },
+    { "until": "ren.move == Land", "within": 2 }
+  ]
+}

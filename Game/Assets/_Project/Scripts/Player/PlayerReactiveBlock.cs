@@ -50,7 +50,7 @@ namespace ThreadsOfVengeance.Player
 
         public bool Stops(Hit hit) => hit.Attack.blockable && Current == State.Guarding && source == hit.Source;
 
-        // Returns true on the frame the block succeeds.
+        // Returns true on the frame Ren tries to block. Current says whether it was right.
         public bool Tick(float dt, bool canAct)
         {
             Remaining -= dt;
@@ -59,7 +59,7 @@ namespace ThreadsOfVengeance.Player
             {
                 if (!input.Pressed(key)) continue;
                 Current = key == Prompt && InWindow ? State.Guarding : State.Missed;
-                return Current == State.Guarding;
+                return true;
             }
             return false;
         }
