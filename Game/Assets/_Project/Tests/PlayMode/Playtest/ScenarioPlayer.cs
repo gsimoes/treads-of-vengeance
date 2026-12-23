@@ -107,6 +107,23 @@ namespace ThreadsOfVengeance.Playtest
                         else result.failures.Add($"{label}: could not take shot '{step.shot}': {problem}");
                         recorder.Note("shot", step.shot, problem ?? file.Replace('\\', '/'), problem == null);
                     }
+                    else if (verb == "bot")
+                    {
+                        var bot = new FightBot(step.bot, step.seed, input);
+                        float limit = step.within > 0f ? step.within : 60f;
+                        int left = Frames(limit, scenario.fps), every = step.film > 0f ? Frames(step.film, scenario.fps) : 0;
+                        for (int f = 0; left > 0 && !FightBot.Over; left--, f++)
+                        {
+                            if (every > 0 && f % every == 0) Snapshot.Take(Path.Combine(folder, "film", $"{f / every:0000}.png"));
+                            bot.Step(1f / scenario.fps);
+                            yield return null;
+                            recorder.Advance();
+                        }
+                        bot.Stop();
+                        recorder.Note("bot", step.bot, FightBot.Over ? "finished" : "ran out of time", FightBot.Over);
+                        if (!FightBot.Over)
+                            result.failures.Add($"{label}: the {step.bot} bot did not finish the fight in {limit.ToString("0", CultureInfo.InvariantCulture)}s{why}");
+                    }
                     else if (verb == "expect")
                     {
                         Expression.Outcome outcome = Expression.Parse(step.expect).Evaluate(recorder);

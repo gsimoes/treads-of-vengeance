@@ -73,6 +73,19 @@ MonoBehaviour:
     - {fileID: -5249223665569136917, guid: 2d6a31ffff13b304d95d8000a266eaf8, type: 3}
     - {fileID: 1140605632408498413, guid: 2d6a31ffff13b304d95d8000a266eaf8, type: 3}
     - {fileID: -4677739554276826343, guid: 2d6a31ffff13b304d95d8000a266eaf8, type: 3}
+  - name: hit_head
+    loop: 0
+    frames:
+    - {fileID: -4171613102308743164, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: 9111541396978903069, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: -3619824438648395014, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: -165337598054519384, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: 8860569766940649290, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: 3118964513833200923, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: -8783851067104472232, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: 1995503485623370479, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: 6759282342534457754, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
+    - {fileID: -6318287724624365846, guid: 06ec83a37b65d3b42894ef0baa463f56, type: 3}
   - name: hit_stagger
     loop: 0
     frames:
@@ -86,6 +99,21 @@ MonoBehaviour:
     - {fileID: 3375861612813957560, guid: b4f4c16bcdc9fe046b8e815e2975ab54, type: 3}
     - {fileID: -4435600081799566142, guid: b4f4c16bcdc9fe046b8e815e2975ab54, type: 3}
     - {fileID: -4845386424287105731, guid: b4f4c16bcdc9fe046b8e815e2975ab54, type: 3}
+  - name: hit_stomach
+    loop: 0
+    frames:
+    - {fileID: -7535685428825095022, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: 2697726384424762629, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: 1422324414235193882, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: 741127638263815837, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: -1505895350032873988, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: 4168448646033434950, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: -8871398360778260722, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: -1379834345380023016, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: 7358077676485261070, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: -3991754669012825589, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: -1166260048388679014, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
+    - {fileID: 4067776867991759216, guid: 184aaba0390da254f95eac21d81cec59, type: 3}
   - name: idle
     loop: 1
     frames:

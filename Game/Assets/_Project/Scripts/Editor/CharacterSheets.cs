@@ -18,10 +18,11 @@ namespace ThreadsOfVengeance.Editor
         private static readonly Vector2 Feet = new Vector2(0.5f, 24f / Cell);
 
         // Slices every sheet named prefix_clip.png in the folder and binds its prefix_clip_n.png normal map.
-        public static void Slice(string folder, string prefix)
+        public static void Slice(string folder, string prefix, bool onlyNew = false)
         {
             foreach (string sheet in Sheets(folder, prefix))
             {
+                if (onlyNew && ((TextureImporter)AssetImporter.GetAtPath(sheet)).spritePixelsPerUnit == PixelsPerUnit) continue;
                 string normals = sheet.Replace(".png", "_n.png");
                 ImportNormals(normals);
                 ImportSheet(sheet, AssetDatabase.LoadAssetAtPath<Texture2D>(normals));

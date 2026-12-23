@@ -55,12 +55,7 @@ namespace ThreadsOfVengeance.Editor
 
             // First, because opening a scene unloads every asset nothing refers to yet.
             EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
-            const string art = Root + "Art/Characters/";
-            CharacterSheets.Slice(art + "Enforcer", "enforcer");
-            SpriteClips enforcerClips = CharacterSheets.Gather(art + "Enforcer", "enforcer",
-                Root + "Animations/StreetEnforcer.asset", "idle", "walk");
-            SpriteClips renClips = CharacterSheets.Gather(art + "Ren", "ren",
-                Root + "Animations/Ren.asset", "idle", "run", "jump_fall", "heal_channel");
+            (SpriteClips renClips, SpriteClips enforcerClips) = GatherSprites();
             var renConfig = Config<PlayerConfig>("Ren");
             var enforcerConfig = Config<StreetEnforcerConfig>("StreetEnforcer");
 
@@ -82,6 +77,41 @@ namespace ThreadsOfVengeance.Editor
 
             EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene(), Scene);
             AssetDatabase.SaveAssets();
+        }
+
+        // Slices new or changed sheets and updates both characters' clips. Leaves the scene alone:
+        //     python Tools/playtest.py edit ThreadsOfVengeance.Editor.GreyboxFightBuilder.UpdateSprites
+        public static void UpdateSprites()
+        {
+            GatherSprites();
+            AssetDatabase.SaveAssets();
+        }
+
+        // Puts both configs back to the numbers in PlayerConfig.cs and StreetEnforcerConfig.cs.
+        public static void ResetTuning()
+        {
+            Reset(Config<PlayerConfig>("Ren"));
+            Reset(Config<StreetEnforcerConfig>("StreetEnforcer"));
+            AssetDatabase.SaveAssets();
+        }
+
+        private static void Reset<T>(T config) where T : ScriptableObject
+        {
+            var fresh = ScriptableObject.CreateInstance<T>();
+            fresh.name = config.name;
+            EditorUtility.CopySerialized(fresh, config);
+            EditorUtility.SetDirty(config);
+            Object.DestroyImmediate(fresh);
+        }
+
+        private static (SpriteClips ren, SpriteClips enforcer) GatherSprites()
+        {
+            const string art = Root + "Art/Characters/";
+            CharacterSheets.Slice(art + "Enforcer", "enforcer");
+            // Ren's older sheets were sliced by hand and other scenes point at those frames, so only add to them.
+            CharacterSheets.Slice(art + "Ren", "ren", onlyNew: true);
+            return (CharacterSheets.Gather(art + "Ren", "ren", Root + "Animations/Ren.asset", "idle", "run", "jump_fall", "heal_channel"),
+                CharacterSheets.Gather(art + "Enforcer", "enforcer", Root + "Animations/StreetEnforcer.asset", "idle", "walk"));
         }
 
         private static void Room()

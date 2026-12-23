@@ -1,0 +1,16 @@
+{
+  "about": "Pressing jump in the middle of a mashed combo jumps, instead of being swallowed by the next punch.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "j" },
+    { "until": "ren.move == Jab", "within": 0.2 },
+    { "until": "ren.frame >= 1", "within": 0.2 },
+    { "mark": "jump pressed" },
+    { "press": "w" },
+    { "until": "ren.move == Rise", "within": 0.3 },
+    { "release": "w" },
+    { "release": "j" },
+    { "expect": "count(ren.jump) == 1" },
+    { "expect": "path(ren.move) == Jab>Rise" }
+  ]
+}

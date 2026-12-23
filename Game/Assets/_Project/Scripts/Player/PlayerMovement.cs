@@ -20,8 +20,11 @@ namespace ThreadsOfVengeance.Player
         // Set each frame by the current move.
         public bool CanRun { get; set; }
         public bool CanJump { get; set; }
+        // Speed of a move that carries Ren by itself, such as the step into a punch.
+        public float Carry { get; set; }
 
         public bool Airborne => !motor.Grounded && (jumping || sinceFloor > Seam);
+        public bool WantsJump => buffered > 0f;
         public bool JumpStarted { get; private set; }
 
         private void Awake()
@@ -32,7 +35,8 @@ namespace ThreadsOfVengeance.Player
 
         private void Update()
         {
-            if (input.JumpPressed) buffered = config.jumpBuffer;
+            // Pressed during an attack or a stagger, it waits for the move to let go.
+            if (input.JumpPressed) buffered = CanRun || CanJump ? config.jumpBuffer : Mathf.Max(config.jumpBuffer, config.attackBuffer);
             // A tap shorter than a physics step still counts as letting go early.
             if (jumping && !input.JumpHeld) letGo = true;
         }
@@ -56,7 +60,9 @@ namespace ThreadsOfVengeance.Player
             float dt = Time.fixedDeltaTime;
             motor.Gravity = 8f * config.jumpHeight / (config.jumpDuration * config.jumpDuration);
             motor.MaxFall = config.maxFallSpeed;
-            motor.Drive = CanRun ? input.Direction * config.runSpeed : 0f;
+            motor.Acceleration = config.runAcceleration;
+            motor.Braking = config.runBraking;
+            motor.Drive = CanRun ? input.Direction * config.runSpeed : Carry;
 
             if (motor.Grounded)
             {

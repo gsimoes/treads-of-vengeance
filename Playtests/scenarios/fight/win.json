@@ -18,7 +18,7 @@
     { "expect": "enforcer.1.move == Death" },
     { "tap": "backspace" },
     { "until": "fight.state == Fighting", "within": 0.2 },
-    { "expect": "enforcer.1.hp == 90" },
+    { "expect": "enforcer.1.hp == 160" },
     { "expect": "ren.hp == 100" },
     { "until": "ren.move == Idle", "within": 1 }
   ]

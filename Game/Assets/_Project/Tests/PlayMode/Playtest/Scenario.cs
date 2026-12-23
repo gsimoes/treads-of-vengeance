@@ -24,11 +24,13 @@ namespace ThreadsOfVengeance.Playtest
             public string press, release, tap, hold;
             public float wait;
             public float[] aim;
-            public string until, expect, mark, shot;
+            public string until, expect, mark, shot, bot;
 
             // Details for the step above.
             public float seconds;
             public float within;
+            public float film;
+            public int seed;
             public string note;
 
             public List<string> Verbs()
@@ -44,6 +46,7 @@ namespace ThreadsOfVengeance.Playtest
                 if (!string.IsNullOrEmpty(expect)) verbs.Add("expect");
                 if (!string.IsNullOrEmpty(mark)) verbs.Add("mark");
                 if (!string.IsNullOrEmpty(shot)) verbs.Add("shot");
+                if (!string.IsNullOrEmpty(bot)) verbs.Add("bot");
                 return verbs;
             }
         }
@@ -92,6 +95,8 @@ namespace ThreadsOfVengeance.Playtest
                 bool named = button != null && button[0] == '$' && button.Length > 1 && verbs[0] != "release";
                 if (button != null && !named && !InputDriver.Knows(button))
                     found.Add($"step {i + 1}: '{button}' is not a key or mouse button. {InputDriver.Help}");
+                if (verbs[0] == "bot" && !FightBot.Styles.Contains(step.bot))
+                    found.Add($"step {i + 1}: there is no '{step.bot}' bot; use {string.Join(", ", FightBot.Styles)}");
                 if (verbs[0] == "hold" && step.seconds <= 0f) found.Add($"step {i + 1}: 'hold' needs 'seconds'");
                 if (verbs[0] == "aim" && (step.aim.Length != 2 || step.aim[0] < 0f || step.aim[0] > 1f || step.aim[1] < 0f || step.aim[1] > 1f))
                     found.Add($"step {i + 1}: 'aim' is [x, y] across the view, each from 0 to 1 starting bottom left");

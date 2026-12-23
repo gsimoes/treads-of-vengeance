@@ -21,8 +21,10 @@ namespace ThreadsOfVengeance.Player
         private PlayerCombat combat;
         private PlayerReactiveBlock block;
         private PlayerHealth health;
+        private HitZone reaction;
         private Vector2 start;
-        private bool comboQueued, usedAirAttack;
+        private bool usedAirAttack;
+        private float attackBuffered, locked;
 
         public Move Current { get; private set; }
         public PlayerReactiveBlock Block => block;
@@ -33,6 +35,9 @@ namespace ThreadsOfVengeance.Player
         public bool DeathFinished => Dead && animator.Finished;
 
         private bool Locomotion => Current == Move.Idle || Current == Move.Run;
+        private bool Attacking => Current == Move.Jab || Current == Move.Cross || Current == Move.Kick;
+        // Past the point where the move has done its work, so the next one may cut in.
+        private bool Flowing => Attacking ? animator.Frame >= combat.Current.flowFrame : Current == Move.Stagger && locked <= 0f;
         private bool InAir => Current == Move.Rise || Current == Move.Fall || Current == Move.AirAttack;
 
         private void Awake()
@@ -60,6 +65,8 @@ namespace ThreadsOfVengeance.Player
             Telemetry.Number("ren.height", () => motor.Feet.y - start.y);
             Telemetry.Number("ren.facing", () => animator.Facing);
             Telemetry.Flag("ren.grounded", () => motor.Grounded);
+            Telemetry.Flag("ren.free", () => Locomotion || InAir || Flowing || Current == Move.Land || Current == Move.Heal);
+            Telemetry.Text("ren.reaction", () => Current == Move.Stagger ? reaction.ToString() : "none");
         }
 
         // Every player component reports under this name, and they are switched off together.
@@ -90,6 +97,9 @@ namespace ThreadsOfVengeance.Player
             health.Hurt(hit.Damage);
             motor.Push(hit.Direction * hit.Attack.knockback);
             animator.Face(-hit.Direction);
+            animator.Tint();
+            reaction = hit.Attack.zone;
+            locked = combat.Config.hurtLock;
             Telemetry.Emit("ren.hurt", hit.Damage.ToString("0.#", System.Globalization.CultureInfo.InvariantCulture));
             if (health.Main.Dead) Telemetry.Emit("ren.died");
             Play(health.Main.Dead ? Move.Death : Move.Stagger);
@@ -101,18 +111,22 @@ namespace ThreadsOfVengeance.Player
             float dt = Time.deltaTime;
             animator.Tick(dt);
             health.Tick(dt);
+            locked -= dt;
+            attackBuffered = input.AttackPressed ? combat.Config.attackBuffer : attackBuffered - dt;
 
             bool canBlock = Current != Move.Stagger && Current != Move.TeleportIn && !Dead;
             if (block.Tick(dt, canBlock)) Play(Move.Block);
             else Continue(dt);
 
             movement.CanRun = Current == Move.Run || InAir;
-            movement.CanJump = Locomotion || Current == Move.Land || Current == Move.Fall;
+            movement.CanJump = Locomotion || Current == Move.Land || Current == Move.Fall || Flowing;
+            movement.Carry = Attacking
+                ? combat.Carry(animator.Frame, animator.Elapsed, animator.FrameSeconds, animator.Facing, input.Direction) : 0f;
         }
 
         private void Continue(float dt)
         {
-            if (movement.TakeJumpStarted() && !Dead && Current != Move.Stagger)
+            if (movement.TakeJumpStarted() && !Dead)
             {
                 usedAirAttack = false;
                 Play(Move.Rise);
@@ -133,9 +147,8 @@ namespace ThreadsOfVengeance.Player
                 case Move.Jab:
                 case Move.Cross:
                 case Move.Kick:
-                    if (input.AttackPressed) comboQueued = true;
                     combat.Tick(animator.Frame, animator.Facing);
-                    if (animator.Finished) FinishHit();
+                    if (Flowing) FlowOn();
                     break;
                 case Move.Heal:
                     health.Channel(dt);
@@ -143,10 +156,18 @@ namespace ThreadsOfVengeance.Player
                     break;
                 case Move.Block:
                     // A block that worked can go straight into its counter-kick.
-                    if (combat.CounterReady && input.AttackPressed) Hit(Move.Kick);
+                    if (combat.CounterReady && WantsAttack) Hit(Move.Kick);
                     else if (animator.Finished) Settle();
                     break;
                 case Move.Death:
+                    break;
+                case Move.Land:
+                    // Landing never holds him: any input takes over from it.
+                    if (WantsAttack || input.Direction != 0 || animator.Finished) Ground();
+                    break;
+                case Move.Stagger:
+                    if (Flowing && !movement.Airborne && WantsAttack) Hit(Move.Jab);
+                    else if (animator.Finished || (Flowing && input.Direction != 0)) Settle();
                     break;
                 default:
                     if (animator.Finished) Settle();
@@ -163,7 +184,7 @@ namespace ThreadsOfVengeance.Player
                 return;
             }
             animator.Face(input.Direction);
-            if (input.AttackPressed || input.AttackHeld) Hit(combat.CounterReady ? Move.Kick : Move.Jab);
+            if (WantsAttack) Hit(combat.CounterReady ? Move.Kick : Move.Jab);
             else if (input.HealHeld && health.CanHeal)
             {
                 health.BeginHeal();
@@ -191,18 +212,26 @@ namespace ThreadsOfVengeance.Player
             else if (Current != Move.Fall && animator.Finished) Play(Move.Fall);
         }
 
-        private void FinishHit()
+        private bool WantsAttack => attackBuffered > 0f || input.AttackHeld;
+
+        // Jab, cross, kick and round again, each cutting into the end of the last. Running cuts in too.
+        private void FlowOn()
         {
-            bool more = comboQueued || input.AttackHeld;
-            if (Current == Move.Jab && more) Hit(Move.Cross);
-            else if (Current == Move.Cross && more) Hit(Move.Kick);
-            else Settle();
+            // A jump press beats a queued punch, or mashing attack would swallow it.
+            if (movement.WantsJump) return;
+            if (WantsAttack)
+            {
+                animator.Face(input.Direction);
+                Hit(Current == Move.Jab ? Move.Cross : Current == Move.Cross ? Move.Kick : Move.Jab, true);
+            }
+            else if (input.Direction != 0 || animator.Finished) Settle();
         }
 
-        private void Hit(Move move)
+        private void Hit(Move move, bool following = false)
         {
+            attackBuffered = 0f;
             combat.Begin(move);
-            Play(move);
+            Play(move, following ? combat.Current.entryFrame : 0);
         }
 
         private void Settle()
@@ -211,18 +240,23 @@ namespace ThreadsOfVengeance.Player
             if (Current != next) Play(next);
         }
 
-        private void Play(Move move)
+        private void Play(Move move, int fromFrame = 0)
         {
             Current = move;
-            comboQueued = false;
             animator.Play(move switch
             {
                 Move.Idle => "idle", Move.Run => "run", Move.Rise => "jump_rise", Move.Fall => "jump_fall",
                 Move.Land => "land", Move.Jab => "punch_1", Move.Cross => "punch_2", Move.Kick => "kick_3",
-                Move.AirAttack => "air_attack", Move.Block => "reactive_block", Move.Stagger => "hit_stagger",
+                Move.AirAttack => "air_attack", Move.Block => "reactive_block", Move.Stagger => Reaction(reaction),
                 Move.Death => "death", Move.TeleportIn => "teleport_in", Move.Heal => "heal_channel",
                 _ => throw new ArgumentOutOfRangeException(nameof(move))
-            });
+            }, fromFrame);
         }
+
+        // Both fighters name these clips alike.
+        public static string Reaction(HitZone zone) => zone switch
+        {
+            HitZone.Head => "hit_head", HitZone.Stomach => "hit_stomach", _ => "hit_stagger"
+        };
     }
 }

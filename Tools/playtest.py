@@ -150,9 +150,8 @@ def edit(method: str, limit: float) -> int:
     assets and the layer names come back: Unity also rewrites settings nobody asked it to.
     """
     unity = find_unity()
-    if is_open(PROJECT):
-        raise Stop("The editor has Game open, and this would change files under it. Close it, or run the "
-                   "method from its menu or the Unity MCP.")
+    # The editor picks up changed assets by itself, but a scene it has open would be pulled from under it.
+    editing = is_open(PROJECT)
     if is_open(SHADOW):
         raise Stop("Another playtest is still running. Wait for it, then try again.")
     for name in MIRRORED:
@@ -173,16 +172,23 @@ def edit(method: str, limit: float) -> int:
             print(f"  {line}")
         return 2
 
-    changed = []
+    changed, held_back = [], []
     for name in MIRRORED:
         for relative, stamp in stamps(SHADOW / name).items():
             path = Path(name) / relative
             ours = path.is_relative_to(Path("Assets") / "_Project") or path == Path("Assets") / "_Project.meta" \
                 or path == Path("ProjectSettings") / "TagManager.asset"
             if ours and before[name].get(relative) != stamp:
+                if editing and path.suffix in (".unity", ".prefab"):
+                    held_back.append(path.as_posix())
+                    continue
                 (PROJECT / path).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(SHADOW / path, PROJECT / path)
                 changed.append(path.as_posix())
+    if held_back:
+        print("playtest: the editor has Game open, so these were NOT brought back. Close it and run this again:")
+        for path in sorted(held_back):
+            print(f"  {path}")
     print(f"playtest: EDIT DONE. {len(changed)} files written under Game:")
     for path in sorted(changed):
         print(f"  {path}")

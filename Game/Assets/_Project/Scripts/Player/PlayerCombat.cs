@@ -16,6 +16,8 @@ namespace ThreadsOfVengeance.Player
         private Attack attack;
         private float damage;
 
+        public PlayerConfig Config => config;
+        public Attack Current => attack;
         public bool CounterReady { get; private set; }
 
         private void Awake()
@@ -44,6 +46,17 @@ namespace ThreadsOfVengeance.Player
             damage = attack.damage * (CounterReady ? config.counterMultiplier : 1f);
             CounterReady = false;
             swing.Begin();
+        }
+
+        // How fast the attack carries Ren: towards a target in front, or on with the run he came in with.
+        public float Carry(int frame, float elapsed, float frameSeconds, int facing, int direction)
+        {
+            float left = (attack.firstFrame + 1) * frameSeconds - elapsed;
+            float step = Lunge.Speed(attack, left, motor.Feet, facing, targets, config.fightDistance, config.lungeNotice);
+            if (step != 0f) return facing * step;
+            bool someoneThere = Lunge.Near(motor.Feet, facing, targets, config.fightDistance);
+            // He can press on or give ground as he swings, but not walk through whoever he is hitting.
+            return direction == facing && someoneThere ? 0f : direction * config.runSpeed * config.attackDrift;
         }
 
         public void Tick(int frame, int facing) =>

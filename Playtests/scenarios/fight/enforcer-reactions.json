@@ -1,0 +1,20 @@
+{
+  "about": "The enforcer's body answers where he is hit, and every hit of the combo shows, not only the first.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "press": "j" },
+    { "until": "enforcer.1.reaction == Stomach", "within": 3 },
+    { "until": "enforcer.1.frame >= 2", "within": 0.3 },
+    { "shot": "stomach" },
+    { "until": "enforcer.1.reaction == Head", "within": 1 },
+    { "until": "enforcer.1.frame >= 2", "within": 0.3 },
+    { "shot": "head" },
+    { "until": "enforcer.1.reaction == Body", "within": 1 },
+    { "until": "enforcer.1.frame >= 2", "within": 0.3 },
+    { "shot": "body" },
+    { "release": "j" }
+  ]
+}

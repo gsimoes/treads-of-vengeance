@@ -21,8 +21,9 @@ namespace ThreadsOfVengeance.Enemies
         private CharacterMotor motor;
         private Health health;
         private Vector2 start;
-        private float rest, steady, pace = 1f;
-        private int turn;
+        private float rest, steady, held, pace = 1f;
+        private HitZone reaction;
+        private int turn, stepping;
         private bool warned;
 
         public Move Current { get; private set; }
@@ -48,6 +49,7 @@ namespace ThreadsOfVengeance.Enemies
         private void OnEnable()
         {
             Telemetry.Text(Id + ".move", () => Current.ToString());
+            Telemetry.Text(Id + ".reaction", () => Current == Move.Stagger ? reaction.ToString() : "none");
             Telemetry.Number(Id + ".frame", () => animator.Frame);
             Telemetry.Number(Id + ".x", () => motor.Feet.x);
             Telemetry.Number(Id + ".facing", () => animator.Facing);
@@ -63,7 +65,7 @@ namespace ThreadsOfVengeance.Enemies
             health.Fill(config.maxHealth);
             motor.PlaceAt(start);
             animator.Face(-1f);
-            rest = steady = 0f;
+            rest = steady = held = 0f;
             turn = 0;
             Play(Move.Idle);
         }
@@ -72,6 +74,7 @@ namespace ThreadsOfVengeance.Enemies
         {
             if (Dead) return HitResult.Ignored;
             health.Damage(hit.Damage);
+            animator.Tint();
             Telemetry.Emit(Id + ".hurt", hit.Damage.ToString("0.#", System.Globalization.CultureInfo.InvariantCulture));
             if (health.Dead)
             {
@@ -85,8 +88,9 @@ namespace ThreadsOfVengeance.Enemies
 
             // Nothing short of a block interrupts the heavy swing once it is coming.
             bool committed = Current == Move.Windup || Current == Move.Swing;
-            if (!committed && steady <= 0f) Stagger(hit.Direction, hit.Attack.knockback, 0f);
-            else if (Current == Move.Stagger) motor.Push(hit.Direction * hit.Attack.knockback);
+            if (!committed && steady <= 0f && held < config.mostHeld)
+                Stagger(hit.Attack.zone, hit.Direction, hit.Attack.knockback, 0f);
+            else motor.Push(hit.Direction * hit.Attack.knockback * (committed ? 0.3f : 0.6f));
             return HitResult.Landed;
         }
 
@@ -97,6 +101,7 @@ namespace ThreadsOfVengeance.Enemies
             rest -= dt;
             steady -= dt;
             motor.Drive = 0f;
+            held = Current == Move.Stagger ? held + dt : Mathf.Max(0f, held - dt);
 
             switch (Current)
             {
@@ -105,25 +110,34 @@ namespace ThreadsOfVengeance.Enemies
                     Approach();
                     break;
                 case Move.Jab1:
-                    Strike(config.jab1, config.jabAdvance);
-                    if (Current == Move.Jab1 && animator.Finished) Begin(Move.Jab2);
+                    Strike(config.jab1);
+                    if (Current == Move.Jab1 && animator.Frame >= config.jab1.flowFrame) Begin(Move.Jab2);
                     break;
                 case Move.Jab2:
-                    Strike(config.jab2, config.jabAdvance);
-                    if (Current == Move.Jab2 && animator.Finished) Rest();
+                    Strike(config.jab2);
+                    if (Current == Move.Jab2 && animator.Frame >= config.jab2.flowFrame) Rest();
                     break;
                 case Move.Windup:
                     Windup();
                     break;
                 case Move.Swing:
-                    Strike(config.heavy, 0f);
+                    Strike(config.heavy);
                     if (animator.Frame > config.heavy.lastFrame) EndWarning();
-                    if (Current == Move.Swing && animator.Finished) Rest();
+                    if (Current == Move.Swing && animator.Frame >= config.heavy.flowFrame) Rest();
                     break;
                 case Move.Stagger:
-                    if (animator.Finished)
+                    if (animator.Finished || (held >= config.mostHeld && animator.Frame >= 5))
                     {
-                        steady = config.steadyTime;
+                        rest = 0f;
+                        if (held >= config.mostHeld)
+                        {
+                            // Held for too long, he stops flinching, shoves clear and swings back.
+                            steady = config.steadyTime;
+                            rest = config.breakPause;
+                            motor.Push(-animator.Facing * config.breakSpeed);
+                            Telemetry.Emit(Id + ".breakout");
+                        }
+                        held = 0f;
                         Play(Move.Idle);
                     }
                     break;
@@ -145,10 +159,14 @@ namespace ThreadsOfVengeance.Enemies
                 return;
             }
 
-            bool walk = sees && !near;
-            if (walk) motor.Drive = Mathf.Sign(gap.x) * config.walkSpeed;
-            Move next = walk ? Move.Walk : Move.Idle;
+            // Between attacks he gives ground instead of standing in Ren's fists.
+            bool back = sees && rest > 0f && distance < config.crowded + (stepping < 0 ? config.settle : 0f);
+            bool walk = sees && !back && distance > config.attackDistance - (stepping > 0 ? config.settle : 0f);
+            stepping = back ? -1 : walk ? 1 : 0;
+            if (walk || back) motor.Drive = animator.Facing * config.walkSpeed * (back ? -1f : 1f);
+            Move next = walk || back ? Move.Walk : Move.Idle;
             if (Current != next) Play(next);
+            pace = back ? -1f : 1f;
         }
 
         private void Windup()
@@ -163,24 +181,30 @@ namespace ThreadsOfVengeance.Enemies
             if (animator.Elapsed >= animator.Length + config.warningHold) Begin(Move.Swing);
         }
 
-        private void Strike(Attack attack, float advance)
+        private void Strike(Attack attack)
         {
-            if (animator.Frame < attack.firstFrame) motor.Drive = animator.Facing * advance;
+            float left = (attack.firstFrame + 1) * animator.FrameSeconds - animator.Elapsed;
+            motor.Drive = animator.Facing * Lunge.Speed(attack, left, motor.Feet, animator.Facing, targets,
+                config.fightDistance, config.lungeNotice);
             swing.Check(attack, animator.Frame, attack.damage, motor.Feet, animator.Facing, targets, this, result =>
             {
                 if (result != HitResult.Blocked) return;
                 EndWarning();
-                Stagger(-animator.Facing, attack.knockback / 2f, config.blockedStun);
+                Stagger(HitZone.Body, -animator.Facing, attack.knockback / 2f, config.blockedStun);
             });
         }
 
-        private void Stagger(int direction, float knockback, float seconds)
+        private void Stagger(HitZone zone, int direction, float knockback, float seconds)
         {
             motor.Push(direction * knockback);
             animator.Face(-direction);
+            reaction = zone;
             Play(Move.Stagger);
             // A longer stagger plays the same frames slower, so it reads as one.
-            if (seconds > 0f) pace = animator.Length / seconds;
+            if (seconds <= 0f) return;
+            pace = animator.Length / seconds;
+            // Time earned by a block does not count towards how long he can be held.
+            held = -seconds;
         }
 
         private void Rest()
@@ -201,11 +225,12 @@ namespace ThreadsOfVengeance.Enemies
         private void Play(Move move)
         {
             Current = move;
+            if (move != Move.Walk) stepping = 0;
             pace = 1f;
             animator.Play(move switch
             {
                 Move.Idle => "idle", Move.Walk => "walk", Move.Jab1 => "jab_1", Move.Jab2 => "jab_2",
-                Move.Windup => "heavy_windup", Move.Swing => "heavy_swing", Move.Stagger => "hit_stagger",
+                Move.Windup => "heavy_windup", Move.Swing => "heavy_swing", Move.Stagger => PlayerController.Reaction(reaction),
                 Move.Death => "death", _ => throw new ArgumentOutOfRangeException(nameof(move))
             });
         }

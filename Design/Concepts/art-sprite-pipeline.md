@@ -33,7 +33,7 @@ Defines the visual consistency contract between `ArtSource/Blender/`, `ArtSource
 
 #### Ren actions
 
-Ren has 17 clips, totaling **192 frames at 24 fps**. Both phases are in
+Ren has 19 clips, totaling **214 frames at 24 fps**. Both phases are in
 [ren.blend](../../ArtSource/Blender/character-ren/ren.blend).
 The [motion reel](../../ArtSource/Blender/character-ren/ren_motion.mp4) shows the timing.
 Frame numbers start at 1. See [0006](../Decisions/0006-ren-animation-and-thread-effects.md).
@@ -50,7 +50,9 @@ Frame numbers start at 1. See [0006](../Decisions/0006-ren-animation-and-thread-
 | 2 | `punch_2` | 10 | No | Cross with a second thread flash |
 | 2 | `air_attack` | 10 | No | Midair kick and arcing trail |
 | 2 | `reactive_block` | 8 | No | Woven guard and parry flash |
-| 2 | `hit_stagger` | 8 | No | Head and chest recoil |
+| 2 | `hit_stagger` | 8 | No | Head and chest recoil, for heavy hits to the body |
+| 2 | `hit_head` | 10 | No | Head snaps back on frame 3, the body follows a frame behind |
+| 2 | `hit_stomach` | 12 | No | Folds over the hit, hands to the belly, slow to straighten |
 | 2 | `death` | 16 | No | Collapse and rising filaments |
 | 2 | `teleport_out` | 8 | No | Dissolve into a taut line |
 | 2 | `teleport_in` | 8 | No | Re-form around the incoming line |
@@ -66,7 +68,7 @@ For the 32-frame idle, allow a 16,384 px texture width on both sheets. See
 
 #### Street Enforcer actions
 
-The Street Enforcer has 8 clips, totaling **140 frames at 24 fps**, in
+The Street Enforcer has 10 clips, totaling **162 frames at 24 fps**, in
 [street_enforcer.blend](../../ArtSource/Blender/enemy-street-enforcer/street_enforcer.blend).
 The [motion preview](../../ArtSource/Blender/enemy-street-enforcer/enforcer_motion.mp4) shows him beside Ren.
 Contact frames and the walk speed below describe the drawings. Gameplay timing is still open.
@@ -76,10 +78,12 @@ Contact frames and the walk speed below describe the drawings. Gameplay timing i
 | `idle` | 32 | Yes | Slouch, breath and two restless baton flicks |
 | `walk` | 20 | Yes | Planted feet match about 1.1 units per second |
 | `jab_1` | 14 | No | Shoulder wind-up, lead fist lands on frame 9 |
-| `jab_2` | 14 | No | Starts from the last pose of `jab_1`, baton lands on frame 6 |
+| `jab_2` | 14 | No | Starts from the last pose of `jab_1`, baton lands at stomach height on frame 6 |
 | `heavy_windup` | 12 | No | Amber warning from frame 9. Hold frame 12 to lengthen the warning |
 | `heavy_swing` | 16 | No | Overhead arc, contact on frame 5, long recovery |
-| `hit_stagger` | 10 | No | Head and chest thrown back |
+| `hit_stagger` | 10 | No | Head and chest thrown back, for kicks and blocked swings |
+| `hit_head` | 10 | No | Head snaps back with a spark at the jaw |
+| `hit_stomach` | 12 | No | Folds over the hit with a spark at the belly |
 | `death` | 22 | No | Falls backward, the baton spins loose and lands beside him |
 
 ### 5. File Paths & Safe-Mode Export Workflow

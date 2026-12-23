@@ -18,11 +18,14 @@ namespace ThreadsOfVengeance.Core
         private Rigidbody2D body;
         private Collider2D shape;
         private ContactFilter2D floor;
-        private float push;
+        private float push, pace;
 
         public float Gravity { get; set; } = 19.6f;
         public float MaxFall { get; set; } = 12f;
+        // The sideways speed asked for, and how quickly the body gets to it and stops from it.
         public float Drive { get; set; }
+        public float Acceleration { get; set; } = 40f;
+        public float Braking { get; set; } = 40f;
         public bool Grounded { get; private set; }
         public float Rising => body.linearVelocity.y;
         // Where physics has the feet. The transform is smoothed between steps, so it lags behind.
@@ -56,7 +59,7 @@ namespace ThreadsOfVengeance.Core
             body.position = feet;
             transform.position = new Vector3(feet.x, feet.y, transform.position.z);
             body.linearVelocity = Vector2.zero;
-            Drive = push = 0f;
+            Drive = push = pace = 0f;
         }
 
         private void FixedUpdate()
@@ -65,7 +68,9 @@ namespace ThreadsOfVengeance.Core
             float fall = Mathf.Max(body.linearVelocity.y - Gravity * dt, -MaxFall);
             // Looks as far as this step will fall, so a landing counts in the step it happens and not one later.
             Grounded = fall <= 0f && shape.Cast(Vector2.down, floor, below, Skin - fall * dt) > 0;
-            body.linearVelocity = new Vector2(Drive + push, fall);
+            bool slowing = Mathf.Abs(Drive) < Mathf.Abs(pace) && Drive * pace >= 0f;
+            pace = Mathf.MoveTowards(pace, Drive, (slowing ? Braking : Acceleration) * dt);
+            body.linearVelocity = new Vector2(pace + push, fall);
             push = Mathf.MoveTowards(push, 0f, pushFriction * dt);
         }
     }

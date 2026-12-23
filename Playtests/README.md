@@ -57,8 +57,8 @@ If Unity writes `.meta` files for new assets there, the command copies them back
 Commit them with the assets.
 
 **Building scenes and assets.** `edit` runs a static C# editor method in the same mirror and copies
-back the files under `Assets/_Project` that it wrote, plus the layer names. It refuses while the editor
-has `Game` open. The greybox fight is built this way:
+back the files under `Assets/_Project` that it wrote, plus the layer names. While the editor has `Game`
+open it leaves scenes and prefabs out, and says so. The greybox fight is built this way:
 `python Tools/playtest.py edit ThreadsOfVengeance.Editor.GreyboxFightBuilder.Build`. That replaces the
 scene, so once someone has edited it by hand, change it in the editor instead.
 
@@ -129,6 +129,7 @@ Each step does exactly one thing:
 | `{ "expect": "<check>" }` | Checks now. A failure is recorded and the scenario carries on. |
 | `{ "mark": "label" }` | Starts a new measuring window. See below. |
 | `{ "shot": "name" }` | Saves a still to `shots/name.png`. |
+| `{ "bot": "careful", "seed": 1, "within": 60, "film": 0.1 }` | Lets a bot play the fight to its end. Fails if it takes longer than `within`. `film` saves a still every that many seconds to `film/`. See below. |
 
 Any step may carry a `"note"`, which is printed when it fails. Use it to say why the check matters
 or where the number comes from.
@@ -169,6 +170,19 @@ reaches the game on the next frame, so times measured from a key press include t
 
 `python Tools/playtest.py test` checks every scenario file is well formed without playing any,
 and lists every problem in a file at once.
+
+### Playing a whole fight
+
+Scripted presses prove that a rule works. They do not show how a fight plays. The `play/` scenarios do:
+a bot fights through the keyboard, seeing the game 0.2 s late, tapping at a human pace and mistiming
+some blocks. `brawler` runs in and punches, `careful` backs off, blocks and heals, and `mobile` also
+jumps in and kicks from the air. The same `seed` plays the same fight.
+
+After a change to the fight, run `play/*`, then read the timeline and look through `film/` before
+showing it to anyone. `ren.free` says whether Ren would answer a new input at that moment, so long
+stretches of `false` are where he feels stiff. `ren.reaction` and `enforcer.1.reaction` say which hit
+reaction is showing. A bot finds stiffness, dead time and unfair hits. It cannot say whether the fight
+is fun, so that stays with Guilherme.
 
 ### What makes a good scenario
 

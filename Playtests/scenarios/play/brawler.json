@@ -1,0 +1,10 @@
+{
+  "about": "A player who only runs in and punches gets a fight, not a wall of stiff poses.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "bot": "brawler", "seed": 1, "within": 60, "film": 0.1 },
+    { "expect": "count(enforcer.1.hurt) > 5" },
+    { "expect": "path(enforcer.1.reaction) has Head" },
+    { "expect": "path(enforcer.1.reaction) has Stomach" }
+  ]
+}

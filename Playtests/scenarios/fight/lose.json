@@ -12,7 +12,7 @@
     { "until": "count(fight.rewind) == 1", "within": 3 },
     { "until": "ren.move == Idle", "within": 2 },
     { "expect": "ren.hp == 100" },
-    { "expect": "enforcer.1.hp == 90" },
+    { "expect": "enforcer.1.hp == 160" },
     { "expect": "ren.x ~ -3 +- 0.01" },
     { "expect": "enforcer.1.x ~ 3 +- 0.01" }
   ]
