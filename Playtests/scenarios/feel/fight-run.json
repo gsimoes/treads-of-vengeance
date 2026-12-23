@@ -1,0 +1,20 @@
+{
+  "about": "Feel: Ren gets up to 2.5 units a second within a step or two and slides a little as he stops.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "a" },
+    { "wait": 0.2 },
+    { "expect": "delta(ren.x) ~ -0.43 +- 0.06", "note": "Design/Feel/ren.md: run start" },
+    { "mark": "up to speed" },
+    { "wait": 1 },
+    { "expect": "delta(ren.x) ~ -2.5 +- 0.06", "note": "Design/Feel/ren.md: run speed" },
+    { "release": "a" },
+    { "until": "ren.move == Idle", "within": 0.2 },
+    { "mark": "let go" },
+    { "wait": 0.4 },
+    { "expect": "delta(ren.x) ~ -0.14 +- 0.05", "note": "Design/Feel/ren.md: run stop" },
+    { "mark": "still" },
+    { "wait": 0.2 },
+    { "expect": "delta(ren.x) ~ 0 +- 0.001", "note": "Design/Feel/ren.md: run stop" }
+  ]
+}

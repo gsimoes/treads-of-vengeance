@@ -1,0 +1,11 @@
+{
+  "about": "A player who backs off, blocks and heals wins comfortably.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "bot": "careful", "seed": 2, "within": 60, "film": 0.1 },
+    { "expect": "count(enforcer.1.hurt) > 5" },
+    { "expect": "path(enforcer.1.reaction) has Head" },
+    { "expect": "path(enforcer.1.reaction) has Stomach" },
+    { "expect": "fight.state == Won" }
+  ]
+}

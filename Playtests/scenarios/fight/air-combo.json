@@ -1,0 +1,23 @@
+{
+  "about": "A kick in the air that lands holds Ren up for a second press, which drops his heel on the same target.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 1.1", "within": 4 },
+    { "press": "w" },
+    { "until": "ren.height > 0.6", "within": 0.5 },
+    { "release": "d" },
+    { "tap": "j" },
+    { "until": "count(ren.hit) == 1", "within": 0.6 },
+    { "expect": "ren.move == AirAttack" },
+    { "shot": "kick" },
+    { "tap": "j" },
+    { "until": "ren.move == AirHeel", "within": 0.4 },
+    { "until": "count(ren.hit) == 2", "within": 0.6 },
+    { "shot": "heel" },
+    { "release": "w" },
+    { "expect": "path(enforcer.1.reaction) has Head" },
+    { "expect": "enforcer.1.reaction == Body" },
+    { "until": "ren.move == Land", "within": 1 }
+  ]
+}

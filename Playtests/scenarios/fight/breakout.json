@@ -1,0 +1,19 @@
+{
+  "about": "The enforcer cannot be held in a stagger forever, and he shoves clear before he swings back, so it can be seen coming.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "press": "j" },
+    { "until": "enforcer.1.move == Stagger", "within": 3 },
+    { "mark": "first stagger" },
+    { "until": "count(enforcer.1.breakout) == 1", "within": 2 },
+    { "expect": "time < 1.5", "note": "most he can be held" },
+    { "release": "j" },
+    { "mark": "breakout" },
+    { "until": "enforcer.1.move == Windup", "within": 1 },
+    { "expect": "time > 0.25", "note": "a moment to see it coming" },
+    { "expect": "count(ren.hurt) == 0" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "about": "Ren keeps moving while he attacks, and running takes over once a punch has landed instead of after it has finished.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "a" },
+    { "wait": 0.3 },
+    { "tap": "j" },
+    { "until": "ren.move == Jab", "within": 0.2 },
+    { "mark": "jab" },
+    { "until": "ren.move == Run", "within": 1 },
+    { "expect": "time < 0.32" },
+    { "expect": "delta(ren.x) < -0.2" },
+    { "release": "a" }
+  ]
+}

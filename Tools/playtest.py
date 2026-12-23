@@ -6,6 +6,7 @@
     python Tools/playtest.py check            both; run this before opening a pull request
     python Tools/playtest.py list             list the scenarios
     python Tools/playtest.py last             show the latest run again
+    python Tools/playtest.py edit METHOD      run an editor method, such as one that builds a scene
 
 Exit code: 0 everything passed, 1 something failed, 2 the run itself could not finish.
 It starts Unity, which cannot work inside a sandboxed terminal: run it outside the sandbox.
@@ -135,6 +136,63 @@ def adopt_metas(shadow_assets: Path, assets: Path) -> list[str]:
             shutil.copy2(meta, ours)
             adopted.append((Path("Game") / "Assets" / relative).as_posix())
     return sorted(adopted)
+
+
+def stamps(root: Path) -> dict[Path, tuple[int, int]]:
+    return {path.relative_to(root): (path.stat().st_mtime_ns, path.stat().st_size)
+            for path in root.rglob("*") if path.is_file()}
+
+
+def edit(method: str, limit: float) -> int:
+    """Run a static editor method in the mirror and bring back the project files it changed.
+
+    This is how an agent builds or changes scenes and assets with no editor open. Only our own
+    assets and the layer names come back: Unity also rewrites settings nobody asked it to.
+    """
+    unity = find_unity()
+    # The editor picks up changed assets by itself, but a scene it has open would be pulled from under it.
+    editing = is_open(PROJECT)
+    if is_open(SHADOW):
+        raise Stop("Another playtest is still running. Wait for it, then try again.")
+    for name in MIRRORED:
+        mirror(PROJECT / name, SHADOW / name)
+
+    run = WORK / "runs" / (time.strftime("%Y%m%d-%H%M%S") + "-edit")
+    run.mkdir(parents=True)
+    log = run / "unity-edit.log"
+    before = {name: stamps(SHADOW / name) for name in MIRRORED}
+    print(f"playtest: running {method} in Unity (log: {log.relative_to(REPO)})", flush=True)
+    code = wait_for(subprocess.Popen([str(unity), "-batchmode", "-quit", "-projectPath", str(SHADOW),
+                                      "-forgetProjectPath", "-executeMethod", method, "-logFile", str(log)]), log, limit)
+    text = log.read_text(encoding="utf-8", errors="replace") if log.exists() else ""
+    if code != 0:
+        print(f"playtest: EDIT FAILED (exit {code}). Nothing was brought back.")
+        problems = list(dict.fromkeys(f"{where}: {what}" for where, what in COMPILE_ERROR.findall(text)))
+        for line in problems or text.strip().splitlines()[-40:]:
+            print(f"  {line}")
+        return 2
+
+    changed, held_back = [], []
+    for name in MIRRORED:
+        for relative, stamp in stamps(SHADOW / name).items():
+            path = Path(name) / relative
+            ours = path.is_relative_to(Path("Assets") / "_Project") or path == Path("Assets") / "_Project.meta" \
+                or path == Path("ProjectSettings") / "TagManager.asset"
+            if ours and before[name].get(relative) != stamp:
+                if editing and path.suffix in (".unity", ".prefab"):
+                    held_back.append(path.as_posix())
+                    continue
+                (PROJECT / path).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(SHADOW / path, PROJECT / path)
+                changed.append(path.as_posix())
+    if held_back:
+        print("playtest: the editor has Game open, so these were NOT brought back. Close it and run this again:")
+        for path in sorted(held_back):
+            print(f"  {path}")
+    print(f"playtest: EDIT DONE. {len(changed)} files written under Game:")
+    for path in sorted(changed):
+        print(f"  {path}")
+    return 0
 
 
 def scenario_names() -> list[str]:
@@ -307,8 +365,9 @@ def assemble(command: str, run: Path, chosen: list[str], launches: list[dict], a
     for name in chosen:
         scenario = played.get(name) or {"name": name, "status": "not-run", "failures": [], "errors": []}
         result, message = verdicts.get(name, (None, ""))
-        if result == "Failed" and scenario["status"] == "passed":
-            # The test runner failed it for a reason the scenario itself did not see, such as a timeout.
+        if result == "Failed" and scenario["status"] in ("passed", "not-run"):
+            # The test runner failed it for a reason the scenario itself did not see, such as a timeout
+            # or an exception while its scene was loading.
             scenario["status"] = "failed"
             scenario["failures"].append(message or "the test runner failed this scenario; see the Unity log")
         if scenario.get("timeline"):
@@ -406,6 +465,10 @@ def main() -> int:
                              help="stop Unity if one launch takes longer (default: 1800)")
     commands.add_parser("list", help="list the scenarios")
     commands.add_parser("last", help="show the latest run again")
+    command = commands.add_parser("edit", help="run a static editor method and keep the assets it writes")
+    command.add_argument("method", metavar="METHOD", help="such as ThreadsOfVengeance.Editor.GreyboxFightBuilder.Build")
+    command.add_argument("--timeout", type=float, default=1800, metavar="SECONDS",
+                         help="stop Unity if it takes longer (default: 1800)")
     args = parser.parse_args()
 
     try:
@@ -413,6 +476,8 @@ def main() -> int:
             return show_list()
         if args.command == "last":
             return show_last()
+        if args.command == "edit":
+            return edit(args.method, args.timeout)
         return execute(args.command, getattr(args, "names", []), args.timeout)
     except Stop as problem:
         print(f"playtest: {problem}", file=sys.stderr)

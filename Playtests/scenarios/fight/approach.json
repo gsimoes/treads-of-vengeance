@@ -1,0 +1,20 @@
+{
+  "about": "The enforcer waits until Ren is in sight, walks up to him, and touching him does no damage.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "shot": "start" },
+    { "wait": 1 },
+    { "expect": "enforcer.1.move == Idle" },
+    { "expect": "delta(enforcer.1.x) ~ 0 +- 0.01" },
+    { "press": "d" },
+    { "until": "enforcer.1.move == Walk", "within": 3 },
+    { "until": "enforcer.1.move == Jab2", "within": 5 },
+    { "until": "enforcer.1.move != Jab2", "within": 1 },
+    { "mark": "between his attacks" },
+    { "until": "enforcer.1.distance < 0.2", "within": 0.7 },
+    { "release": "d" },
+    { "expect": "delta(ren.hp) == 0", "note": "only attacks hurt" },
+    { "expect": "count(ren.hurt) == 0" },
+    { "shot": "touching" }
+  ]
+}

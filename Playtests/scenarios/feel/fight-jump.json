@@ -1,0 +1,16 @@
+{
+  "about": "Feel: with real physics a held jump still peaks 1.9 units up and lasts 0.88 seconds, and landing never holds Ren.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "w" },
+    { "until": "ren.move == Land", "within": 2 },
+    { "release": "w" },
+    { "expect": "max(ren.height) ~ 1.9 +- 0.02", "note": "Design/Feel/ren.md: jump height" },
+    { "expect": "time ~ 0.88 +- 0.04", "note": "Design/Feel/ren.md: jump air time" },
+    { "mark": "landed" },
+    { "press": "d" },
+    { "until": "ren.move == Run", "within": 1 },
+    { "expect": "time < 0.05", "note": "Design/Feel/ren.md: landing" },
+    { "release": "d" }
+  ]
+}

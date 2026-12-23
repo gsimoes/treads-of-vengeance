@@ -1,0 +1,18 @@
+{
+  "about": "Ren's body answers where he is hit: the first jab snaps his head, the baton folds him, the heavy throws him back.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "ren.reaction == Head", "within": 3 },
+    { "until": "ren.frame >= 2", "within": 0.3 },
+    { "shot": "head" },
+    { "until": "ren.reaction == Stomach", "within": 2 },
+    { "until": "ren.frame >= 2", "within": 0.3 },
+    { "shot": "stomach" },
+    { "until": "ren.reaction == Body", "within": 12 },
+    { "until": "ren.frame >= 2", "within": 0.3 },
+    { "shot": "body" }
+  ]
+}

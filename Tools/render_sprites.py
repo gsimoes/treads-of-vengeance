@@ -261,6 +261,11 @@ def render_action(scene, rig, action, path, normal_mat=None, fps=None):
         raise ValueError(f"{action.name} must have a single object slot for the armature")
     anim = rig.animation_data_create()
     anim.use_nla = False
+    # Start from the rest pose, so a bone this clip does not key never keeps
+    # where the clip rendered before it left off.
+    anim.action = None
+    for bone in rig.pose.bones:
+        bone.matrix_basis.identity()
     anim.action = action
     anim.action_slot = action.slots[0]
 

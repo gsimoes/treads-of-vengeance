@@ -3,6 +3,8 @@
 [Ren's source](character-ren/ren.blend) contains 17 Actions and 192 frames at **24 fps**.
 [Watch the 20-second reel](character-ren/ren_motion.mp4), [see the idle close-up](character-ren/ren_idle_detail.mp4) or inspect the
 [character details](character-ren/ren_details.png) and [four lighting studies](character-ren/ren_lighting.png).
+The reel, idle close-up, detail sheet and lighting studies show Ren before his
+[23 December rework](../../Design/References/character-ren/LOG.md#closer-to-the-turnaround-23-december-2026); the color and normal sheets are current.
 The reel repeats short clips and labels the half-speed sections. The sprite strips contain only the authored frames.
 
 ## Edit Ren in Blender 5.3.1
@@ -16,7 +18,7 @@ The reel repeats short clips and labels the half-speed sections. The sprite stri
   All five digits share the palm mesh. Pose the thumb across the curled fingers
   for a fist. Check that the web between thumb and index folds smoothly as the fist closes.
   In `idle`, compare frames 6 and 24 for the right wrist turn and staggered
-  finger curl. The left hand stays in a loose guard. Check the extended
+  finger curl. Both arms hang relaxed. Check the extended
   index finger in `time_freeze_snap` on frame 6.
 - **Secondary** includes the brow, blink, closed lash, jaw, hood, hem, ties, hair and trouser cuffs.
   The nose, lips and chin share the face surface. Keep the mouth line seated on it when posing
@@ -44,7 +46,7 @@ Run this from the repository root with Blender's bundled Python.
 & 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe' --background --factory-startup ArtSource/Blender/character-ren/ren.blend --python-exit-code 1 --python Tools/render_sprites.py -- --samples 20 --preview ArtSource/Blender/character-ren/ren_actions.png
 ```
 
-The scene's `sprite_actions` property selects the 17 clips. Each produces a painted
+The scene's `sprite_actions` property selects the 24 clips. Each produces a painted
 `ren_<action>.png` and a linear `ren_<action>_n.png` in `Game/Assets/_Project/Art/Characters/Ren/`.
 The exporter selects the sole sprite stage even if a lighting study was open when saved.
 The [color sheet](character-ren/ren_actions.png) and [normal sheet](character-ren/ren_actions_normals.png)

@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 097a44ff43a3c2d49a291190e3fbf5ad, type: 3}
+  m_Name: RenConfig
+  m_EditorClassIdentifier: ThreadsOfVengeance::ThreadsOfVengeance.Player.PlayerConfig
+  runSpeed: 2.5
+  runAcceleration: 45
+  runBraking: 22
+  jumpHeight: 1.9
+  jumpDuration: 0.88
+  jumpCut: 0.5
+  coyoteTime: 0.1
+  jumpBuffer: 0.12
+  maxFallSpeed: 12
+  jab:
+    damage: 5
+    firstFrame: 4
+    lastFrame: 5
+    flowFrame: 6
+    entryFrame: 1
+    lunge: 2
+    zone: 1
+    reach: 0.85
+    heights: {x: 0.4, y: 1.3}
+    knockback: 1.4
+    blockable: 0
+  cross:
+    damage: 6
+    firstFrame: 4
+    lastFrame: 5
+    flowFrame: 6
+    entryFrame: 1
+    lunge: 2
+    zone: 0
+    reach: 0.85
+    heights: {x: 0.4, y: 1.3}
+    knockback: 1.8
+    blockable: 0
+  kick:
+    damage: 10
+    firstFrame: 5
+    lastFrame: 7
+    flowFrame: 8
+    entryFrame: 1
+    lunge: 2
+    zone: 2
+    reach: 0.85
+    heights: {x: 0.4, y: 1.3}
+    knockback: 3.6
+    blockable: 0
+  counter:
+    damage: 10
+    firstFrame: 4
+    lastFrame: 6
+    flowFrame: 9
+    entryFrame: 0
+    lunge: 3
+    zone: 2
+    reach: 1.05
+    heights: {x: 0.4, y: 1.3}
+    knockback: 6
+    blockable: 0
+  attackDrift: 0.45
+  lungeNotice: 1.6
+  fightDistance: 0.62
+  attackBuffer: 0.25
+  airAttack:
+    damage: 8
+    firstFrame: 4
+    lastFrame: 6
+    flowFrame: 6
+    entryFrame: 0
+    lunge: 0
+    zone: 0
+    reach: 0.9
+    heights: {x: 0.12, y: 1.1}
+    knockback: 1.2
+    blockable: 0
+  airHeel:
+    damage: 12
+    firstFrame: 5
+    lastFrame: 9
+    flowFrame: 10
+    entryFrame: 0
+    lunge: 0
+    zone: 2
+    reach: 0.95
+    heights: {x: 0.05, y: 1.3}
+    knockback: 4
+    blockable: 0
+  dive:
+    damage: 9
+    firstFrame: 2
+    lastFrame: 99
+    flowFrame: 7
+    entryFrame: 0
+    lunge: 0
+    zone: 0
+    reach: 0.6
+    heights: {x: -0.05, y: 0.7}
+    knockback: 1.5
+    blockable: 0
+  airKickRise: 2
+  airHitLift: 1.5
+  heelLift: 1.2
+  heelDrop: 8
+  diveSpeed: {x: 4.2, y: 7}
+  diveBounce: 4.8
+  diveStick: 0.09
+  blockKeys: 1f000000130000002000000014000000i
+  blockWindow: 0.25
+  blockPush: 1.6
+  counterFrame: 3
+  counterMultiplier: 2.5
+  maxHealth: 100
+  maxReserve: 100
+  reservePerDamage: 1
+  healCost: 25
+  healAmount: 20
+  healInterval: 0.5
+  hurtLock: 0.22
+  hurtProtection: 0.3

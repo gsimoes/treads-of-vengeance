@@ -1,0 +1,431 @@
+fileFormatVersion: 2
+guid: c769422d0ed205e41bd988755f2cf10a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 356219154374051428
+    second: ren_air_heel_n_0
+  - first:
+      213: 7449413208967753524
+    second: ren_air_heel_n_1
+  - first:
+      213: 8209611036840453584
+    second: ren_air_heel_n_2
+  - first:
+      213: 7070351948544035964
+    second: ren_air_heel_n_3
+  - first:
+      213: -4374390030698883683
+    second: ren_air_heel_n_4
+  - first:
+      213: -3778578792929414817
+    second: ren_air_heel_n_5
+  - first:
+      213: -8424268128411204797
+    second: ren_air_heel_n_6
+  - first:
+      213: 6289497089809989299
+    second: ren_air_heel_n_7
+  - first:
+      213: -2000497874172136908
+    second: ren_air_heel_n_8
+  - first:
+      213: 4653561555962026607
+    second: ren_air_heel_n_9
+  - first:
+      213: -5771544673523777256
+    second: ren_air_heel_n_10
+  - first:
+      213: 3211824370363056927
+    second: ren_air_heel_n_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ren_air_heel_n_0
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 73
+        width: 216
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466c7aefe6b81f400800000000000000
+      internalID: 356219154374051428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_1
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 67
+        width: 236
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f20a948d1a16760800000000000000
+      internalID: 7449413208967753524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_2
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 101
+        width: 194
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5600bddb56ee170800000000000000
+      internalID: 8209611036840453584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_3
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 184
+        width: 227
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c45f903afee1260800000000000000
+      internalID: 7070351948544035964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_4
+      rect:
+        serializedVersion: 2
+        x: 2192
+        y: 173
+        width: 226
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95de2f817b0b43c0800000000000000
+      internalID: -4374390030698883683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_5
+      rect:
+        serializedVersion: 2
+        x: 2711
+        y: 94
+        width: 287
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f513e9b8b9acf8bc0800000000000000
+      internalID: -3778578792929414817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_6
+      rect:
+        serializedVersion: 2
+        x: 3234
+        y: 81
+        width: 262
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343c76955ccf61b80800000000000000
+      internalID: -8424268128411204797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_7
+      rect:
+        serializedVersion: 2
+        x: 3752
+        y: 57
+        width: 244
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be3afda748c84750800000000000000
+      internalID: 6289497089809989299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_8
+      rect:
+        serializedVersion: 2
+        x: 4255
+        y: 45
+        width: 237
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432bb0458cdcc34e0800000000000000
+      internalID: -2000497874172136908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_9
+      rect:
+        serializedVersion: 2
+        x: 4762
+        y: 50
+        width: 218
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ad78b5495c49040800000000000000
+      internalID: 4653561555962026607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_10
+      rect:
+        serializedVersion: 2
+        x: 5281
+        y: 55
+        width: 228
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8114159c2ba57efa0800000000000000
+      internalID: -5771544673523777256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ren_air_heel_n_11
+      rect:
+        serializedVersion: 2
+        x: 5796
+        y: 57
+        width: 233
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13ce647f31b29c20800000000000000
+      internalID: 3211824370363056927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ren_air_heel_n_0: 356219154374051428
+      ren_air_heel_n_1: 7449413208967753524
+      ren_air_heel_n_10: -5771544673523777256
+      ren_air_heel_n_11: 3211824370363056927
+      ren_air_heel_n_2: 8209611036840453584
+      ren_air_heel_n_3: 7070351948544035964
+      ren_air_heel_n_4: -4374390030698883683
+      ren_air_heel_n_5: -3778578792929414817
+      ren_air_heel_n_6: -8424268128411204797
+      ren_air_heel_n_7: 6289497089809989299
+      ren_air_heel_n_8: -2000497874172136908
+      ren_air_heel_n_9: 4653561555962026607
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

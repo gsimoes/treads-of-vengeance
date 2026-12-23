@@ -1,0 +1,19 @@
+{
+  "about": "A Ren who never fights back is beaten, and time rewinds to the start of the fight.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "count(ren.died) == 1", "within": 40 },
+    { "expect": "ren.hp == 0" },
+    { "until": "ren.frame >= 6", "within": 1 },
+    { "shot": "falling" },
+    { "until": "count(fight.rewind) == 1", "within": 3 },
+    { "until": "ren.move == Idle", "within": 2 },
+    { "expect": "ren.hp == 100" },
+    { "expect": "enforcer.1.hp == 160" },
+    { "expect": "ren.x ~ -3 +- 0.01" },
+    { "expect": "enforcer.1.x ~ 3 +- 0.01" }
+  ]
+}

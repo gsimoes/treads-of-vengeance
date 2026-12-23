@@ -1,0 +1,25 @@
+{
+  "about": "Ren can beat the enforcer with plain combos, and Backspace starts the fight again.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "press": "j" },
+    { "until": "enforcer.1.move == Stagger", "within": 3 },
+    { "shot": "combo" },
+    { "until": "count(enforcer.1.defeated) == 1", "within": 30 },
+    { "release": "j" },
+    { "expect": "ren.hp > 0" },
+    { "until": "enforcer.1.frame >= 21", "within": 2 },
+    { "expect": "fight.state == Won" },
+    { "shot": "won" },
+    { "wait": 1 },
+    { "expect": "enforcer.1.move == Death" },
+    { "tap": "backspace" },
+    { "until": "fight.state == Fighting", "within": 0.2 },
+    { "expect": "enforcer.1.hp == 160" },
+    { "expect": "ren.hp == 100" },
+    { "until": "ren.move == Idle", "within": 1 }
+  ]
+}

@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
+using ThreadsOfVengeance.Core;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -49,6 +50,17 @@ namespace ThreadsOfVengeance.Playtest
                     if (verb == "press" || verb == "tap" || verb == "hold")
                     {
                         string button = verb == "press" ? step.press : verb == "tap" ? step.tap : step.hold;
+                        if (button[0] == '$')
+                        {
+                            // The game chose the key, so ask it which one.
+                            string reading = button.Substring(1);
+                            button = Telemetry.Texts.TryGetValue(reading, out var read) ? read() : null;
+                            if (button == null || !InputDriver.Knows(button))
+                            {
+                                result.failures.Add($"{label}: {reading} is '{button ?? "not reported"}', which is not a key to press{why}");
+                                break;
+                            }
+                        }
                         input.Press(button);
                         recorder.Note("input", "press", button);
                         if (verb == "press") continue;
@@ -94,6 +106,23 @@ namespace ThreadsOfVengeance.Playtest
                         if (problem == null) result.shots.Add(file.Replace('\\', '/'));
                         else result.failures.Add($"{label}: could not take shot '{step.shot}': {problem}");
                         recorder.Note("shot", step.shot, problem ?? file.Replace('\\', '/'), problem == null);
+                    }
+                    else if (verb == "bot")
+                    {
+                        var bot = new FightBot(step.bot, step.seed, input);
+                        float limit = step.within > 0f ? step.within : 60f;
+                        int left = Frames(limit, scenario.fps), every = step.film > 0f ? Frames(step.film, scenario.fps) : 0;
+                        for (int f = 0; left > 0 && !FightBot.Over; left--, f++)
+                        {
+                            if (every > 0 && f % every == 0) Snapshot.Take(Path.Combine(folder, "film", $"{f / every:0000}.png"));
+                            bot.Step(1f / scenario.fps);
+                            yield return null;
+                            recorder.Advance();
+                        }
+                        bot.Stop();
+                        recorder.Note("bot", step.bot, FightBot.Over ? "finished" : "ran out of time", FightBot.Over);
+                        if (!FightBot.Over)
+                            result.failures.Add($"{label}: the {step.bot} bot did not finish the fight in {limit.ToString("0", CultureInfo.InvariantCulture)}s{why}");
                     }
                     else if (verb == "expect")
                     {
