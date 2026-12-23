@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: 4b384961c518574459e6ea19ebfdae85
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6897611996796325678
+    second: enforcer_jab_2_0
+  - first:
+      213: 3346722687912918850
+    second: enforcer_jab_2_1
+  - first:
+      213: 6637747719264914767
+    second: enforcer_jab_2_2
+  - first:
+      213: 5523129575819696327
+    second: enforcer_jab_2_3
+  - first:
+      213: 5314459475192966045
+    second: enforcer_jab_2_4
+  - first:
+      213: 2889386837166152350
+    second: enforcer_jab_2_5
+  - first:
+      213: 6160361084838100226
+    second: enforcer_jab_2_6
+  - first:
+      213: -9166310200510960354
+    second: enforcer_jab_2_7
+  - first:
+      213: 8904642994136085044
+    second: enforcer_jab_2_8
+  - first:
+      213: -263640475617462337
+    second: enforcer_jab_2_9
+  - first:
+      213: -5766726139505288350
+    second: enforcer_jab_2_10
+  - first:
+      213: 4101496480308752102
+    second: enforcer_jab_2_11
+  - first:
+      213: -3772202874347996391
+    second: enforcer_jab_2_12
+  - first:
+      213: -9143767859176264241
+    second: enforcer_jab_2_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enforcer_jab_2_0
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 24
+        width: 236
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f8483e09d39bf50800000000000000
+      internalID: 6897611996796325678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_1
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 24
+        width: 228
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f3ace8d82f17e20800000000000000
+      internalID: 3346722687912918850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_2
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 24
+        width: 225
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4dc173e1640e1c50800000000000000
+      internalID: 6637747719264914767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_3
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 24
+        width: 224
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8df2f161916ac40800000000000000
+      internalID: 5523129575819696327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_4
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 23
+        width: 228
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9be5184cb0c0c940800000000000000
+      internalID: 5314459475192966045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_5
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 20
+        width: 332
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a5aff050a291820800000000000000
+      internalID: 2889386837166152350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_6
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 20
+        width: 334
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d3ae584cffd7550800000000000000
+      internalID: 6160361084838100226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_7
+      rect:
+        serializedVersion: 2
+        x: 3755
+        y: 20
+        width: 306
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d21851079bac080800000000000000
+      internalID: -9166310200510960354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_8
+      rect:
+        serializedVersion: 2
+        x: 4268
+        y: 21
+        width: 309
+        height: 372
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432f625df95a39b70800000000000000
+      internalID: 8904642994136085044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_9
+      rect:
+        serializedVersion: 2
+        x: 4785
+        y: 21
+        width: 301
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7f76e526c575cf0800000000000000
+      internalID: -263640475617462337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_10
+      rect:
+        serializedVersion: 2
+        x: 5303
+        y: 22
+        width: 270
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26bd3d9212978ffa0800000000000000
+      internalID: -5766726139505288350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_11
+      rect:
+        serializedVersion: 2
+        x: 5822
+        y: 24
+        width: 216
+        height: 388
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee615471517be830800000000000000
+      internalID: 4101496480308752102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_12
+      rect:
+        serializedVersion: 2
+        x: 6340
+        y: 24
+        width: 165
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bb7c5c87176abc0800000000000000
+      internalID: -3772202874347996391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_jab_2_13
+      rect:
+        serializedVersion: 2
+        x: 6855
+        y: 25
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd2a2de39fca1180800000000000000
+      internalID: -9143767859176264241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enforcer_jab_2_0: 6897611996796325678
+      enforcer_jab_2_1: 3346722687912918850
+      enforcer_jab_2_10: -5766726139505288350
+      enforcer_jab_2_11: 4101496480308752102
+      enforcer_jab_2_12: -3772202874347996391
+      enforcer_jab_2_13: -9143767859176264241
+      enforcer_jab_2_2: 6637747719264914767
+      enforcer_jab_2_3: 5523129575819696327
+      enforcer_jab_2_4: 5314459475192966045
+      enforcer_jab_2_5: 2889386837166152350
+      enforcer_jab_2_6: 6160361084838100226
+      enforcer_jab_2_7: -9166310200510960354
+      enforcer_jab_2_8: 8904642994136085044
+      enforcer_jab_2_9: -263640475617462337
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

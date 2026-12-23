@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 1fb5d32981a1f8a428b1eef32b2ab30c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2940760674737518161
+    second: enforcer_walk_0
+  - first:
+      213: -4252422899244434181
+    second: enforcer_walk_1
+  - first:
+      213: -8847523712076928450
+    second: enforcer_walk_2
+  - first:
+      213: 3931553828628066074
+    second: enforcer_walk_3
+  - first:
+      213: 8148146813239110159
+    second: enforcer_walk_4
+  - first:
+      213: -8608274174596740401
+    second: enforcer_walk_5
+  - first:
+      213: 1286285013606523484
+    second: enforcer_walk_6
+  - first:
+      213: 5963855074418956818
+    second: enforcer_walk_7
+  - first:
+      213: -1961058644561833964
+    second: enforcer_walk_8
+  - first:
+      213: 1035271490776142559
+    second: enforcer_walk_9
+  - first:
+      213: 1189110987468734907
+    second: enforcer_walk_10
+  - first:
+      213: 3750668473794563325
+    second: enforcer_walk_11
+  - first:
+      213: -7650680056677887990
+    second: enforcer_walk_12
+  - first:
+      213: 182424278788115962
+    second: enforcer_walk_13
+  - first:
+      213: -7292197542108029731
+    second: enforcer_walk_14
+  - first:
+      213: -873707086077438632
+    second: enforcer_walk_15
+  - first:
+      213: 6008859914765776955
+    second: enforcer_walk_16
+  - first:
+      213: -2915577912927467841
+    second: enforcer_walk_17
+  - first:
+      213: -89885754275079954
+    second: enforcer_walk_18
+  - first:
+      213: 4242705724586460111
+    second: enforcer_walk_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enforcer_walk_0
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 23
+        width: 174
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa905d44fb15037d0800000000000000
+      internalID: -2940760674737518161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_1
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 21
+        width: 176
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc7cc747eb5cf4c0800000000000000
+      internalID: -4252422899244434181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_2
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 24
+        width: 173
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a2fcf5f08473580800000000000000
+      internalID: -8847523712076928450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_3
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 24
+        width: 161
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fe3ba706faf8630800000000000000
+      internalID: 3931553828628066074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_4
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 24
+        width: 144
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a29dc1b58041170800000000000000
+      internalID: 8148146813239110159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_5
+      rect:
+        serializedVersion: 2
+        x: 2788
+        y: 24
+        width: 125
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca0efd2f34498880800000000000000
+      internalID: -8608274174596740401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_6
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 24
+        width: 134
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52ece3a76dc9d110800000000000000
+      internalID: 1286285013606523484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_7
+      rect:
+        serializedVersion: 2
+        x: 3803
+        y: 24
+        width: 158
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a17a2a79ed3c250800000000000000
+      internalID: 5963855074418956818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_8
+      rect:
+        serializedVersion: 2
+        x: 4303
+        y: 24
+        width: 178
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410de2b8d8be8c4e0800000000000000
+      internalID: -1961058644561833964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_9
+      rect:
+        serializedVersion: 2
+        x: 4805
+        y: 24
+        width: 191
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd21dcd8fe50e5e00800000000000000
+      internalID: 1035271490776142559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_10
+      rect:
+        serializedVersion: 2
+        x: 5307
+        y: 23
+        width: 201
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb186969422908010800000000000000
+      internalID: 1189110987468734907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_11
+      rect:
+        serializedVersion: 2
+        x: 5812
+        y: 21
+        width: 206
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc08c2ea1d0d0430800000000000000
+      internalID: 3750668473794563325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_12
+      rect:
+        serializedVersion: 2
+        x: 6327
+        y: 24
+        width: 199
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a009c83060353d590800000000000000
+      internalID: -7650680056677887990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_13
+      rect:
+        serializedVersion: 2
+        x: 6849
+        y: 24
+        width: 181
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd829f3ae9188200800000000000000
+      internalID: 182424278788115962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_14
+      rect:
+        serializedVersion: 2
+        x: 7377
+        y: 24
+        width: 154
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc9cae98f8ecca90800000000000000
+      internalID: -7292197542108029731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_15
+      rect:
+        serializedVersion: 2
+        x: 7908
+        y: 24
+        width: 125
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855dc98c808ffd3f0800000000000000
+      internalID: -873707086077438632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_16
+      rect:
+        serializedVersion: 2
+        x: 8423
+        y: 24
+        width: 121
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38b2b49142c36350800000000000000
+      internalID: 6008859914765776955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_17
+      rect:
+        serializedVersion: 2
+        x: 8924
+        y: 24
+        width: 133
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6cbf8e559c987d0800000000000000
+      internalID: -2915577912927467841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_18
+      rect:
+        serializedVersion: 2
+        x: 9424
+        y: 24
+        width: 145
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8d01af169a0cef0800000000000000
+      internalID: -89885754275079954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_walk_19
+      rect:
+        serializedVersion: 2
+        x: 9925
+        y: 24
+        width: 160
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc30e70b06e11ea30800000000000000
+      internalID: 4242705724586460111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enforcer_walk_0: -2940760674737518161
+      enforcer_walk_1: -4252422899244434181
+      enforcer_walk_10: 1189110987468734907
+      enforcer_walk_11: 3750668473794563325
+      enforcer_walk_12: -7650680056677887990
+      enforcer_walk_13: 182424278788115962
+      enforcer_walk_14: -7292197542108029731
+      enforcer_walk_15: -873707086077438632
+      enforcer_walk_16: 6008859914765776955
+      enforcer_walk_17: -2915577912927467841
+      enforcer_walk_18: -89885754275079954
+      enforcer_walk_19: 4242705724586460111
+      enforcer_walk_2: -8847523712076928450
+      enforcer_walk_3: 3931553828628066074
+      enforcer_walk_4: 8148146813239110159
+      enforcer_walk_5: -8608274174596740401
+      enforcer_walk_6: 1286285013606523484
+      enforcer_walk_7: 5963855074418956818
+      enforcer_walk_8: -1961058644561833964
+      enforcer_walk_9: 1035271490776142559
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

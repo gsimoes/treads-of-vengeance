@@ -56,6 +56,25 @@ show every frame at half size. Green ticks mark the pivot.
   The native frame rate is the default. `--fps 12` samples alternate frames into `character-ren/12fps/`
   unless an output directory is given. This skips some accent frames.
 
+## Street Enforcer
+
+[street_enforcer.blend](enemy-street-enforcer/street_enforcer.blend) is built on Ren's body, hands and painted
+materials, with longer legs, slimmer limbs and its own rig named `Enforcer`. The model follows
+[the v02 reference](../../Design/References/enemy-street-enforcer/LOG.md).
+See the [clip list](../../Design/Concepts/art-sprite-pipeline.md#street-enforcer-actions),
+[color sheet](enemy-street-enforcer/enforcer_actions.png) and
+[normal sheet](enemy-street-enforcer/enforcer_actions_normals.png).
+
+```powershell
+& 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe' --background --factory-startup ArtSource/Blender/enemy-street-enforcer/street_enforcer.blend --python-exit-code 1 --python Tools/render_sprites.py -- --samples 20 --preview ArtSource/Blender/enemy-street-enforcer/enforcer_actions.png
+```
+
+- Sheets go to `Game/Assets/_Project/Art/Characters/Enforcer/`. Use Ren's [import settings](#sprite-import-settings).
+  Set **Max Size** to `16384` for `idle`, `walk` and `death`, and `8192` for the rest. Loop only `idle` and `walk`.
+- The `Baton` bone follows the right palm. In `death` it is keyed loose from frame 7.
+- The **Effects** bones place the sparks, warning flash, swing arcs and amber light. Unused cues are parked far
+  below the camera. Redraw the arcs if you retime `heavy_swing`.
+
 ## Start another character
 
 - Save a copy of `templates/sprite_render_rig.blend`.

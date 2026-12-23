@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: b3653b781b4ff3a4aaa2dcf559a23247
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1935955803197091675
+    second: enforcer_death_n_0
+  - first:
+      213: 4673169348383981472
+    second: enforcer_death_n_1
+  - first:
+      213: -7552563357668050682
+    second: enforcer_death_n_2
+  - first:
+      213: 9052408152057640000
+    second: enforcer_death_n_3
+  - first:
+      213: -6661066480384266655
+    second: enforcer_death_n_4
+  - first:
+      213: -8374188897341028899
+    second: enforcer_death_n_5
+  - first:
+      213: 1363642202086373515
+    second: enforcer_death_n_6
+  - first:
+      213: -5146336234138183793
+    second: enforcer_death_n_7
+  - first:
+      213: -4396864490344905897
+    second: enforcer_death_n_8
+  - first:
+      213: 5497375289756087927
+    second: enforcer_death_n_9
+  - first:
+      213: -6189386470027348918
+    second: enforcer_death_n_10
+  - first:
+      213: -2776180473755609015
+    second: enforcer_death_n_11
+  - first:
+      213: 2297132399134974353
+    second: enforcer_death_n_12
+  - first:
+      213: -5386738909073134598
+    second: enforcer_death_n_13
+  - first:
+      213: 3025913349155647335
+    second: enforcer_death_n_14
+  - first:
+      213: 763424577801741477
+    second: enforcer_death_n_15
+  - first:
+      213: -2653186449520006039
+    second: enforcer_death_n_16
+  - first:
+      213: -385598117341323859
+    second: enforcer_death_n_17
+  - first:
+      213: -5818693162591333360
+    second: enforcer_death_n_18
+  - first:
+      213: -3245171730067153262
+    second: enforcer_death_n_19
+  - first:
+      213: 5755397509609477360
+    second: enforcer_death_n_20
+  - first:
+      213: -5987084265640094034
+    second: enforcer_death_n_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enforcer_death_n_0
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 24
+        width: 195
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0d491447a1225e0800000000000000
+      internalID: -1935955803197091675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_1
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 24
+        width: 233
+        height: 376
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afbba943ce6ad040800000000000000
+      internalID: 4673169348383981472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_2
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 24
+        width: 239
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609709234a7ef2790800000000000000
+      internalID: -7552563357668050682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_3
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 24
+        width: 234
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044fe39a04d90ad70800000000000000
+      internalID: 9052408152057640000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_4
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 24
+        width: 235
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e2f63f3532f83a0800000000000000
+      internalID: -6661066480384266655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_5
+      rect:
+        serializedVersion: 2
+        x: 2675
+        y: 24
+        width: 241
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5c7f3f097e8cb80800000000000000
+      internalID: -8374188897341028899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_6
+      rect:
+        serializedVersion: 2
+        x: 3186
+        y: 24
+        width: 245
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88f610ab51ace210800000000000000
+      internalID: 1363642202086373515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_7
+      rect:
+        serializedVersion: 2
+        x: 3697
+        y: 25
+        width: 256
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87d875267a8498b0800000000000000
+      internalID: -5146336234138183793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_8
+      rect:
+        serializedVersion: 2
+        x: 4206
+        y: 25
+        width: 277
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7538677aa033bf2c0800000000000000
+      internalID: -4396864490344905897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_9
+      rect:
+        serializedVersion: 2
+        x: 4725
+        y: 25
+        width: 295
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776fbee13b99a4c40800000000000000
+      internalID: 5497375289756087927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_10
+      rect:
+        serializedVersion: 2
+        x: 5210
+        y: 29
+        width: 346
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44396c5cc1ea1aa0800000000000000
+      internalID: -6189386470027348918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_11
+      rect:
+        serializedVersion: 2
+        x: 5707
+        y: 33
+        width: 386
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948db6561960979d0800000000000000
+      internalID: -2776180473755609015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_12
+      rect:
+        serializedVersion: 2
+        x: 6208
+        y: 30
+        width: 410
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1912b7c0fbd01ef10800000000000000
+      internalID: 2297132399134974353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_13
+      rect:
+        serializedVersion: 2
+        x: 6720
+        y: 26
+        width: 409
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbabea90857e35b0800000000000000
+      internalID: -5386738909073134598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_14
+      rect:
+        serializedVersion: 2
+        x: 7232
+        y: 23
+        width: 407
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76fe889b8243ef920800000000000000
+      internalID: 3025913349155647335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_15
+      rect:
+        serializedVersion: 2
+        x: 7744
+        y: 22
+        width: 407
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4eca4db9a389a00800000000000000
+      internalID: 763424577801741477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_16
+      rect:
+        serializedVersion: 2
+        x: 8256
+        y: 22
+        width: 407
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cea793bfcfd2bd0800000000000000
+      internalID: -2653186449520006039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_17
+      rect:
+        serializedVersion: 2
+        x: 8767
+        y: 22
+        width: 408
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad9fc52e8416aaf0800000000000000
+      internalID: -385598117341323859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_18
+      rect:
+        serializedVersion: 2
+        x: 9279
+        y: 22
+        width: 408
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014dfbab569df3fa0800000000000000
+      internalID: -5818693162591333360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_19
+      rect:
+        serializedVersion: 2
+        x: 9791
+        y: 22
+        width: 408
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e15325185d6f2d0800000000000000
+      internalID: -3245171730067153262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_20
+      rect:
+        serializedVersion: 2
+        x: 10303
+        y: 22
+        width: 408
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4d075aa874fdf40800000000000000
+      internalID: 5755397509609477360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_death_n_21
+      rect:
+        serializedVersion: 2
+        x: 10815
+        y: 22
+        width: 408
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea61132d49a99eca0800000000000000
+      internalID: -5987084265640094034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enforcer_death_n_0: -1935955803197091675
+      enforcer_death_n_1: 4673169348383981472
+      enforcer_death_n_10: -6189386470027348918
+      enforcer_death_n_11: -2776180473755609015
+      enforcer_death_n_12: 2297132399134974353
+      enforcer_death_n_13: -5386738909073134598
+      enforcer_death_n_14: 3025913349155647335
+      enforcer_death_n_15: 763424577801741477
+      enforcer_death_n_16: -2653186449520006039
+      enforcer_death_n_17: -385598117341323859
+      enforcer_death_n_18: -5818693162591333360
+      enforcer_death_n_19: -3245171730067153262
+      enforcer_death_n_2: -7552563357668050682
+      enforcer_death_n_20: 5755397509609477360
+      enforcer_death_n_21: -5987084265640094034
+      enforcer_death_n_3: 9052408152057640000
+      enforcer_death_n_4: -6661066480384266655
+      enforcer_death_n_5: -8374188897341028899
+      enforcer_death_n_6: 1363642202086373515
+      enforcer_death_n_7: -5146336234138183793
+      enforcer_death_n_8: -4396864490344905897
+      enforcer_death_n_9: 5497375289756087927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

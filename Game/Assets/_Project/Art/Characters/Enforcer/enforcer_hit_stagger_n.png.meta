@@ -1,0 +1,379 @@
+fileFormatVersion: 2
+guid: 9d85d9a6e73c0ac4f83c7f48dd1f337c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6855319244190585410
+    second: enforcer_hit_stagger_n_0
+  - first:
+      213: 2117276076738420850
+    second: enforcer_hit_stagger_n_1
+  - first:
+      213: -8860408013798503042
+    second: enforcer_hit_stagger_n_2
+  - first:
+      213: -476371186025223947
+    second: enforcer_hit_stagger_n_3
+  - first:
+      213: -5076981995177692644
+    second: enforcer_hit_stagger_n_4
+  - first:
+      213: 2054704201712487573
+    second: enforcer_hit_stagger_n_5
+  - first:
+      213: 5427733225139774395
+    second: enforcer_hit_stagger_n_6
+  - first:
+      213: -9002019803462164595
+    second: enforcer_hit_stagger_n_7
+  - first:
+      213: 658928684698341044
+    second: enforcer_hit_stagger_n_8
+  - first:
+      213: 1801077845493919900
+    second: enforcer_hit_stagger_n_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_0
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 24
+        width: 184
+        height: 392
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdee1ce7730dd0a0800000000000000
+      internalID: -6855319244190585410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_1
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 24
+        width: 239
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2702d6dbf53126d10800000000000000
+      internalID: 2117276076738420850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_2
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 24
+        width: 239
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d048c1bd1890580800000000000000
+      internalID: -8860408013798503042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_3
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 24
+        width: 240
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f82cb32ee69369f0800000000000000
+      internalID: -476371186025223947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_4
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 24
+        width: 230
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12316e36cfea89b0800000000000000
+      internalID: -5076981995177692644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_5
+      rect:
+        serializedVersion: 2
+        x: 2727
+        y: 24
+        width: 192
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c439dc596c38c10800000000000000
+      internalID: 2054704201712487573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_6
+      rect:
+        serializedVersion: 2
+        x: 3247
+        y: 24
+        width: 182
+        height: 383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3aa046c9e235b40800000000000000
+      internalID: 5427733225139774395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_7
+      rect:
+        serializedVersion: 2
+        x: 3765
+        y: 24
+        width: 170
+        height: 387
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f1b99fea6621380800000000000000
+      internalID: -9002019803462164595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_8
+      rect:
+        serializedVersion: 2
+        x: 4289
+        y: 24
+        width: 140
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be82c7c52cf42900800000000000000
+      internalID: 658928684698341044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enforcer_hit_stagger_n_9
+      rect:
+        serializedVersion: 2
+        x: 4807
+        y: 25
+        width: 143
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c90bd7902c6bef810800000000000000
+      internalID: 1801077845493919900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enforcer_hit_stagger_n_0: -6855319244190585410
+      enforcer_hit_stagger_n_1: 2117276076738420850
+      enforcer_hit_stagger_n_2: -8860408013798503042
+      enforcer_hit_stagger_n_3: -476371186025223947
+      enforcer_hit_stagger_n_4: -5076981995177692644
+      enforcer_hit_stagger_n_5: 2054704201712487573
+      enforcer_hit_stagger_n_6: 5427733225139774395
+      enforcer_hit_stagger_n_7: -9002019803462164595
+      enforcer_hit_stagger_n_8: 658928684698341044
+      enforcer_hit_stagger_n_9: 1801077845493919900
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
