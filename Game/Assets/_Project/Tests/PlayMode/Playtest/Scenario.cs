@@ -89,7 +89,8 @@ namespace ThreadsOfVengeance.Playtest
 
                 // JsonUtility leaves an absent string empty rather than null.
                 string button = new[] { step.press, step.release, step.tap, step.hold }.FirstOrDefault(b => !string.IsNullOrEmpty(b));
-                if (button != null && !InputDriver.Knows(button))
+                bool named = button != null && button[0] == '$' && button.Length > 1 && verbs[0] != "release";
+                if (button != null && !named && !InputDriver.Knows(button))
                     found.Add($"step {i + 1}: '{button}' is not a key or mouse button. {InputDriver.Help}");
                 if (verbs[0] == "hold" && step.seconds <= 0f) found.Add($"step {i + 1}: 'hold' needs 'seconds'");
                 if (verbs[0] == "aim" && (step.aim.Length != 2 || step.aim[0] < 0f || step.aim[0] > 1f || step.aim[1] < 0f || step.aim[1] > 1f))

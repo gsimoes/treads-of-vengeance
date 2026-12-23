@@ -1,0 +1,86 @@
+using ThreadsOfVengeance.Core;
+using UnityEngine;
+
+namespace ThreadsOfVengeance.Player
+{
+    // Ren's run and jump: variable height, coyote time and a jump buffer.
+    [RequireComponent(typeof(CharacterMotor), typeof(PlayerInput))]
+    public sealed class PlayerMovement : MonoBehaviour
+    {
+        // Shorter than this without floor is a seam between blocks, not a fall.
+        private const float Seam = 0.05f;
+
+        [SerializeField] private PlayerConfig config;
+
+        private CharacterMotor motor;
+        private PlayerInput input;
+        private float sinceFloor, buffered;
+        private bool jumping, letGo, cut;
+
+        // Set each frame by the current move.
+        public bool CanRun { get; set; }
+        public bool CanJump { get; set; }
+
+        public bool Airborne => !motor.Grounded && (jumping || sinceFloor > Seam);
+        public bool JumpStarted { get; private set; }
+
+        private void Awake()
+        {
+            motor = GetComponent<CharacterMotor>();
+            input = GetComponent<PlayerInput>();
+        }
+
+        private void Update()
+        {
+            if (input.JumpPressed) buffered = config.jumpBuffer;
+            // A tap shorter than a physics step still counts as letting go early.
+            if (jumping && !input.JumpHeld) letGo = true;
+        }
+
+        // True once per jump, for whoever plays the animation.
+        public bool TakeJumpStarted()
+        {
+            bool started = JumpStarted;
+            JumpStarted = false;
+            return started;
+        }
+
+        public void Stop()
+        {
+            buffered = sinceFloor = 0f;
+            jumping = letGo = cut = JumpStarted = false;
+        }
+
+        private void FixedUpdate()
+        {
+            float dt = Time.fixedDeltaTime;
+            motor.Gravity = 8f * config.jumpHeight / (config.jumpDuration * config.jumpDuration);
+            motor.MaxFall = config.maxFallSpeed;
+            motor.Drive = CanRun ? input.Direction * config.runSpeed : 0f;
+
+            if (motor.Grounded)
+            {
+                sinceFloor = 0f;
+                jumping = false;
+            }
+            else sinceFloor += dt;
+
+            if (CanJump && buffered > 0f && !jumping && sinceFloor <= config.coyoteTime)
+            {
+                motor.Launch(4f * config.jumpHeight / config.jumpDuration);
+                buffered = 0f;
+                jumping = JumpStarted = true;
+                letGo = !input.JumpHeld;
+                cut = false;
+                Telemetry.Emit("ren.jump");
+            }
+            else if (jumping && letGo && !cut)
+            {
+                // Once per jump: cutting again every step would stop him dead in the air.
+                motor.CutRise(config.jumpCut);
+                cut = true;
+            }
+            buffered -= dt;
+        }
+    }
+}

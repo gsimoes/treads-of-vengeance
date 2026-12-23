@@ -48,4 +48,8 @@ Every enemy is tuned to reinforce aggressive martial-arts flow and teach one spe
 - None blocking Milestone 1 *(exact HP, damage, and attack wind-up timings will be tuned via `ScriptableObject` configs during greybox playtesting)*.
 
 ## Implementation notes (optional)
+- **Street Enforcer, first playable:** `AbandonedSector_Greybox.unity`, tuned in `StreetEnforcerConfig.asset`.
+  Starting values, not yet approved: 90 health; jabs 7 and 9 damage; heavy 25, with a warning of about
+  0.7 s and a block window in its last 0.25 s. A blocked swing leaves him open for 1.1 s and makes Ren's next
+  attack a kick at 2.5 times damage. Hits do not interrupt his heavy swing.
 - Base classes / components under `Game/Assets/_Project/Scripts/Enemies/`: `EnemyHealth`, `EnemyThreadTagReceiver`, `EnemyAttackTelegraph` (integrates with `PlayerReactiveBlock`), `TimeFreezableEnemy`, plus per-enemy `ScriptableObject` configs (`StreetEnforcerConfig`, `HeavyRiotTrooperConfig`, `MarksmanConfig`).

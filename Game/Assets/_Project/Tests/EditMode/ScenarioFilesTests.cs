@@ -31,13 +31,15 @@ namespace ThreadsOfVengeance.Tests
                     { ""hold"": ""d"" },
                     { ""aim"": [2, 0.5] },
                     { ""expect"": ""ren.x ~ 1"" },
-                    { ""tap"": ""space"" }
+                    { ""tap"": ""space"" },
+                    { ""tap"": ""$ren.prompt"" },
+                    { ""release"": ""$ren.prompt"" }
                 ]
             }");
             try
             {
                 List<string> problems = Scenario.Load(file).Problems();
-                Assert.AreEqual(8, problems.Count, string.Join("\n", problems));
+                Assert.AreEqual(9, problems.Count, string.Join("\n", problems));
                 Assert.IsTrue(problems.Any(p => p.Contains("'about'")));
                 Assert.IsTrue(problems.Any(p => p.Contains("Assets/Nowhere.unity")));
                 Assert.IsTrue(problems.Any(p => p.StartsWith("step 1 ") && p.Contains("tap, wait")));
@@ -46,6 +48,7 @@ namespace ThreadsOfVengeance.Tests
                 Assert.IsTrue(problems.Any(p => p.StartsWith("step 4:") && p.Contains("seconds")));
                 Assert.IsTrue(problems.Any(p => p.StartsWith("step 5:") && p.Contains("aim")));
                 Assert.IsTrue(problems.Any(p => p.StartsWith("step 6:") && p.Contains("+-")));
+                Assert.IsTrue(problems.Any(p => p.StartsWith("step 9:") && p.Contains("$ren.prompt")));
             }
             finally
             {

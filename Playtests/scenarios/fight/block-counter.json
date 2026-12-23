@@ -1,0 +1,27 @@
+{
+  "about": "Pressing the asked key as the heavy swing lands stops it, staggers the enforcer, and boosts the next attack into a counter-kick.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "enforcer.1.move == Windup", "within": 6 },
+    { "mark": "heavy" },
+    { "until": "ren.blockwindow == true", "within": 2 },
+    { "shot": "press-now" },
+    { "tap": "$ren.prompt" },
+    { "until": "ren.block == Guarding", "within": 0.1 },
+    { "until": "count(ren.blocked) == 1", "within": 0.5 },
+    { "shot": "blocked" },
+    { "expect": "delta(ren.hp) == 0" },
+    { "expect": "enforcer.1.move == Stagger" },
+    { "expect": "ren.counter == true" },
+    { "mark": "counter" },
+    { "tap": "j" },
+    { "until": "count(ren.hit) == 1", "within": 1 },
+    { "shot": "counter" },
+    { "expect": "path(ren.move) has Kick", "note": "straight into the kick" },
+    { "expect": "delta(enforcer.1.hp) == -25", "note": "2.5 times a normal kick" },
+    { "expect": "ren.counter == false" }
+  ]
+}

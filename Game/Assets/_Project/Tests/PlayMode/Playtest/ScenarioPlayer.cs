@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
+using ThreadsOfVengeance.Core;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -49,6 +50,17 @@ namespace ThreadsOfVengeance.Playtest
                     if (verb == "press" || verb == "tap" || verb == "hold")
                     {
                         string button = verb == "press" ? step.press : verb == "tap" ? step.tap : step.hold;
+                        if (button[0] == '$')
+                        {
+                            // The game chose the key, so ask it which one.
+                            string reading = button.Substring(1);
+                            button = Telemetry.Texts.TryGetValue(reading, out var read) ? read() : null;
+                            if (button == null || !InputDriver.Knows(button))
+                            {
+                                result.failures.Add($"{label}: {reading} is '{button ?? "not reported"}', which is not a key to press{why}");
+                                break;
+                            }
+                        }
                         input.Press(button);
                         recorder.Note("input", "press", button);
                         if (verb == "press") continue;

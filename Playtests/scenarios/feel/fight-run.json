@@ -1,0 +1,17 @@
+{
+  "about": "Feel: with real physics Ren still runs at 2.5 units a second, at full speed from the first step and with no slide.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "hold": "a", "seconds": 0.2 },
+    { "until": "ren.move == Idle", "within": 0.2 },
+    { "expect": "delta(ren.x) ~ -0.5 +- 0.06", "note": "Design/Feel/ren.md: run has no acceleration" },
+    { "mark": "one second" },
+    { "hold": "d", "seconds": 1 },
+    { "until": "ren.move == Idle", "within": 0.2 },
+    { "expect": "delta(ren.x) ~ 2.5 +- 0.06", "note": "Design/Feel/ren.md: run speed" },
+    { "wait": 0.05 },
+    { "mark": "stopped" },
+    { "wait": 0.3 },
+    { "expect": "delta(ren.x) ~ 0 +- 0.001", "note": "Design/Feel/ren.md: run stops dead" }
+  ]
+}

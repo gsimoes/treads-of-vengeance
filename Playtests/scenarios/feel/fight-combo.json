@@ -1,0 +1,16 @@
+{
+  "about": "Feel: in the fight the held combo still takes 0.42, 0.42 and 0.5 seconds.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "j" },
+    { "until": "ren.move == Cross", "within": 1 },
+    { "expect": "time ~ 0.42 +- 0.03", "note": "Design/Feel/ren.md: jab length" },
+    { "mark": "cross" },
+    { "until": "ren.move == Kick", "within": 1 },
+    { "expect": "time ~ 0.42 +- 0.03", "note": "Design/Feel/ren.md: cross length" },
+    { "mark": "kick" },
+    { "release": "j" },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "expect": "time ~ 0.5 +- 0.03", "note": "Design/Feel/ren.md: kick length" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "about": "A heavy swing that is not blocked hits hard, after a warning of at least half a second.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "enforcer.1.move == Windup", "within": 6 },
+    { "mark": "windup" },
+    { "until": "count(enforcer.1.warning) == 1", "within": 1 },
+    { "shot": "warning" },
+    { "mark": "warning" },
+    { "until": "count(ren.hurt) == 1", "within": 2 },
+    { "expect": "time > 0.5", "note": "readable warning" },
+    { "expect": "delta(ren.hp) == -25" },
+    { "shot": "hit" },
+    { "until": "ren.prompt == none", "within": 0.5 }
+  ]
+}

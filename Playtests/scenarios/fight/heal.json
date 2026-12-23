@@ -1,0 +1,25 @@
+{
+  "about": "Landing hits fills the reserve, and holding C spends it on health.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "count(ren.hurt) == 2", "within": 4 },
+    { "until": "ren.move == Idle", "within": 1 },
+    { "press": "j" },
+    { "until": "ren.reserve >= 25", "within": 6 },
+    { "release": "j" },
+    { "expect": "ren.hp < 100" },
+    { "press": "a" },
+    { "until": "enforcer.1.distance > 2", "within": 4 },
+    { "release": "a" },
+    { "mark": "heal" },
+    { "press": "c" },
+    { "until": "count(ren.heal) == 1", "within": 2 },
+    { "shot": "healing" },
+    { "release": "c" },
+    { "expect": "delta(ren.hp) > 0" },
+    { "expect": "delta(ren.reserve) ~ -25 +- 0.01" }
+  ]
+}

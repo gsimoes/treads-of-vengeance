@@ -1,0 +1,15 @@
+{
+  "about": "Pressing the asked key too soon wastes the block and the heavy swing lands.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "enforcer.1.move == Windup", "within": 6 },
+    { "until": "ren.block == Waiting", "within": 2 },
+    { "tap": "$ren.prompt" },
+    { "until": "ren.block == Missed", "within": 0.1 },
+    { "until": "ren.hp <= 59", "within": 2, "note": "100 less two jabs and the heavy" },
+    { "expect": "count(ren.blocked) == 0" }
+  ]
+}

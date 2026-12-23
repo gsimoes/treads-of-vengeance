@@ -1,0 +1,17 @@
+{
+  "about": "The two-hit jab lands both hits on a Ren who stands still.",
+  "scene": "Assets/_Project/Scenes/AbandonedSector_Greybox.unity",
+  "steps": [
+    { "press": "d" },
+    { "until": "enforcer.1.distance <= 0.75", "within": 4 },
+    { "release": "d" },
+    { "until": "enforcer.1.move == Jab1", "within": 3 },
+    { "until": "count(ren.hurt) == 1", "within": 1 },
+    { "shot": "jab1" },
+    { "until": "count(ren.hurt) == 2", "within": 1 },
+    { "shot": "jab2" },
+    { "expect": "ren.hp == 84" },
+    { "expect": "path(enforcer.1.move) has Jab1>Jab2" },
+    { "until": "enforcer.1.move == Idle", "within": 1 }
+  ]
+}

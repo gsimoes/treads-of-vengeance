@@ -77,7 +77,8 @@ scenario, and screenshots. Read the summary first.
 - Every script and asset has a `.meta` file. Always commit them together, and never
   hand-edit GUIDs. Unity writes the `.meta`; a headless playtest run brings new ones back.
 - Do not edit `.unity`, `.prefab` or `.asset` YAML by hand unless the change is trivial
-  and you have said so. Use the Unity MCP (or ask Guilherme) for scene/prefab changes.
+  and you have said so. Use the Unity MCP (or ask Guilherme) for scene/prefab changes. With the
+  editor closed, `python Tools/playtest.py edit <method>` runs an editor script that makes them.
 - Never touch `Game/Library`, `Temp`, `Logs`, `UserSettings` (generated, ignored).
 
 ## Design workflow

@@ -39,6 +39,7 @@ python Tools/playtest.py test               unit tests only (EditMode and PlayMo
 python Tools/playtest.py check              everything; the gate before a pull request
 python Tools/playtest.py list               what scenarios exist and what each proves
 python Tools/playtest.py last               print the latest verdict again
+python Tools/playtest.py edit METHOD        run an editor method that builds or changes assets
 ```
 
 Exit code `0` means everything passed, `1` means something failed, `2` means the run could not
@@ -54,6 +55,12 @@ working tree as it was. The first run in a checkout imports every asset and take
 minutes; after that `run` takes about 20 seconds and `check` about 40.
 If Unity writes `.meta` files for new assets there, the command copies them back and lists them.
 Commit them with the assets.
+
+**Building scenes and assets.** `edit` runs a static C# editor method in the same mirror and copies
+back the files under `Assets/_Project` that it wrote, plus the layer names. It refuses while the editor
+has `Game` open. The greybox fight is built this way:
+`python Tools/playtest.py edit ThreadsOfVengeance.Editor.GreyboxFightBuilder.Build`. That replaces the
+scene, so once someone has edited it by hand, change it in the editor instead.
 
 **Not in a sandbox.** Unity has to reach its licensing service and its own helper processes, and
 a sandboxed terminal blocks both. If your agent runs commands in a sandbox, run this one outside
@@ -130,6 +137,9 @@ or where the number comes from.
 `lmb`, `rmb`, `mmb` for the mouse. The scenario's keyboard and mouse replace the real ones for the
 run, so the game's own input code is what gets played.
 
+When the game picks the key, name the reading that says which: `{ "tap": "$ren.prompt" }` presses
+whatever `ren.prompt` shows at that moment. It works for `press`, `tap` and `hold`.
+
 **Checks** have the form `<reading> <op> <value>`:
 
 | Reading | Meaning |
@@ -205,6 +215,24 @@ Readings so far:
 | `fx.frozen` | flag | Time Freeze is holding the room. |
 | `fx.snap`, `fx.freeze`, `fx.strike` | event | The teleport thread, the freeze clock, the strike shockwave fired. |
 
+The greybox fight (`AbandonedSector_Greybox.unity`) reports the `ren.` readings above, apart from the
+preview tools, and these:
+
+| Name | Kind | Meaning |
+|---|---|---|
+| `ren.hp`, `ren.reserve` | number | Health, and the reserve that hits fill and healing spends. |
+| `ren.grounded` | flag | Ren is standing on something. |
+| `ren.block` | text | The timed block: `None`, `Waiting` for a press, `Guarding`, `Missed`. |
+| `ren.prompt` | text | The key the block asks for, or `none`. |
+| `ren.blockwindow` | flag | A press would count now. |
+| `ren.counter` | flag | The next attack is boosted. |
+| `ren.jump`, `ren.hit`, `ren.hurt`, `ren.blocked`, `ren.heal`, `ren.died` | event | What it says, at the moment it happens. |
+| `enforcer.1.move` | text | `Idle`, `Walk`, `Jab1`, `Jab2`, `Windup`, `Swing`, `Stagger`, `Death`. |
+| `enforcer.1.hp`, `.x`, `.facing`, `.frame`, `.distance` | number | Health, position, and how far away Ren is. |
+| `enforcer.1.warning`, `.hurt`, `.defeated` | event | The heavy swing's warning starts, he is hit, he is beaten. |
+| `fight.state` | text | `Fighting`, `Won`, `Lost`. |
+| `fight.rewind` | event | The fight started over. |
+
 ## Feel
 
 Whether the game feels right is Guilherme's call, made by playing. What agents do is make each
@@ -251,8 +279,9 @@ The pieces, all small enough to read:
   Enemies and bosses will need helpers that play toward a goal ("attack the nearest enemy").
 - Screenshots show what the main camera renders. IMGUI overlays, such as the preview's control
   guide, are not in them.
-- Nothing in the game is random yet. When something is, it must take its seed from one place so a
-  scenario can fix it; otherwise runs stop repeating.
+- Chance comes only from `Core.GameRandom`, which starts from the same seed each time play begins.
+  Several scenarios share one run, so which key the block asks for depends on what played before:
+  read it with `$ren.prompt` instead of assuming it.
 - Objects that survive scene loads would leak state from one scenario into the next. There are
   none yet. When the game gets a bootstrap, give it a reset the player can call.
 - Sound is not checked.

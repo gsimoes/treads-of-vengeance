@@ -6,6 +6,13 @@ How Ren should feel to control. See [README.md](README.md) for how targets are m
 can be played today. When Ren gets a real controller, carry each target over deliberately: keep
 it, or change it with a feedback log line.
 
+The real controller now exists, in `AbandonedSector_Greybox.unity`, with its numbers in
+`Assets/_Project/ScriptableObjects/RenConfig.asset`. It keeps the run, jump, landing and combo targets
+below, checked by `feel/fight-run`, `feel/fight-jump` and `feel/fight-combo`. Threads are not in it yet.
+It adds what the preview lacks, as starting values nobody has approved: letting go of jump early halves
+the upward speed, a jump works up to 0.1 s after a ledge, and a jump press is remembered for 0.12 s
+before landing and skips the landing recovery. An air attack ends when Ren lands.
+
 **Status: measured, not yet approved.** Every target below was read off the game on
 20 December 2026 by playing the scenarios. They are the tuning that exists, not a judgement that
 it feels right. They guard against accidental change until Guilherme plays and approves or
