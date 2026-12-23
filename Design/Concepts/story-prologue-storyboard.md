@@ -1,7 +1,7 @@
 # Story: Prologue Cutscene Storyboard
 
 - **Type:** story
-- **Status:** Draft
+- **Status:** Accepted
 - **Pillars served:** Personal Vengeance, Layered Truth
 
 ## One-liner
