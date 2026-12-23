@@ -3,6 +3,8 @@
 [Ren's source](character-ren/ren.blend) contains 17 Actions and 192 frames at **24 fps**.
 [Watch the 20-second reel](character-ren/ren_motion.mp4), [see the idle close-up](character-ren/ren_idle_detail.mp4) or inspect the
 [character details](character-ren/ren_details.png) and [four lighting studies](character-ren/ren_lighting.png).
+The reel, idle close-up, detail sheet and lighting studies show Ren before his
+[23 December rework](../../Design/References/character-ren/LOG.md#closer-to-the-turnaround-23-december-2026); the color and normal sheets are current.
 The reel repeats short clips and labels the half-speed sections. The sprite strips contain only the authored frames.
 
 ## Edit Ren in Blender 5.3.1
@@ -16,7 +18,7 @@ The reel repeats short clips and labels the half-speed sections. The sprite stri
   All five digits share the palm mesh. Pose the thumb across the curled fingers
   for a fist. Check that the web between thumb and index folds smoothly as the fist closes.
   In `idle`, compare frames 6 and 24 for the right wrist turn and staggered
-  finger curl. The left hand stays in a loose guard. Check the extended
+  finger curl. Both arms hang relaxed. Check the extended
   index finger in `time_freeze_snap` on frame 6.
 - **Secondary** includes the brow, blink, closed lash, jaw, hood, hem, ties, hair and trouser cuffs.
   The nose, lips and chin share the face surface. Keep the mouth line seated on it when posing

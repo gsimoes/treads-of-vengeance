@@ -85,3 +85,17 @@ The sleeve slopes under the collar with a soft edge at the shoulder. Both sleeve
 taper into narrower forearms. Keep the elbow folds, fitted ribbed cuffs and
 continuous right stripe. Leave the trousers roomy through the
 thigh, taper below the torn knee and keep a small fold over the top of each boot.
+
+## Closer to the turnaround, 23 December 2026
+
+Guilherme found the Street Enforcer "much better and more natural" than Ren. The approved design was not the problem:
+the model had drifted from the turnaround. They approved this rework of the model after comparing pictures.
+
+- **Proportions:** smaller head and hands, longer legs and forearms, a slightly shorter torso. Ren is about six heads
+  tall, as on the turnaround, and about as tall overall as before.
+- **Cloth:** folds are modelled into the hoodie, sleeves and trousers. Forearms taper to the cuff with one long twist
+  and no stacked rings, after their note that "the forearm looks odd". The painted scratch marks and loose knee threads are gone.
+- **Colour:** deeper violet, crimson and lime with calmer brushwork, kept light enough to read in the Abandoned Sector.
+- **Idle:** he leans forward a little with both arms hanging relaxed. This replaces the raised left guard described above.
+
+The bone names, hierarchy and Actions are unchanged. Rest positions moved with the new proportions.
